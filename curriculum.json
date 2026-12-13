@@ -9016,7 +9016,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.design.specifications",
+        "prog.oop.interfaces-generics"
+      ],
       "sources": [
         "mit:6.1020",
         "mit:6.1040",
@@ -9031,7 +9034,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prog.program-reasoning.contracts"
+      ],
       "sources": [
         "mit:6.1020",
         "eth:252-0216"
@@ -9045,7 +9050,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.design.abstract-data-types"
+      ],
       "sources": [
         "mit:6.1040",
         "eth:252-0216"
@@ -9059,7 +9066,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "se.design.modularity-coupling"
+      ],
       "sources": [
         "mit:6.1020",
         "mit:6.1040",
@@ -9089,7 +9098,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.design.specifications"
+      ],
       "sources": [
         "mit:6.1020",
         "eth:252-0216",
@@ -9104,7 +9115,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.testing.black-box-testing",
+        "math.graph-theory.graph-basics"
+      ],
       "sources": [
         "mit:6.1020",
         "eth:252-0216",
@@ -9119,7 +9133,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.testing.black-box-testing",
+        "se.design.modularity-coupling"
+      ],
       "sources": [
         "mit:6.1020",
         "eth:252-0216",
@@ -9134,7 +9151,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.testing.structural-testing"
+      ],
       "sources": [
         "eth:252-0216"
       ],
@@ -9147,7 +9166,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.testing.unit-integration-testing",
+        "prog.program-reasoning.assertions"
+      ],
       "sources": [
         "eth:252-0027",
         "mit:6.1020"
@@ -9175,7 +9197,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.design.specifications"
+      ],
       "sources": [
         "cmu:17-313",
         "cam:Software and Security Engineering"
@@ -9189,7 +9213,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.design.modularity-coupling"
+      ],
       "sources": [
         "cmu:17-313",
         "cam:Software and Security Engineering"
@@ -9203,7 +9229,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.design.modularity-coupling",
+        "net.application.http-web"
+      ],
       "sources": [
         "cmu:17-313",
         "cam:Software and Security Engineering"
@@ -9217,7 +9246,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.requirements-architecture.architectural-styles",
+        "se.requirements-architecture.requirements-engineering"
+      ],
       "sources": [
         "cmu:17-313",
         "cam:Software and Security Engineering"
@@ -9245,7 +9277,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.requirements-architecture.requirements-engineering"
+      ],
       "sources": [
         "cmu:17-313",
         "epfl:The software enterprise - from ideas to products"
@@ -9259,7 +9293,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.process.development-processes"
+      ],
       "sources": [
         "cmu:17-313",
         "epfl:The software enterprise - from ideas to products"
@@ -9273,7 +9309,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.process.version-control-review",
+        "se.testing.unit-integration-testing"
+      ],
       "sources": [
         "cmu:17-313",
         "epfl:The software enterprise - from ideas to products"
@@ -9287,7 +9326,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "se.process.development-processes"
+      ],
       "sources": [
         "cmu:17-313",
         "epfl:The software enterprise - from ideas to products"
