@@ -412,7 +412,16 @@
     $('metro').innerHTML = svg + '</svg>';
 
     const link = id => `<a href="#" class="rm-link" data-nav="${esc(id)}">${esc(m.byId[id].name)}</a>`;
+    let current = null;
+    const clear = () => {
+      current = null;
+      document.querySelectorAll('.mt-link').forEach(e => { e.setAttribute('stroke', P.edge); e.setAttribute('stroke-opacity', .08); e.setAttribute('stroke-width', 1.2); });
+      document.querySelectorAll('.mt-st').forEach(g => g.classList.remove('sel'));
+      $('metro-detail').innerHTML = '';
+    };
     const select = id => {
+      current = id;
+      document.querySelectorAll('.mt-st').forEach(g => g.classList.toggle('sel', g.dataset.id === id));
       document.querySelectorAll('.mt-link').forEach(e => {
         const into = e.dataset.to === id, out = e.dataset.from === id;
         e.setAttribute('stroke', into ? P.module : out ? COLOR.learning : P.edge);
@@ -420,14 +429,15 @@
       });
       const md = m.byId[id], need = deps[id].filter(p => info[p].kind !== 'done'), opens = m.modules.filter(o => deps[o.id].includes(id));
       const L = ids => ids.length ? ids.map(link).join(', ') : '–';
-      $('metro-detail').innerHTML = `<div class="border rounded p-3"><div class="h6 mb-1">${esc(md.name)} <span class="badge text-bg-secondary ms-2">${KIND[info[id].kind]}</span></div>
+      $('metro-detail').innerHTML = `<div class="border rounded p-3"><div class="d-flex align-items-center mb-1"><div class="h6 mb-0">${esc(md.name)}</div><span class="badge text-bg-secondary ms-2">${KIND[info[id].kind]}</span>
+          <button type="button" class="btn-close ms-auto mt-close" aria-label="Deselect"></button></div>
         <div class="small text-body-secondary mb-2">Line: ${esc(m.areas[md.parent].name)} · ${info[id].done}/${info[id].total} topics done</div>
         <div class="small mb-1"><b>Needs first:</b> ${need.length ? L(need) : 'nothing, all prerequisites are done'}</div>
         <div class="small"><b>Opens up:</b> ${L(opens.map(o => o.id))}</div></div>`;
       const g = document.querySelector(`.mt-st[data-id="${CSS.escape(id)}"]`); if (g) g.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
     };
-    $('metro').onclick = e => { const g = e.target.closest('.mt-st'); if (g) select(g.dataset.id); };
-    $('metro-detail').onclick = e => { const n = e.target.closest('[data-nav]'); if (n) { e.preventDefault(); select(n.dataset.nav); } };
+    $('metro').onclick = e => { const g = e.target.closest('.mt-st'); if (!g || g.dataset.id === current) clear(); else select(g.dataset.id); };
+    $('metro-detail').onclick = e => { if (e.target.closest('.mt-close')) { clear(); return; } const n = e.target.closest('[data-nav]'); if (n) { e.preventDefault(); select(n.dataset.nav); } };
   }
 
   // Goal path: pick a topic or module, see everything that has to be learned first, in order, and the hours left.
