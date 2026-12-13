@@ -87,6 +87,12 @@
       "description": "Data models, query languages and database system internals."
     },
     {
+      "id": "bigdata",
+      "name": "Big Data & Cloud Computing",
+      "color": "#00a8ff",
+      "description": "Storing and processing data at scale on cloud infrastructure."
+    },
+    {
       "id": "se",
       "name": "Software Engineering",
       "color": "#778ca3",
@@ -1442,6 +1448,93 @@
       ],
       "anki_tag": "databases",
       "summary": "Document, key-value and graph data models and when to use them."
+    },
+    {
+      "id": "db.ir-indexing",
+      "name": "Text Indexing and Boolean Retrieval",
+      "parent": "db",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Information Retrieval",
+        "stanford:CS124"
+      ],
+      "anki_tag": "information-retrieval",
+      "summary": "Tokenisation, inverted indexes, index compression and Boolean queries over document collections."
+    },
+    {
+      "id": "db.ir-ranking",
+      "name": "Ranking and Search Evaluation",
+      "parent": "db",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Information Retrieval",
+        "stanford:CS124"
+      ],
+      "anki_tag": "information-retrieval",
+      "summary": "Vector-space and probabilistic ranking, link analysis and measuring search quality."
+    },
+    {
+      "id": "bigdata.cloud-infrastructure",
+      "name": "Cloud Infrastructure and Data Centers",
+      "parent": "bigdata",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Big Data",
+        "cmu:15-440",
+        "mit:6.1800"
+      ],
+      "anki_tag": "cloud",
+      "summary": "Data-center hardware, cloud service models, elasticity and the economics of renting compute."
+    },
+    {
+      "id": "bigdata.distributed-storage",
+      "name": "Distributed Storage at Scale",
+      "parent": "bigdata",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Big Data",
+        "epfl:CS-300",
+        "cmu:15-440"
+      ],
+      "anki_tag": "big-data",
+      "summary": "Object stores, distributed file systems and wide-column and key-value stores."
+    },
+    {
+      "id": "bigdata.batch-processing",
+      "name": "Batch Processing with MapReduce and Spark",
+      "parent": "bigdata",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Big Data",
+        "epfl:CS-300",
+        "cmu:15-440"
+      ],
+      "anki_tag": "big-data",
+      "summary": "Parallel processing of large datasets with MapReduce and dataflow engines such as Spark."
+    },
+    {
+      "id": "bigdata.streaming-analytics",
+      "name": "Stream Processing and Analytical Querying",
+      "parent": "bigdata",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Big Data",
+        "epfl:CS-300"
+      ],
+      "anki_tag": "big-data",
+      "summary": "Processing unbounded data streams, and data warehouses, lakehouses and OLAP at scale."
     },
     {
       "id": "se.design",
