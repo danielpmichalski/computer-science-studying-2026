@@ -2042,7 +2042,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.analysis.cost-models",
+        "math.logic-proofs.predicate-logic"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2057,7 +2060,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation",
+        "math.combinatorics.recurrences"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2072,7 +2078,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2087,7 +2095,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.sorting-searching.mergesort"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2102,7 +2112,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "prog.imperative.arrays-strings"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2132,7 +2144,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation",
+        "prog.program-reasoning.loop-invariants"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2147,7 +2162,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation",
+        "prog.program-reasoning.loop-invariants"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2162,7 +2180,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.sorting-searching.elementary-sorts",
+        "algo.design-paradigms.divide-and-conquer"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2177,7 +2198,11 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.design-paradigms.divide-and-conquer",
+        "algo.sorting-searching.elementary-sorts",
+        "prob.random-variables.expectation-variance"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2192,7 +2217,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.basic-data-structures.binary-heaps"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2207,7 +2234,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.analysis.lower-bounds"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2222,7 +2251,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.sorting-searching.quicksort"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2252,7 +2283,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.analysis.amortized-analysis"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2267,7 +2300,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation",
+        "prog.oop.classes-objects"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2282,7 +2318,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.basic-data-structures.linked-lists",
+        "algo.basic-data-structures.dynamic-arrays"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2297,7 +2336,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation",
+        "math.graph-theory.trees-connectivity"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2312,7 +2354,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.amortized-analysis",
+        "math.sets-relations.relations"
+      ],
       "sources": [
         "eth:252-0026"
       ],
@@ -2340,7 +2385,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.sorting-searching.binary-search",
+        "algo.basic-data-structures.linked-lists"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2355,7 +2403,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.binary-search-trees"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2370,7 +2420,11 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.asymptotic-notation",
+        "math.number-theory-algebra.modular-arithmetic",
+        "prob.random-variables.expectation-variance"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2385,7 +2439,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.hash-functions",
+        "algo.basic-data-structures.linked-lists"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2400,7 +2457,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.binary-search-trees",
+        "prob.random-variables.expectation-variance"
+      ],
       "sources": [
         "eth:252-0209"
       ],
@@ -2428,7 +2488,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.design-paradigms.induction-design",
+        "algo.analysis.master-theorem"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2443,7 +2506,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.sorting-searching.mergesort"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2458,7 +2523,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.design-paradigms.induction-design",
+        "algo.analysis.asymptotic-notation"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0057"
@@ -2472,7 +2540,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.induction",
+        "prog.imperative.procedures-recursion"
+      ],
       "sources": [
         "eth:252-0026"
       ],
@@ -2500,7 +2571,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.design-paradigms.divide-and-conquer"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2515,7 +2588,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2530,7 +2605,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2545,7 +2622,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dynamic-programming.dp-principles",
+        "algo.graph-paths.topological-sort"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2575,7 +2655,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "math.graph-theory.graph-basics",
+        "algo.basic-data-structures.linked-lists"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2590,7 +2673,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.graph-representations",
+        "algo.basic-data-structures.stacks-queues"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2605,7 +2691,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bfs-dfs"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2620,7 +2708,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.topological-sort"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2635,7 +2725,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bfs-dfs",
+        "algo.basic-data-structures.binary-heaps"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2650,7 +2743,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.dijkstra",
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2665,7 +2761,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bellman-ford"
+      ],
       "sources": [
         "eth:252-0026",
         "mit:6.1210",
@@ -2696,7 +2794,12 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bfs-dfs",
+        "algo.basic-data-structures.union-find",
+        "algo.design-paradigms.greedy-algorithms",
+        "algo.basic-data-structures.binary-heaps"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -2712,7 +2815,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bfs-dfs"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -2728,7 +2833,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-advanced.max-flow"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -2744,7 +2851,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-advanced.max-flow",
+        "math.graph-theory.matchings-colourings"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -2760,7 +2870,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bfs-dfs",
+        "math.graph-theory.trees-connectivity"
+      ],
       "sources": [
         "eth:252-0030"
       ],
@@ -2789,7 +2902,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.expectation-variance",
+        "algo.analysis.asymptotic-notation"
+      ],
       "sources": [
         "eth:252-0030",
         "cam:Randomised Algorithms",
@@ -2804,7 +2920,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.randomized.las-vegas-monte-carlo",
+        "math.number-theory-algebra.modular-arithmetic"
+      ],
       "sources": [
         "eth:252-0030",
         "cam:Randomised Algorithms"
@@ -2818,7 +2937,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.randomized.las-vegas-monte-carlo",
+        "algo.graph-advanced.min-cut"
+      ],
       "sources": [
         "eth:252-0209",
         "eth:252-0030"
@@ -2832,7 +2954,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.randomized.las-vegas-monte-carlo",
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "eth:252-0030"
       ],
@@ -2845,7 +2970,12 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.randomized.las-vegas-monte-carlo",
+        "math.number-theory-algebra.rings-fields",
+        "algo.graph-advanced.bipartite-matching",
+        "math.eigen-svd.determinants"
+      ],
       "sources": [
         "eth:252-0209"
       ],
@@ -2871,7 +3001,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.sorting-searching.mergesort",
+        "math.matrices-linear-systems.vectors"
+      ],
       "sources": [
         "eth:252-0030",
         "eth:252-0209"
@@ -2885,7 +3018,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.randomized.las-vegas-monte-carlo",
+        "math.matrices-linear-systems.vectors"
+      ],
       "sources": [
         "eth:252-0030"
       ],
@@ -2898,7 +3034,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.binary-search-trees",
+        "math.matrices-linear-systems.vectors",
+        "algo.randomized.las-vegas-monte-carlo"
+      ],
       "sources": [
         "eth:252-0209"
       ],
@@ -2925,7 +3065,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.master-theorem",
+        "conc.parallel-models.speedup-laws"
+      ],
       "sources": [
         "cmu:15-210",
         "eth:252-0029"
@@ -2939,7 +3082,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.parallel.work-span"
+      ],
       "sources": [
         "cmu:15-210",
         "eth:252-0029"
@@ -2953,7 +3098,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.parallel.parallel-reduce-scan",
+        "algo.sorting-searching.mergesort"
+      ],
       "sources": [
         "cmu:15-210",
         "eth:252-0029"
@@ -2967,7 +3115,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "algo.parallel.parallel-reduce-scan",
+        "algo.graph-paths.bfs-dfs"
+      ],
       "sources": [
         "cmu:15-210"
       ],
@@ -2995,7 +3146,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.vector-spaces.subspaces-bases"
+      ],
       "sources": [
         "eth:252-0209",
         "mit:6.1220",
@@ -3010,7 +3163,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.optimization-approximation.linear-programming"
+      ],
       "sources": [
         "eth:252-0209",
         "mit:6.1220",
@@ -3025,7 +3180,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.complexity.np-completeness",
+        "algo.design-paradigms.greedy-algorithms"
+      ],
       "sources": [
         "eth:252-0209",
         "mit:6.1220",
@@ -3040,7 +3198,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.optimization-approximation.approximation-basics",
+        "algo.optimization-approximation.lp-duality"
+      ],
       "sources": [
         "eth:252-0209",
         "mit:6.1220",
@@ -3055,7 +3216,11 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-advanced.minimum-spanning-trees",
+        "math.graph-theory.eulerian-hamiltonian",
+        "math.graph-theory.matchings-colourings"
+      ],
       "sources": [
         "eth:252-0030"
       ],
@@ -3081,7 +3246,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.analysis.amortized-analysis",
+        "theory.automata.dfa"
+      ],
       "sources": [
         "cmu:02-614"
       ],
@@ -3094,7 +3262,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.hash-functions",
+        "algo.randomized.las-vegas-monte-carlo"
+      ],
       "sources": [
         "cmu:02-614"
       ],
@@ -3107,7 +3278,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dynamic-programming.sequence-dp",
+        "algo.string-matching.kmp"
+      ],
       "sources": [
         "cmu:02-614"
       ],
@@ -3133,7 +3307,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.binary-search-trees"
+      ],
       "sources": [
         "cmu:02-614"
       ],
@@ -3146,7 +3322,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "algo.string-indexes.tries"
+      ],
       "sources": [
         "cmu:02-614"
       ],
@@ -3159,7 +3337,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.string-indexes.tries",
+        "algo.sorting-searching.linear-time-sorting"
+      ],
       "sources": [
         "cmu:02-614"
       ],
@@ -3172,7 +3353,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "algo.string-indexes.suffix-arrays"
+      ],
       "sources": [
         "cmu:02-614"
       ],
