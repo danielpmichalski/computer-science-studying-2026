@@ -6778,7 +6778,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.architecture.packet-switching",
+        "conc.message-passing.channels-actors"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6793,7 +6796,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.architecture.socket-programming",
+        "dist.models-time.system-failure-models"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6808,7 +6814,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.models-time.system-failure-models",
+        "math.sets-relations.relations"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6823,7 +6832,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.models-time.system-failure-models",
+        "net.transport.udp-multiplexing"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6838,7 +6850,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "dist.models-time.rpc",
+        "net.application.dns"
+      ],
       "sources": [
         "eth:252-0217"
       ],
@@ -6866,7 +6881,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "db.transactions.acid-serializability",
+        "dist.models-time.system-failure-models"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6881,7 +6899,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.models-time.system-failure-models"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6896,7 +6916,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "dist.consensus.leader-election",
+        "dist.replication.replication-strategies"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6911,7 +6934,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.consensus.paxos"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6941,7 +6966,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.models-time.system-failure-models"
+      ],
       "sources": [
         "eth:252-0217",
         "eth:252-0063",
@@ -6957,7 +6984,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.replication.replication-strategies",
+        "conc.lock-free.linearizability",
+        "dist.models-time.logical-clocks"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6972,7 +7003,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "dist.replication.consistency-models"
+      ],
       "sources": [
         "eth:252-0217",
         "cam:Concurrent and Distributed Systems",
@@ -6987,7 +7020,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "dist.replication.consistency-models"
+      ],
       "sources": [
         "cam:Concurrent and Distributed Systems"
       ],
