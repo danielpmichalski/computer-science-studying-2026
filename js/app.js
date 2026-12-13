@@ -311,22 +311,44 @@
     });
     $('roadmap').innerHTML = svg + '</svg>';
 
-    const select = id => {
+    const hist = [];                                   // visited modules, for the Back button
+    const link = id => `<a href="#" class="rm-link" data-nav="${esc(id)}">${esc(m.byId[id].name)}</a>`;
+    const links = ids => ids.length ? ids.map(link).join(', ') : '–';
+    const topicDetail = tid => {
+      const t = m.byId[tid], un = m.isUnlocked(t), rq = (t.requires || []).filter(r => m.byId[r]);
+      return `<div class="rm-topic mt-2 p-2 rounded"><b>${esc(t.name)}</b>
+        <span class="badge ms-2" style="background:${COLOR[m.state(t)]};color:${P.ink}">${LABEL[m.state(t)]}</span>${un ? '<span class="badge ms-1 text-bg-info">unlocked</span>' : ''}
+        <span class="text-body-secondary ms-2">~${HOURS[t.weight] || '?'} h</span>
+        <div>${esc(t.summary || '')}</div>
+        <div class="text-body-secondary">Needs: ${rq.length ? rq.map(r => `${esc(m.byId[r].name)} (${link(m.byId[r].kind === 'module' ? r : m.byId[r].parent)})`).join(', ') : 'nothing'}</div></div>`;
+    };
+    const select = (id, push = true, topic = null) => {
+      if (push && hist[hist.length - 1] !== id) hist.push(id);
       document.querySelectorAll('.rm-edge').forEach(e => {
         const into = e.dataset.to === id, out = e.dataset.from === id;
         e.setAttribute('stroke', into ? P.module : out ? COLOR.learning : P.edge);
         e.setAttribute('stroke-opacity', into || out ? 1 : .25); e.setAttribute('stroke-width', into || out ? 2.4 : 1.3);
       });
+      document.querySelectorAll('.rm-box').forEach(g => g.classList.toggle('sel', g.dataset.id === id));
+      const box = document.querySelector(`.rm-box[data-id="${CSS.escape(id)}"]`);
+      if (box && push) box.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
       const md = m.byId[id], need = missing(id), opens = m.modules.filter(o => deps[o.id].includes(id));
-      const names = ids => ids.map(x => esc(m.byId[x]?.name || x.name)).join(', ') || '–';
-      $('roadmap-detail').innerHTML = `<div class="border rounded p-3"><div class="h6 mb-1">${esc(md.name)}
-        <span class="badge text-bg-secondary ms-2">${KIND[info[id].kind]}</span></div>
-        <div class="small text-body-secondary mb-2">${esc(m.areas[md.parent].name)} · ${info[id].done}/${info[id].total} topics done</div>
-        <div class="small mb-1"><b>Needs first:</b> ${need.length ? names(need) : 'nothing, all prerequisites are done'}</div>
-        <div class="small mb-2"><b>Opens up:</b> ${opens.length ? opens.map(o => esc(o.name)).join(', ') : '–'}</div>
-        <div class="small">${(m.kids[id] || []).map(t => `<span class="me-3 d-inline-block"><span class="dot" style="background:${COLOR[m.state(t)]}${m.isUnlocked(t) ? ';outline:2px solid ' + COLOR.unlocked : ''}"></span>${esc(t.name)}</span>`).join('')}</div></div>`;
+      $('roadmap-detail').innerHTML = `<div class="border rounded p-3">
+        <div class="d-flex align-items-center gap-2 mb-1">
+          ${hist.length > 1 ? '<button class="btn btn-sm btn-outline-secondary rm-back" type="button">← Back</button>' : ''}
+          <div class="h6 mb-0">${esc(md.name)}</div><span class="badge text-bg-secondary">${KIND[info[id].kind]}</span></div>
+        <div class="small text-body-secondary mb-2">Area: ${esc(m.areas[md.parent].name)} · ${info[id].done}/${info[id].total} topics in this module done${info[id].kind === 'available' || info[id].kind === 'progress' ? ` · ${(m.kids[id] || []).filter(m.isUnlocked).length} ready to start now, the rest wait for their own prerequisites` : ''}</div>
+        <div class="small mb-1"><b>Needs first:</b> ${need.length ? links(need) : 'nothing, all prerequisites are done'}</div>
+        <div class="small mb-2"><b>Opens up:</b> ${links(opens.map(o => o.id))}</div>
+        <div class="small">${(m.kids[id] || []).map(t => `<button type="button" class="rm-t btn btn-link btn-sm p-0 me-3 text-decoration-none${t.id === topic ? ' fw-bold' : ''}" data-topic="${esc(t.id)}"><span class="dot" style="background:${COLOR[m.state(t)]}${m.isUnlocked(t) ? ';outline:2px solid ' + COLOR.unlocked : ''}"></span>${esc(t.name)}</button>`).join('')}</div>
+        <div class="small">${topic ? topicDetail(topic) : ''}</div></div>`;
     };
     $('roadmap').onclick = e => { const g = e.target.closest('.rm-box'); if (g) select(g.dataset.id); };
+    $('roadmap-detail').onclick = e => {
+      const nav = e.target.closest('[data-nav]'), tp = e.target.closest('[data-topic]');
+      if (e.target.closest('.rm-back')) { hist.pop(); select(hist[hist.length - 1], false); e.preventDefault(); return; }
+      if (nav) { e.preventDefault(); select(nav.dataset.nav); } else if (tp) select(hist[hist.length - 1], false, tp.dataset.topic);
+    };
   }
 
   // Curriculum map: areas + modules by default; click to drill down (area -> modules + topics -> topics).
