@@ -351,6 +351,81 @@
     };
   }
 
+  // Metro map: every area is a coloured line, modules are stations, cross-area prerequisites are interchange links.
+  function renderMetro(m) {
+    const modOf = id => { const t = m.byId[id]; return !t ? null : t.kind === 'module' ? t.id : t.parent; };
+    const deps = {};
+    m.modules.forEach(md => {
+      const set = new Set(), add = r => { const x = modOf(r); if (x && x !== md.id) set.add(x); };
+      (md.requires || []).forEach(add);
+      (m.kids[md.id] || []).forEach(t => (t.requires || []).forEach(add));
+      deps[md.id] = [...set];
+    });
+    const depth = {}, busy = new Set();
+    const col = id => {
+      if (id in depth) return depth[id];
+      if (busy.has(id)) return 0;
+      busy.add(id); const d = Math.max(0, ...deps[id].map(p => col(p) + 1)); busy.delete(id); return (depth[id] = d);
+    };
+    m.modules.forEach(md => col(md.id));
+    const info = Object.fromEntries(m.modules.map(md => [md.id, moduleInfo(m, md)]));
+
+    const CW = 150, LH = 84, LX = 190;
+    const pos = {}, lanes = []; let y = 0, maxN = 0;
+    Object.values(m.areas).forEach(a => {
+      const ms = m.modules.filter(md => md.parent === a.id).sort((p, q) => depth[p.id] - depth[q.id]); if (!ms.length) return;
+      ms.forEach((md, k) => { pos[md.id] = { x: LX + k * CW, y: y + 34 }; });
+      lanes.push({ a, y, h: LH, ms }); y += LH; maxN = Math.max(maxN, ms.length);
+    });
+    const W = LX + maxN * CW + 20, H = y + 10;
+    const FILLK = { done: COLOR.done, progress: COLOR.learning, available: P.card, locked: P.card };
+    let svg = `<svg id="metro-svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="inherit">`;
+    lanes.forEach((l, i) => {
+      svg += `<rect x="0" y="${l.y}" width="${W}" height="${l.h}" fill="${i % 2 ? P.laneB : P.laneA}"/>`;
+      const words = l.a.name.split(' '), lines = []; let cur = '';
+      words.forEach(w => { if ((cur + ' ' + w).trim().length > 20) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }); lines.push(cur);
+      lines.forEach((t, k) => { svg += `<text x="14" y="${l.y + l.h / 2 + (k - (lines.length - 1) / 2) * 15 + 4}" fill="${l.a.color}" font-size="12.5" font-weight="650">${esc(t)}</text>`; });
+    });
+    // interchange links first (under the lines)
+    m.modules.forEach(md => deps[md.id].forEach(p => {
+      if (m.byId[p].parent === md.parent) return;
+      const a = pos[p], b = pos[md.id], c = Math.max(40, Math.abs(b.x - a.x) / 2);
+      svg += `<path class="mt-link" data-from="${esc(p)}" data-to="${esc(md.id)}" d="M${a.x} ${a.y}C${a.x + c} ${a.y},${b.x - c} ${b.y},${b.x} ${b.y}" fill="none" stroke="${P.edge}" stroke-opacity=".08" stroke-width="1.2" stroke-dasharray="4 3"/>`;
+    }));
+    // the lines
+    lanes.forEach(l => {
+      const f = pos[l.ms[0].id], e = pos[l.ms[l.ms.length - 1].id];
+      svg += `<path d="M${f.x} ${f.y}L${e.x} ${e.y}" fill="none" stroke="${l.a.color}" stroke-width="7" stroke-linecap="round"/>`;
+    });
+    m.modules.forEach(md => {
+      const q = pos[md.id], i = info[md.id], a = m.areas[md.parent], hub = deps[md.id].some(p => m.byId[p].parent !== md.parent) || m.modules.some(o => o.parent !== md.parent && deps[o.id].includes(md.id));
+      const name = md.name.length > 21 ? md.name.slice(0, 20) + '…' : md.name;
+      svg += `<g class="mt-st" data-id="${esc(md.id)}" style="cursor:pointer"><title>${esc(md.name)} · ${KIND[i.kind]} · ${i.done}/${i.total}</title>
+        <circle cx="${q.x}" cy="${q.y}" r="${hub ? 10 : 8}" fill="${FILLK[i.kind]}" stroke="${i.kind === 'available' ? COLOR.unlocked : i.kind === 'locked' ? a.color : P.bg}" stroke-width="${i.kind === 'available' ? 4 : 3}"/>
+        ${hub ? `<circle cx="${q.x}" cy="${q.y}" r="${i.kind === 'available' ? 10 : 8}" fill="none" stroke="${a.color}" stroke-width="2" opacity="0"/>` : ''}
+        <text x="${q.x}" y="${q.y + 24}" text-anchor="middle" font-size="10.5" fill="${i.kind === 'locked' ? P.lockedText : P.text}">${esc(name)}</text></g>`;
+    });
+    $('metro').innerHTML = svg + '</svg>';
+
+    const link = id => `<a href="#" class="rm-link" data-nav="${esc(id)}">${esc(m.byId[id].name)}</a>`;
+    const select = id => {
+      document.querySelectorAll('.mt-link').forEach(e => {
+        const into = e.dataset.to === id, out = e.dataset.from === id;
+        e.setAttribute('stroke', into ? P.module : out ? COLOR.learning : P.edge);
+        e.setAttribute('stroke-opacity', into || out ? .95 : .08); e.setAttribute('stroke-width', into || out ? 2.4 : 1.2);
+      });
+      const md = m.byId[id], need = deps[id].filter(p => info[p].kind !== 'done'), opens = m.modules.filter(o => deps[o.id].includes(id));
+      const L = ids => ids.length ? ids.map(link).join(', ') : '–';
+      $('metro-detail').innerHTML = `<div class="border rounded p-3"><div class="h6 mb-1">${esc(md.name)} <span class="badge text-bg-secondary ms-2">${KIND[info[id].kind]}</span></div>
+        <div class="small text-body-secondary mb-2">Line: ${esc(m.areas[md.parent].name)} · ${info[id].done}/${info[id].total} topics done</div>
+        <div class="small mb-1"><b>Needs first:</b> ${need.length ? L(need) : 'nothing, all prerequisites are done'}</div>
+        <div class="small"><b>Opens up:</b> ${L(opens.map(o => o.id))}</div></div>`;
+      const g = document.querySelector(`.mt-st[data-id="${CSS.escape(id)}"]`); if (g) g.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    };
+    $('metro').onclick = e => { const g = e.target.closest('.mt-st'); if (g) select(g.dataset.id); };
+    $('metro-detail').onclick = e => { const n = e.target.closest('[data-nav]'); if (n) { e.preventDefault(); select(n.dataset.nav); } };
+  }
+
   // Curriculum map: areas + modules by default; click to drill down (area -> modules + topics -> topics).
   let sbRoot = null;                                   // null | { type: 'area' | 'module', id }
   function renderSunburst(m) {
@@ -488,7 +563,7 @@
     const last = m.sessions.length ? m.sessions[m.sessions.length - 1].date : null;
     $('updated').textContent = last ? 'Last session: ' + last : '';
 
-    const views = { 'tab-overview': () => renderOverview(m, st), 'tab-graph': () => renderGraph(m, st), 'tab-roadmap': () => renderRoadmap(m), 'tab-areas': () => renderAreas(m), 'tab-time': () => renderTime(m, st), 'tab-next': () => renderNext(m, st) };
+    const views = { 'tab-overview': () => renderOverview(m, st), 'tab-graph': () => renderGraph(m, st), 'tab-roadmap': () => renderRoadmap(m), 'tab-metro': () => renderMetro(m), 'tab-areas': () => renderAreas(m), 'tab-time': () => renderTime(m, st), 'tab-next': () => renderNext(m, st) };
     const done = new Set();
     const show = id => { if (!done.has(id)) { done.add(id); views[id](); } else Object.values(charts).forEach(c => c.resize()); };
     document.querySelectorAll('[data-bs-toggle="tab"]').forEach(b =>
