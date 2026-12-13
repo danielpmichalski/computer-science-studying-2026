@@ -185,13 +185,13 @@
       },
       legend: { bottom: 0, textStyle: { color: TXT }, data: [...STATES.map(s => LABEL[s]), 'Module'] },
       series: [{
-        type: 'graph', layout: 'force', roam: true, draggable: true, data: gnodes, top: 10, bottom: 45, left: 10, right: 10, zoom: .9,
+        type: 'graph', layout: 'force', roam: true, draggable: true, data: gnodes, symbol: 'circle', zoom: 1,
         categories: [...STATES.map(s => ({ name: LABEL[s], itemStyle: { color: COLOR[s] } })), { name: 'Module', itemStyle: { color: COLOR.module } }],
         links: edges.map(e => e.kind === 'req'
           ? { source: e.source, target: e.target, value: 1, lineStyle: { color: '#7FA6DE', opacity: .55, curveness: .1, width: 1.2 } }
           : { source: e.source, target: e.target, value: 8, lineStyle: { color: '#2a4a7a', opacity: .8, width: 1 }, symbol: ['none', 'none'] }),
         edgeSymbol: ['none', 'arrow'], edgeSymbolSize: 6, labelLayout: { hideOverlap: true },
-        force: { repulsion: 45, gravity: .1, edgeLength: [15, 70], friction: .2 },
+        force: { repulsion: 60, gravity: .1, edgeLength: [18, 80], friction: .2 },
         emphasis: { focus: 'adjacency', lineStyle: { width: 2 } }
       }]
     }, true);
