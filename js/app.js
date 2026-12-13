@@ -440,6 +440,47 @@
     $('metro-detail').onclick = e => { if (e.target.closest('.mt-close')) { clear(); return; } const n = e.target.closest('[data-nav]'); if (n) { e.preventDefault(); select(n.dataset.nav); } };
   }
 
+  // Goal path: pick a topic or module, see everything that has to be learned first, in order, and the hours left.
+  function renderGoal(m) {
+    const labelOf = n => n.kind === 'module' ? `Module: ${n.name}` : `${n.name} — ${m.moduleOf(n).name}`;
+    const items = [...m.modules, ...m.topics], byLabel = {};
+    items.forEach(n => { byLabel[labelOf(n)] = n; });
+    const inp = $('goal-input');
+    if (!$('goal-list').children.length) $('goal-list').innerHTML = Object.keys(byLabel).map(l => `<option value="${esc(l)}"></option>`).join('');
+    const draw = () => {
+      const t = byLabel[inp.value.trim()], out = $('goal-out');
+      if (!t) { out.innerHTML = '<p class="text-body-secondary mb-0">Choose a topic or a module above to see what you need to learn first.</p>'; return; }
+      const topicsOf = n => n.kind === 'module' ? (m.kids[n.id] || []) : [n];
+      const set = new Set(), todo = [...topicsOf(t)];
+      while (todo.length) {
+        const x = todo.pop(); if (set.has(x.id)) continue; set.add(x.id);
+        m.reqs(x).forEach(r => { const n = m.byId[r]; if (n) topicsOf(n).forEach(y => todo.push(y)); });
+      }
+      const nodes = [...set].map(id => m.byId[id]);
+      const fin = n => ['done', 'skip'].includes(m.state(n));
+      const lvl = {}, busy = new Set();
+      const L = n => {
+        if (n.id in lvl) return lvl[n.id];
+        if (busy.has(n.id)) return 0;
+        busy.add(n.id);
+        const d = Math.max(-1, ...m.reqs(n).flatMap(r => m.byId[r] ? topicsOf(m.byId[r]) : []).filter(y => set.has(y.id)).map(L)) + 1;
+        busy.delete(n.id); return (lvl[n.id] = d);
+      };
+      nodes.forEach(L);
+      const cols = [];
+      nodes.forEach(n => (cols[lvl[n.id]] = cols[lvl[n.id]] || []).push(n));
+      const left = nodes.filter(n => !fin(n)), hLeft = sum(left, m.hours), hAll = sum(nodes, m.hours);
+      const goalTopics = new Set(topicsOf(t).map(x => x.id));
+      const chip = n => `<div class="goal-chip${goalTopics.has(n.id) ? ' goal' : ''}${m.isUnlocked(n) ? ' ready' : ''}" title="${esc(n.summary || '')}">
+        <span class="dot" style="background:${COLOR[m.state(n)]}"></span>${esc(n.name)}<div class="small text-body-secondary">${esc(m.moduleOf(n).name)} · ~${HOURS[n.weight] || '?'} h</div></div>`;
+      out.innerHTML = `<div class="mb-3"><b>${esc(t.name)}</b>: ${nodes.length} topics on the way, <b>${left.length}</b> still to do, about <b>${fmtH(hLeft)}</b> of ${fmtH(hAll)} effort.
+        ${left.length ? '' : '<span class="badge text-bg-success ms-2">everything on the path is done</span>'}</div>
+        <div class="small text-body-secondary mb-2">Step 1 is what you can start with; each next step needs the previous ones. Blue ring = ready now, outlined = the goal itself.</div>
+        <div class="goal-cols">${cols.map((c, i) => `<div class="goal-col"><div class="small text-uppercase text-body-secondary mb-1">Step ${i + 1}</div>${c.map(chip).join('')}</div>`).join('')}</div>`;
+    };
+    inp.oninput = draw; inp.onchange = draw; draw();
+  }
+
   // Curriculum map: areas + modules by default; click to drill down (area -> modules + topics -> topics).
   let sbRoot = null;                                   // null | { type: 'area' | 'module', id }
   function renderSunburst(m) {
@@ -577,7 +618,7 @@
     const last = m.sessions.length ? m.sessions[m.sessions.length - 1].date : null;
     $('updated').textContent = last ? 'Last session: ' + last : '';
 
-    const views = { 'tab-overview': () => renderOverview(m, st), 'tab-graph': () => renderGraph(m, st), 'tab-roadmap': () => renderRoadmap(m), 'tab-metro': () => renderMetro(m), 'tab-areas': () => renderAreas(m), 'tab-time': () => renderTime(m, st), 'tab-next': () => renderNext(m, st) };
+    const views = { 'tab-overview': () => renderOverview(m, st), 'tab-graph': () => renderGraph(m, st), 'tab-roadmap': () => renderRoadmap(m), 'tab-metro': () => renderMetro(m), 'tab-goal': () => renderGoal(m), 'tab-areas': () => renderAreas(m), 'tab-time': () => renderTime(m, st), 'tab-next': () => renderNext(m, st) };
     const done = new Set();
     const show = id => { if (!done.has(id)) { done.add(id); views[id](); } else Object.values(charts).forEach(c => c.resize()); };
     document.querySelectorAll('[data-bs-toggle="tab"]').forEach(b =>
