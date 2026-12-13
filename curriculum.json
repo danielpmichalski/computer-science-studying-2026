@@ -5685,7 +5685,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prog.imperative.procedures-recursion",
+        "prog.imperative.arrays-strings"
+      ],
       "sources": [
         "eth:252-0061",
         "mit:6.1903",
@@ -5701,7 +5704,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sys.c-programming.c-basics"
+      ],
       "sources": [
         "eth:252-0061",
         "mit:6.1903",
@@ -5717,7 +5722,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.c-programming.pointers-arrays"
+      ],
       "sources": [
         "eth:252-0061",
         "mit:6.1903",
@@ -5733,7 +5740,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.c-programming.pointers-arrays"
+      ],
       "sources": [
         "eth:252-0061",
         "mit:6.1903",
@@ -5749,7 +5758,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.c-programming.manual-memory-management",
+        "arch.data-representation.integer-representation"
+      ],
       "sources": [
         "eth:252-0061",
         "mit:6.1903",
@@ -5780,7 +5792,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.isa.assembly-programming"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5795,7 +5809,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.machine-level.x86-basics"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5810,7 +5826,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sys.machine-level.assembly-control-flow",
+        "sys.c-programming.pointers-arrays"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5825,7 +5844,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.machine-level.procedures-stack"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5854,7 +5875,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.machine-level.procedures-stack"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213"
@@ -5868,7 +5891,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.exceptional-control-flow.exceptions-traps"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213"
@@ -5882,7 +5907,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.exceptional-control-flow.exceptions-traps"
+      ],
       "sources": [
         "cmu:15-213"
       ],
@@ -5895,7 +5922,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "sys.exceptional-control-flow.exceptions-traps"
+      ],
       "sources": [
         "cmu:15-213"
       ],
@@ -5923,7 +5952,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.cache-organization",
+        "sys.exceptional-control-flow.exceptions-traps"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5938,7 +5970,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.virtual-memory.address-translation"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5953,7 +5987,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sys.c-programming.manual-memory-management"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -5968,7 +6004,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.virtual-memory.address-translation",
+        "sys.exceptional-control-flow.unix-io"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213",
@@ -6000,7 +6039,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.virtual-memory.address-translation",
+        "sys.exceptional-control-flow.interrupts-devices"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6017,7 +6059,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.processes-scheduling.processes-context-switch",
+        "conc.shared-memory.threads-basics"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6034,7 +6079,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.processes-scheduling.processes-context-switch"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6051,7 +6098,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.processes-scheduling.processes-context-switch",
+        "sys.virtual-memory.memory-mapping"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6083,7 +6133,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.memory-technologies"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6098,7 +6150,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sys.file-systems.storage-devices",
+        "sys.exceptional-control-flow.unix-io"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6113,7 +6168,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.file-systems.file-system-design"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1810",
@@ -6143,7 +6200,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.processes-scheduling.inter-process-communication"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1800",
@@ -6158,7 +6217,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.processes-scheduling.processes-context-switch"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1800",
@@ -6173,7 +6234,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.os-architecture.protection-isolation",
+        "sys.virtual-memory.tlb"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1800",
@@ -6188,7 +6252,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.os-architecture.protection-isolation",
+        "sys.processes-scheduling.cpu-scheduling",
+        "sys.file-systems.file-system-design"
+      ],
       "sources": [
         "eth:252-0217",
         "mit:6.1800",
@@ -6217,7 +6285,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.processor-performance",
+        "sys.machine-level.x86-basics"
+      ],
       "sources": [
         "mit:6.1060",
         "cmu:15-213"
@@ -6231,7 +6302,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.performance-engineering.measurement-profiling",
+        "arch.memory-hierarchy.cache-aware-programming",
+        "arch.advanced-microarchitecture.simd-vector"
+      ],
       "sources": [
         "mit:6.1060",
         "cmu:15-213"
@@ -6245,7 +6320,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.performance-engineering.measurement-profiling",
+        "prob.statistical-inference.confidence-intervals"
+      ],
       "sources": [
         "mit:6.1060",
         "cmu:15-213"
