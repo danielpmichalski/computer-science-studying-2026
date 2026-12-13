@@ -11318,7 +11318,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.design-process.user-research"
+      ],
       "sources": [
         "eth:252-3110",
         "cam:Interaction Design",
@@ -11334,7 +11336,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.human-factors.perception-cognition"
+      ],
       "sources": [
         "eth:252-3110",
         "cam:Interaction Design",
@@ -11350,7 +11354,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "hci.design-process.interaction-design-principles"
+      ],
       "sources": [
         "eth:252-3110"
       ],
@@ -11393,7 +11399,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.human-factors.perception-cognition"
+      ],
       "sources": [
         "cam:Interaction Design",
         "cam:Further Human-Computer Interaction"
@@ -11407,7 +11415,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.human-factors.performance-models"
+      ],
       "sources": [
         "eth:252-3110",
         "cam:Interaction Design",
@@ -11422,7 +11432,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.human-factors.performance-models",
+        "algo.optimization-approximation.linear-programming"
+      ],
       "sources": [
         "eth:252-3110"
       ],
@@ -11450,7 +11463,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.design-process.ideation-prototyping"
+      ],
       "sources": [
         "eth:252-3110",
         "cam:Further Human-Computer Interaction",
@@ -11465,7 +11480,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.evaluation.usability-testing",
+        "prob.statistical-inference.hypothesis-testing"
+      ],
       "sources": [
         "eth:252-3110",
         "cam:Further Human-Computer Interaction",
@@ -11480,7 +11498,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "hci.evaluation.controlled-experiments"
+      ],
       "sources": [
         "eth:252-3110",
         "cam:Further Human-Computer Interaction",
