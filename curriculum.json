@@ -10504,7 +10504,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.dijkstra"
+      ],
       "sources": [
         "cmu:15-281",
         "mit:6.4100",
@@ -10520,7 +10522,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ai.search.uninformed-search"
+      ],
       "sources": [
         "cmu:15-281",
         "mit:6.4100",
@@ -10536,7 +10540,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ai.search.uninformed-search",
+        "ai.decision-making.bandits"
+      ],
       "sources": [
         "cmu:15-281",
         "mit:6.4100",
@@ -10567,7 +10574,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.design-paradigms.backtracking",
+        "ai.search.uninformed-search"
+      ],
       "sources": [
         "cmu:15-281",
         "mit:6.4110",
@@ -10582,7 +10592,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "fm.logic-deduction.resolution"
+      ],
       "sources": [
         "cmu:15-281",
         "mit:6.4110",
@@ -10597,7 +10609,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ai.search.heuristic-search",
+        "ai.constraints-logic.logical-agents"
+      ],
       "sources": [
         "cmu:15-281",
         "mit:6.4110",
@@ -10626,7 +10641,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.expectation-variance",
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "cmu:15-281",
         "stanford:CS221"
@@ -10640,7 +10658,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ai.decision-making.mdps"
+      ],
       "sources": [
         "cmu:15-281",
         "stanford:CS221"
@@ -10654,7 +10674,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "ai.decision-making.value-policy-iteration",
+        "ai.decision-making.bandits"
+      ],
       "sources": [
         "cmu:15-281",
         "stanford:CS221"
@@ -10668,7 +10691,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.tail-bounds-limits.chernoff-bounds"
+      ],
       "sources": [
         "cmu:15-281",
         "stanford:CS221"
@@ -10696,7 +10721,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.statistical-inference.maximum-likelihood"
+      ],
       "sources": [
         "cmu:11-411",
         "mit:6.8611"
@@ -10710,7 +10737,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ai.nlp.n-gram-language-models",
+        "ml.neural-networks.mlp"
+      ],
       "sources": [
         "cmu:11-411",
         "mit:6.8611"
@@ -10724,7 +10754,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.probabilistic.generative-classifiers",
+        "ai.nlp.word-embeddings"
+      ],
       "sources": [
         "cmu:11-411",
         "mit:6.8611"
@@ -10738,7 +10771,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "ml.deep-architectures.attention-transformers",
+        "ai.nlp.word-embeddings"
+      ],
       "sources": [
         "cmu:11-411",
         "mit:6.8611"
