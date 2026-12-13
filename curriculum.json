@@ -496,7 +496,7 @@
         "eth:252-0030",
         "mit:6.1200"
       ],
-      "summary": "Characterisations of trees, connected components and vertex and edge connectivity."
+      "summary": "Trees, k-connectivity, Menger's theorem, articulation points and bridges."
     },
     {
       "id": "math.graph-theory.eulerian-hamiltonian",
@@ -511,7 +511,7 @@
         "eth:252-0030",
         "mit:6.1200"
       ],
-      "summary": "When a graph has a closed walk through every edge or a cycle through every vertex."
+      "summary": "Eulerian tours, Hamiltonian cycles, Dirac's theorem and Gray codes."
     },
     {
       "id": "math.graph-theory.matchings-colourings",
@@ -526,7 +526,7 @@
         "eth:252-0030",
         "mit:6.1200"
       ],
-      "summary": "Hall's theorem, graph colouring and the chromatic number."
+      "summary": "Hall's theorem, greedy colouring, the chromatic number and Brooks' theorem."
     },
     {
       "id": "math.graph-theory.planar-graphs",
@@ -537,6 +537,7 @@
       "weight": 2,
       "requires": [],
       "sources": [
+        "eth:252-0030",
         "mit:6.1200"
       ],
       "summary": "Planarity, Euler's formula and its consequences."
@@ -877,6 +878,19 @@
       "summary": "The Riemann integral, the fundamental theorem of calculus and integration techniques."
     },
     {
+      "id": "math.single-variable-analysis.real-complex-numbers",
+      "name": "Real and Complex Numbers",
+      "parent": "math.single-variable-analysis",
+      "kind": "topic",
+      "level": 1,
+      "weight": 1,
+      "requires": [],
+      "sources": [
+        "eth:401-0212"
+      ],
+      "summary": "Completeness of the reals and arithmetic with complex numbers."
+    },
+    {
       "id": "math.multivariable-analysis",
       "name": "Multivariable Analysis",
       "parent": "math",
@@ -937,19 +951,17 @@
       "summary": "Integrating over regions in several dimensions and changing variables."
     },
     {
-      "id": "math.multivariable-analysis.odes",
-      "name": "Ordinary Differential Equations",
+      "id": "math.multivariable-analysis.vector-analysis",
+      "name": "Vector Analysis",
       "parent": "math.multivariable-analysis",
       "kind": "topic",
       "level": 2,
       "weight": 3,
       "requires": [],
       "sources": [
-        "eth:401-0213",
-        "cmu:21-266",
-        "ox:Continuous Mathematics"
+        "eth:401-0213"
       ],
-      "summary": "First-order and linear ordinary differential equations and their solution methods."
+      "summary": "Line and surface integrals and the theorems of Green, Gauss and Stokes."
     },
     {
       "id": "prob.probability-spaces",
@@ -2533,7 +2545,7 @@
         "mit:6.1220",
         "cmu:15-451"
       ],
-      "summary": "Maximum matchings in bipartite graphs via flows and augmenting paths."
+      "summary": "Maximum matchings via flows and augmenting paths, and disjoint paths as flow problems."
     },
     {
       "id": "algo.graph-advanced.articulation-points",
@@ -2574,11 +2586,10 @@
       "requires": [],
       "sources": [
         "eth:252-0030",
-        "eth:252-0209",
         "cam:Randomised Algorithms",
         "cmu:15-451"
       ],
-      "summary": "Randomized algorithms that are always correct versus probably correct, and amplification."
+      "summary": "Las Vegas and Monte Carlo algorithms, one- and two-sided error, and boosting success by repetition."
     },
     {
       "id": "algo.randomized.primality-testing",
@@ -2830,6 +2841,19 @@
         "cmu:15-451"
       ],
       "summary": "Approximating integer problems by solving and rounding their LP relaxations."
+    },
+    {
+      "id": "algo.optimization-approximation.metric-tsp-approximation",
+      "name": "Approximating the Metric TSP",
+      "parent": "algo.optimization-approximation",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:252-0030"
+      ],
+      "summary": "2- and 3/2-approximation algorithms for the travelling salesman problem."
     },
     {
       "id": "algo.string-matching",
@@ -5621,6 +5645,19 @@
       "summary": "Immutability, confinement and designing thread-safe classes."
     },
     {
+      "id": "conc.shared-memory.virtual-threads",
+      "name": "Virtual Threads",
+      "parent": "conc.shared-memory",
+      "kind": "topic",
+      "level": 1,
+      "weight": 1,
+      "requires": [],
+      "sources": [
+        "eth:252-0029"
+      ],
+      "summary": "Lightweight threads managed by the runtime instead of the OS."
+    },
+    {
       "id": "conc.synchronization",
       "name": "Locks and Synchronization Primitives",
       "parent": "conc",
@@ -5647,7 +5684,7 @@
       "sources": [
         "eth:252-0029"
       ],
-      "summary": "Implementing locks from reads and writes, e.g. Peterson and filter locks."
+      "summary": "Mutual exclusion from atomic registers (Peterson, filter lock) and hardware primitives."
     },
     {
       "id": "conc.synchronization.locks-granularity",
@@ -5679,7 +5716,7 @@
         "ox:Concurrent Programming",
         "epfl:Parallelism and concurrency in software"
       ],
-      "summary": "Higher-level synchronisation primitives and how to use them."
+      "summary": "Semaphores, monitors, condition variables and the producer-consumer pattern."
     },
     {
       "id": "conc.synchronization.readers-writers-barriers",
@@ -5759,7 +5796,7 @@
         "mit:6.5081",
         "stanford:CS149"
       ],
-      "summary": "Expressing parallelism as tasks and executing them with work stealing."
+      "summary": "Divide and conquer with executor services, task DAGs and the fork/join framework."
     },
     {
       "id": "conc.parallel-models.data-parallelism",
@@ -5854,6 +5891,19 @@
         "eth:252-0029"
       ],
       "summary": "What the Java memory model guarantees, and volatile and happens-before."
+    },
+    {
+      "id": "conc.lock-free.consensus-transactional-memory",
+      "name": "Consensus Numbers and Transactional Memory",
+      "parent": "conc.lock-free",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:252-0029"
+      ],
+      "summary": "Why some atomic primitives are more powerful than others, and transactional memory as an alternative to locks."
     },
     {
       "id": "conc.message-passing",
@@ -6227,6 +6277,19 @@
       "summary": "Writing networked programs with the sockets API."
     },
     {
+      "id": "net.architecture.network-monitoring",
+      "name": "Network Monitoring",
+      "parent": "net.architecture",
+      "kind": "topic",
+      "level": 2,
+      "weight": 1,
+      "requires": [],
+      "sources": [
+        "eth:252-0064"
+      ],
+      "summary": "Measuring and observing traffic in operational networks."
+    },
+    {
       "id": "net.application",
       "name": "Application Layer",
       "parent": "net",
@@ -6284,7 +6347,7 @@
         "cam:Computer Networking",
         "cmu:15-441"
       ],
-      "summary": "Distributing content with CDNs and peer-to-peer systems."
+      "summary": "Content delivery networks, video streaming and peer-to-peer distribution."
     },
     {
       "id": "net.transport",
@@ -6445,6 +6508,32 @@
         "stanford:CS144"
       ],
       "summary": "Address translation and the next version of IP."
+    },
+    {
+      "id": "net.network-layer.routing-security",
+      "name": "Routing Security",
+      "parent": "net.network-layer",
+      "kind": "topic",
+      "level": 2,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:252-0064"
+      ],
+      "summary": "Attacks on inter-domain routing such as prefix hijacking, and defences."
+    },
+    {
+      "id": "net.network-layer.path-aware-networking",
+      "name": "Path-Aware Networking (SCION)",
+      "parent": "net.network-layer",
+      "kind": "topic",
+      "level": 2,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:252-0064"
+      ],
+      "summary": "A secure Internet architecture in which senders choose network paths."
     },
     {
       "id": "net.link-layer",
