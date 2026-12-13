@@ -5,11 +5,35 @@
   const SAMPLE = new URLSearchParams(location.search).get('data') === 'sample';
   const BASE = SAMPLE ? 'sample/' : '';
   const HOURS = { 1: 0.75, 2: 1.5, 3: 4, 4: 8, 5: 12 };           // effort per weight, see docs/SCHEMA.md
-  const COLOR = { done: '#A3C1AD', learning: '#D2C295', todo: '#8A8B8C', skip: '#44546A', module: '#7FA6DE', unlocked: '#C41230' };
+  // Two themes. 'unlocked' (ready to study) is a bright blue on purpose: red reads as an error.
+  const PALETTES = {
+    dark: {
+      bg: '#0b1220', card: '#111a2c', card2: '#0e1626', border: '#223049', text: '#d7dfec', muted: '#8b9bb4', link: '#7fb0ff', ink: '#0b1220',
+      done: '#7fc59a', learning: '#e3b95c', todo: '#66758d', skip: '#3a4863', module: '#6ea8fe', unlocked: '#38bdf8',
+      laneA: '#0e1626', laneB: '#111b2f', availFill: '#0c2a45', lockedFill: '#0c1424', lockedText: '#6b7d99', lockedStroke: '#34455f',
+      edge: '#4a6a9e', arrow: '#5f86bd', nodeLine: '#2d4770', heatLo: '#16243d', navbar: 'rgba(11,18,32,.85)', pill: '#1c2c4a'
+    },
+    light: {
+      bg: '#f4f6fb', card: '#ffffff', card2: '#f7f9fd', border: '#dbe2ee', text: '#1d2a40', muted: '#5d6b82', link: '#1f5fbf', ink: '#10223d',
+      done: '#6fbf8b', learning: '#e0b04a', todo: '#a3aec0', skip: '#cdd5e1', module: '#2f6fd0', unlocked: '#0284c7',
+      laneA: '#f7f9fd', laneB: '#eef2f9', availFill: '#dff1fc', lockedFill: '#eceff5', lockedText: '#8592a8', lockedStroke: '#b4bfd0',
+      edge: '#8aa2c8', arrow: '#6f8cc0', nodeLine: '#b6c4dc', heatLo: '#e6ecf6', navbar: 'rgba(244,246,251,.85)', pill: '#e3eaf6'
+    }
+  };
+  let P = PALETTES.dark, COLOR = {}, TXT = '', LINE = '';
+  let themeName = 'dark';
+  function setTheme(name) {
+    themeName = name; P = PALETTES[name];
+    COLOR = { done: P.done, learning: P.learning, todo: P.todo, skip: P.skip, module: P.module, unlocked: P.unlocked };
+    TXT = P.text; LINE = P.border;
+    const r = document.documentElement;
+    r.setAttribute('data-bs-theme', name);
+    ['bg', 'card', 'card2', 'border', 'text', 'muted', 'link', 'unlocked', 'done', 'learning', 'availFill', 'lockedFill', 'lockedStroke', 'navbar', 'pill']
+      .forEach(k => r.style.setProperty('--c-' + k, P[k]));
+  }
   const LABEL = { done: 'Done', learning: 'Learning', todo: 'To do', skip: 'Skipped' };
   const STATES = ['done', 'learning', 'todo', 'skip'];
   const KIND = { done: 'Done', progress: 'In progress', available: 'Available now', locked: 'Locked' };
-  const TXT = '#cfd8e6', LINE = '#1c3a66';
 
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -91,8 +115,8 @@
     if (!charts[id]) charts[id] = echarts.init($(id), null, { renderer: 'canvas' });
     return charts[id];
   };
-  const base = { backgroundColor: 'transparent', textStyle: { color: TXT } };
-  const tip = { backgroundColor: '#0b2444', borderColor: LINE, textStyle: { color: '#e8eef7' } };
+  const base = () => ({ backgroundColor: 'transparent', textStyle: { color: TXT } });
+  const tip = () => ({ backgroundColor: P.card, borderColor: LINE, textStyle: { color: P.text } });
 
   const mix = (hex, into, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * (1 - t) + parseInt(into.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
 
@@ -120,11 +144,11 @@
       kpi('Forecast', `<span style="font-size:1.15rem">${fText}</span>`, f && !f.complete ? `~${Math.round(f.pace * 10) / 10} h/week pace` : '');
 
     chartOf('chart-status').setOption({
-      ...base, tooltip: { ...tip, trigger: 'item' },
+      ...base(), tooltip: { ...tip(), trigger: 'item' },
       legend: { bottom: 0, textStyle: { color: TXT } },
       series: [{
         type: 'pie', radius: ['42%', '62%'], center: ['50%', '45%'], avoidLabelOverlap: true,
-        label: { color: TXT, formatter: '{b}: {c}', overflow: 'none' }, itemStyle: { borderColor: '#0b2444', borderWidth: 2 },
+        label: { color: TXT, formatter: '{b}: {c}', overflow: 'none' }, itemStyle: { borderColor: P.card, borderWidth: 2 },
         data: STATES.map(s => ({ name: LABEL[s], value: st.counts[s], itemStyle: { color: COLOR[s] } }))
       }]
     });
@@ -137,11 +161,11 @@
     actual.push([dayKey(st.today), st.doneH]);
     const series = [{ name: 'Done', type: 'line', step: 'end', data: actual, showSymbol: false, areaStyle: { opacity: .25 }, lineStyle: { color: COLOR.done }, itemStyle: { color: COLOR.done } }];
     if (f && !f.complete) {
-      [['Fast pace', f.dates[0], '#7FA6DE'], ['Slow pace', f.dates[2], '#C41230']].forEach(([name, date, color]) =>
+      [['Fast pace', f.dates[0], P.module], ['Slow pace', f.dates[2], P.learning]].forEach(([name, date, color]) =>
         series.push({ name, type: 'line', data: [[dayKey(st.today), st.doneH], [dayKey(date), st.totalH]], showSymbol: false, lineStyle: { type: 'dashed', color }, itemStyle: { color } }));
     }
     chartOf('chart-forecast').setOption({
-      ...base, tooltip: { ...tip, trigger: 'axis' }, legend: { bottom: 0, textStyle: { color: TXT } },
+      ...base(), tooltip: { ...tip(), trigger: 'axis' }, legend: { bottom: 0, textStyle: { color: TXT } },
       grid: { left: 50, right: 20, top: 35, bottom: 50 },
       xAxis: { type: 'time', axisLine: { lineStyle: { color: LINE } } },
       yAxis: { type: 'value', name: 'effort (h)', splitLine: { lineStyle: { color: LINE } } },
@@ -156,54 +180,75 @@
   function renderGraph(m, st) {
     const sel = $('graph-area');
     if (!sel.options.length) {
-      sel.innerHTML = '<option value="">All areas</option>' + Object.values(m.areas).map(a => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join('');
+      sel.innerHTML = Object.values(m.areas).map(a => `<option value="${esc(a.id)}">${esc(a.name)}</option>`).join('');
       sel.onchange = () => renderGraph(m, st);
     }
     const area = sel.value;
-    const inArea = n => !area || m.areaOf(n).id === area;
-    const ids = new Set(m.nodes.filter(inArea).map(n => n.id));
-    const edges = [];
-    m.nodes.forEach(n => (n.requires || []).forEach(r => {
-      if (m.byId[r] && (ids.has(n.id) || ids.has(r))) { ids.add(n.id); ids.add(r); edges.push({ source: r, target: n.id, kind: 'req' }); }
-    }));
-    m.topics.filter(t => ids.has(t.id)).forEach(t => { ids.add(t.parent); });
-    m.nodes.filter(n => ids.has(n.id) && n.kind === 'topic').forEach(t => edges.push({ source: t.parent, target: t.id, kind: 'parent' }));
+    const own = m.topics.filter(t => m.areaOf(t).id === area);
+    const ids = new Set(own.map(t => t.id));
+    const ghosts = new Set();                          // prerequisites from other areas (shown faded)
+    own.forEach(t => (t.requires || []).forEach(r => { if (m.byId[r] && !ids.has(r)) ghosts.add(r); }));
+    ghosts.forEach(g => ids.add(g));
+    const order = [...own, ...[...ghosts].map(g => m.byId[g])];
+    const reqs = {};                                   // requires among shown nodes only
+    order.forEach(t => { reqs[t.id] = (t.requires || []).filter(r => ids.has(r)); });
 
+    // layer = longest prerequisite chain (cycles cut), columns left to right
+    const lvl = {}, busy = new Set();
+    const L = id => {
+      if (id in lvl) return lvl[id];
+      if (busy.has(id)) return 0;
+      busy.add(id); const d = Math.max(-1, ...reqs[id].map(L)) + 1; busy.delete(id); return (lvl[id] = d);
+    };
+    order.forEach(t => L(t.id));
+    const cols = [];
+    order.forEach(t => (cols[lvl[t.id]] = cols[lvl[t.id]] || []).push(t.id));
+    // reduce crossings: sweep columns by the average row of neighbours
+    const succ = {}; order.forEach(t => reqs[t.id].forEach(r => (succ[r] = succ[r] || []).push(t.id)));
+    const row = {}; const setRows = () => cols.forEach(c => c.forEach((id, i) => { row[id] = i; }));
+    setRows();
+    const bary = (id, nb) => { const n = (nb[id] || []).filter(x => x in row); return n.length ? sum(n, x => row[x]) / n.length : row[id]; };
+    for (let pass = 0; pass < 6; pass++) {
+      const idx = pass % 2 ? [...cols.keys()].reverse() : [...cols.keys()];
+      idx.forEach(ci => {
+        const nb = pass % 2 ? succ : reqs;
+        const key = Object.fromEntries(cols[ci].map(id => [id, bary(id, nb)]));
+        cols[ci].sort((x, y) => key[x] - key[y]);
+        cols[ci].forEach((id, i) => { row[id] = i; });
+      });
+    }
+    const COLW = 250, ROWH = 24, maxRows = Math.max(...cols.map(c => c.length));
+    const gw = Math.max(1000, cols.length * COLW + 80), gh = Math.max(560, maxRows * ROWH + 60);
+    const wrap = $('chart-graph');
+    wrap.style.width = gw + 'px'; wrap.style.height = gh + 'px';
     const chart = chartOf('chart-graph');
-    const w = chart.getWidth(), h = chart.getHeight();
-    const areaList = Object.keys(m.areas);
-    const gnodes = m.nodes.filter(n => ids.has(n.id)).map(n => {
-      const a = m.areaOf(n), ai = areaList.indexOf(a.id), ang = 2 * Math.PI * ai / areaList.length;
-      const isMod = n.kind === 'module', s = isMod ? null : m.state(n), un = !isMod && m.isUnlocked(n);
+    chart.resize({ width: gw, height: gh });
+    const gnodes = order.map(n => {
+      const a = m.areaOf(n), s = m.state(n), un = m.isUnlocked(n), ghost = ghosts.has(n.id), c = lvl[n.id];
+      const y = 30 + row[n.id] * ROWH + (maxRows - cols[c].length) * ROWH / 2;
       return {
-        id: n.id, name: n.name, category: isMod ? 4 : STATES.indexOf(s),
-        x: w / 2 + Math.cos(ang) * Math.min(w, h) * .3 + Math.random() * 40, y: h / 2 + Math.sin(ang) * Math.min(w, h) * .3 + Math.random() * 40,
-        symbolSize: isMod ? 20 : 7 + (n.weight || 1) * 3,
-        itemStyle: isMod ? { color: a.color, borderColor: '#fff', borderWidth: 1 } : un ? { borderColor: COLOR.unlocked, borderWidth: 3 } : undefined,
-        label: { show: isMod, color: TXT, fontSize: 11, position: 'right' },
-        tip: { n, a, s, un, isMod }
+        id: n.id, name: n.name, x: 40 + c * COLW, y, fixed: true, symbolSize: 9 + (n.weight || 1) * 2,
+        itemStyle: { color: COLOR[s], opacity: ghost ? .5 : 1, borderColor: un ? COLOR.unlocked : ghost ? a.color : P.card, borderWidth: un ? 3 : ghost ? 2 : 1 },
+        label: { show: true, position: 'right', color: ghost ? P.muted : TXT, fontSize: 11, width: COLW - 60, overflow: 'truncate' },
+        tip: { n, a, s, un, ghost }
       };
     });
+    const links = [];
+    order.forEach(t => reqs[t.id].forEach(r => links.push({ source: r, target: t.id, lineStyle: { color: P.edge, opacity: .55, width: 1.1, curveness: .12 } })));
     chart.setOption({
-      ...base,
+      ...base(),
       tooltip: {
-        ...tip, formatter: p => {
+        ...tip(), confine: true, formatter: p => {
           if (p.dataType === 'edge') return `${esc(m.byId[p.data.source].name)} → ${esc(m.byId[p.data.target].name)}`;
-          const { n, a, s, un, isMod } = p.data.tip;
-          return `<b>${esc(n.name)}</b><br><span style="color:${a.color}">${esc(a.name)}</span>` +
-            (isMod ? '<br>module' : `<br>${LABEL[s]}${un ? ' · unlocked' : ''} · ~${HOURS[n.weight] || '?'} h<br>${esc(n.summary || '')}`);
+          const { n, a, s, un, ghost } = p.data.tip;
+          return `<b>${esc(n.name)}</b><br><span style="color:${a.color}">${esc(a.name)}</span> · ${esc(m.moduleOf(n).name)}` +
+            `<br>${LABEL[s]}${un ? ' · unlocked' : ''}${ghost ? ' · prerequisite from another area' : ''} · ~${HOURS[n.weight] || '?'} h<br>${esc(n.summary || '')}`;
         }
       },
-      legend: { bottom: 0, textStyle: { color: TXT }, data: [...STATES.map(s => LABEL[s]), 'Module'] },
       series: [{
-        type: 'graph', layout: 'force', roam: true, draggable: true, data: gnodes, symbol: 'circle', zoom: 1,
-        categories: [...STATES.map(s => ({ name: LABEL[s], itemStyle: { color: COLOR[s] } })), { name: 'Module', itemStyle: { color: COLOR.module } }],
-        links: edges.map(e => e.kind === 'req'
-          ? { source: e.source, target: e.target, value: 1, lineStyle: { color: '#7FA6DE', opacity: .55, curveness: .1, width: 1.2 } }
-          : { source: e.source, target: e.target, value: 8, lineStyle: { color: '#2a4a7a', opacity: .8, width: 1 }, symbol: ['none', 'none'] }),
-        edgeSymbol: ['none', 'arrow'], edgeSymbolSize: 6, labelLayout: { hideOverlap: true },
-        force: { repulsion: 60, gravity: .1, edgeLength: [18, 80], friction: .2 },
-        emphasis: { focus: 'adjacency', lineStyle: { width: 2 } }
+        type: 'graph', layout: 'none', roam: false, data: gnodes, links, symbol: 'circle',
+        edgeSymbol: ['none', 'arrow'], edgeSymbolSize: 5,
+        emphasis: { focus: 'adjacency', lineStyle: { width: 2, opacity: 1, color: COLOR.module } }
       }]
     }, true);
   }
@@ -240,18 +285,18 @@
     });
     const W = LX + (Math.max(...Object.values(depth)) + 1) * CW + 10, H = y;
 
-    const FILL = { done: ['#A3C1AD', '#06182e', null], progress: ['#D2C295', '#06182e', null], available: ['#0f2d55', '#e8eef7', COLOR.unlocked], locked: ['#091a30', '#6f86a6', '#44566f'] };
+    const FILL = { done: [COLOR.done, P.ink, null], progress: [COLOR.learning, P.ink, null], available: [P.availFill, P.text, COLOR.unlocked], locked: [P.lockedFill, P.lockedText, P.lockedStroke] };
     let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" font-family="inherit"><defs>
-      <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5f86bd"/></marker></defs>`;
+      <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="${P.arrow}"/></marker></defs>`;
     lanes.forEach((l, i) => {
-      svg += `<rect x="0" y="${l.y}" width="${W}" height="${l.h}" fill="${i % 2 ? '#09203d' : '#0b2444'}"/><rect x="0" y="${l.y}" width="5" height="${l.h}" fill="${l.a.color}"/>`;
+      svg += `<rect x="0" y="${l.y}" width="${W}" height="${l.h}" fill="${i % 2 ? P.laneB : P.laneA}"/><rect x="0" y="${l.y}" width="5" height="${l.h}" fill="${l.a.color}"/>`;
       const words = l.a.name.split(' '), lines = []; let cur = '';
       words.forEach(w => { if ((cur + ' ' + w).trim().length > 17) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }); lines.push(cur);
       lines.forEach((t, k) => { svg += `<text x="14" y="${l.y + l.h / 2 + (k - (lines.length - 1) / 2) * 16 + 4}" fill="${l.a.color}" font-size="13" font-weight="600">${esc(t)}</text>`; });
     });
     m.modules.forEach(md => deps[md.id].forEach(p => {
       const a = pos[p], b = pos[md.id], x1 = a.x + BW, y1 = a.y + BH / 2, x2 = b.x, y2 = b.y + BH / 2, c = Math.max(30, Math.abs(x2 - x1) / 2);
-      svg += `<path class="rm-edge" data-from="${esc(p)}" data-to="${esc(md.id)}" d="M${x1} ${y1}C${x1 + c} ${y1},${x2 - c} ${y2},${x2} ${y2}" fill="none" stroke="#3b5f94" stroke-opacity=".55" stroke-width="1.3" marker-end="url(#arr)"/>`;
+      svg += `<path class="rm-edge" data-from="${esc(p)}" data-to="${esc(md.id)}" d="M${x1} ${y1}C${x1 + c} ${y1},${x2 - c} ${y2},${x2} ${y2}" fill="none" stroke="${P.edge}" stroke-opacity=".55" stroke-width="1.3" marker-end="url(#arr)"/>`;
     }));
     m.modules.forEach(md => {
       const p = pos[md.id], i = info[md.id], [fill, txt, stroke] = FILL[i.kind], light = i.kind === 'done' || i.kind === 'progress';
@@ -261,15 +306,15 @@
         <rect class="bx" x="${p.x}" y="${p.y}" width="${BW}" height="${BH}" rx="8" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="${i.kind === 'available' ? 2.5 : 1.2}"` : ''}${i.kind === 'locked' ? ' stroke-dasharray="4 3"' : ''}/>
         <text x="${p.x + 10}" y="${p.y + 20}" fill="${txt}" font-size="12.5" font-weight="600">${esc(name)}</text>
         <text x="${p.x + BW - 10}" y="${p.y + 20}" fill="${txt}" font-size="11" text-anchor="end" opacity=".85">${i.done}/${i.total}</text>
-        <rect x="${p.x + 10}" y="${p.y + 33}" width="${BW - 20}" height="5" rx="2.5" fill="${light ? '#00000033' : '#ffffff1f'}"/>
-        <rect x="${p.x + 10}" y="${p.y + 33}" width="${(BW - 20) * frac}" height="5" rx="2.5" fill="${light ? '#06182e' : COLOR.done}"/></g>`;
+        <rect x="${p.x + 10}" y="${p.y + 33}" width="${BW - 20}" height="5" rx="2.5" fill="${light ? '#00000026' : P.border}"/>
+        <rect x="${p.x + 10}" y="${p.y + 33}" width="${(BW - 20) * frac}" height="5" rx="2.5" fill="${light ? P.ink : COLOR.done}"/></g>`;
     });
     $('roadmap').innerHTML = svg + '</svg>';
 
     const select = id => {
       document.querySelectorAll('.rm-edge').forEach(e => {
         const into = e.dataset.to === id, out = e.dataset.from === id;
-        e.setAttribute('stroke', into ? '#7FA6DE' : out ? '#D2C295' : '#3b5f94');
+        e.setAttribute('stroke', into ? P.module : out ? COLOR.learning : P.edge);
         e.setAttribute('stroke-opacity', into || out ? 1 : .25); e.setAttribute('stroke-width', into || out ? 2.4 : 1.3);
       });
       const md = m.byId[id], need = missing(id), opens = m.modules.filter(o => deps[o.id].includes(id));
@@ -291,18 +336,18 @@
     const topicNode = t => {
       const un = m.isUnlocked(t);
       return { id: t.id, kind: 'topic', name: t.name, value: Math.max(m.hours(t), .1),
-        itemStyle: { color: COLOR[m.state(t)], borderColor: un ? COLOR.unlocked : '#06182e', borderWidth: un ? 2 : 1 },
+        itemStyle: { color: COLOR[m.state(t)], borderColor: un ? COLOR.unlocked : P.card, borderWidth: un ? 2 : 1 },
         tip: `${LABEL[m.state(t)]}${un ? ' · unlocked' : ''} · ~${fmtH(m.hours(t))}<br>${esc(t.summary || '')}` };
     };
     const moduleNode = (md, withTopics) => {
       const a = m.areas[md.parent], i = moduleInfo(m, md), ts = m.kids[md.id] || [];
       const node = { id: md.id, kind: 'module', name: md.name,
-        itemStyle: { color: i.kind === 'done' ? COLOR.done : i.kind === 'progress' ? COLOR.learning : i.kind === 'locked' ? mix(a.color, '#06182e', .6) : a.color },
+        itemStyle: { color: i.kind === 'done' ? COLOR.done : i.kind === 'progress' ? COLOR.learning : i.kind === 'locked' ? mix(a.color, P.bg, .6) : a.color },
         tip: `${KIND[i.kind]} · ${i.done}/${i.total} topics done · ${fmtH(hrs(ts))}` };
       if (withTopics) node.children = ts.map(topicNode); else node.value = Math.max(hrs(ts), .1);
       return node;
     };
-    const lab = { color: '#e8eef7', textBorderColor: '#06182e', textBorderWidth: 2, fontSize: 10 };
+    const lab = { color: '#f2f6fc', textBorderColor: 'rgba(8,14,26,.85)', textBorderWidth: 2, fontSize: 10 };
     let data, levels, path = 'All areas';
     if (!sbRoot) {
       data = Object.values(m.areas).map(a => {
@@ -324,9 +369,9 @@
     $('sb-back').classList.toggle('d-none', !sbRoot);
     const chart = chartOf('chart-sunburst');
     chart.setOption({
-      ...base, tooltip: { ...tip, formatter: p => `<b>${esc(p.name)}</b><br>${p.data.tip || ''}` },
+      ...base(), tooltip: { ...tip(), formatter: p => `<b>${esc(p.name)}</b><br>${p.data.tip || ''}` },
       series: [{ type: 'sunburst', data, radius: ['6%', '95%'], sort: undefined, nodeClick: false, emphasis: { focus: 'ancestor' },
-        itemStyle: { borderColor: '#06182e', borderWidth: 1 }, levels }]
+        itemStyle: { borderColor: P.card, borderWidth: 1 }, levels }]
     }, true);
     chart.off('click');
     chart.on('click', p => {
@@ -345,7 +390,7 @@
     const list = Object.values(m.areas);
     const sumH = (a, s) => sum(m.topics.filter(t => m.areaOf(t).id === a.id && m.state(t) === s), m.hours);
     chartOf('chart-bars').setOption({
-      ...base, tooltip: { ...tip, trigger: 'axis', axisPointer: { type: 'shadow' } },
+      ...base(), tooltip: { ...tip(), trigger: 'axis', axisPointer: { type: 'shadow' } },
       legend: { bottom: 0, textStyle: { color: TXT } }, grid: { left: 200, right: 20, top: 20, bottom: 50 },
       xAxis: { type: 'value', splitLine: { lineStyle: { color: LINE } } },
       yAxis: { type: 'category', inverse: true, data: list.map(a => a.name), axisLabel: { color: TXT, width: 185, overflow: 'truncate' } },
@@ -358,9 +403,9 @@
     const start = new Date(Math.max(addDays(today, -7 * 26 + 1), addDays(firstDay, -((firstDay.getDay() + 6) % 7) - 14)));
     const data = Object.entries(st.byDay).filter(([d]) => parseDay(d) >= start).map(([d, h]) => [d, Math.round(h * 100) / 100]);
     chartOf('chart-calendar').setOption({
-      ...base, tooltip: { ...tip, formatter: p => `${p.value[0]}: ${fmtH(p.value[1])}` },
-      visualMap: { min: 0, max: Math.max(2, ...data.map(d => d[1])), show: false, inRange: { color: ['#12305c', '#A3C1AD'] } },
-      calendar: { range: [dayKey(start), dayKey(today)], cellSize: ['auto', 22], top: 30, left: 40, right: 10, itemStyle: { color: '#0d2547', borderColor: '#06182e', borderWidth: 2 },
+      ...base(), tooltip: { ...tip(), formatter: p => `${p.value[0]}: ${fmtH(p.value[1])}` },
+      visualMap: { min: 0, max: Math.max(2, ...data.map(d => d[1])), show: false, inRange: { color: [P.heatLo, COLOR.done] } },
+      calendar: { range: [dayKey(start), dayKey(today)], cellSize: ['auto', 22], top: 30, left: 40, right: 10, itemStyle: { color: P.heatLo, borderColor: P.card, borderWidth: 2 },
         splitLine: { show: false }, yearLabel: { show: false }, dayLabel: { color: TXT, firstDay: 1 }, monthLabel: { color: TXT } },
       series: [{ type: 'heatmap', coordinateSystem: 'calendar', data }]
     }, true);
@@ -372,10 +417,10 @@
       return Math.round(sum(m.sessions.filter(s => { const d = parseDay(s.date); return d >= w && d < e; }), s => s.minutes) / 60 * 10) / 10;
     });
     chartOf('chart-weekly').setOption({
-      ...base, tooltip: { ...tip, trigger: 'axis' }, grid: { left: 45, right: 15, top: 20, bottom: 30 },
+      ...base(), tooltip: { ...tip(), trigger: 'axis' }, grid: { left: 45, right: 15, top: 20, bottom: 30 },
       xAxis: { type: 'category', data: weeks.map(w => `${pad(w.getDate())}.${pad(w.getMonth() + 1)}`), axisLine: { lineStyle: { color: LINE } } },
       yAxis: { type: 'value', axisLabel: { formatter: '{value} h' }, splitLine: { lineStyle: { color: LINE } } },
-      series: [{ type: 'bar', data: weekH, itemStyle: { color: '#7FA6DE' } }]
+      series: [{ type: 'bar', data: weekH, itemStyle: { color: P.module, borderRadius: [4, 4, 0, 0] } }]
     }, true);
 
     const rows = m.sessions.slice(-10).reverse().map(s =>
@@ -390,7 +435,7 @@
       const a = m.areaOf(t);
       return `<div class="list-group-item d-flex justify-content-between align-items-start">
         <div><div><span class="dot" style="background:${a.color}"></span><b>${esc(t.name)}</b>
-          ${m.state(t) === 'learning' ? '<span class="badge ms-2" style="background:' + COLOR.learning + ';color:#06182e">learning</span>' : ''}</div>
+          ${m.state(t) === 'learning' ? '<span class="badge ms-2" style="background:' + COLOR.learning + ';color:' + P.ink + '">learning</span>' : ''}</div>
           <div class="small text-body-secondary">${esc(a.name)} · ${esc(m.moduleOf(t).name)}</div>
           <div class="small">${esc(t.summary || '')}</div></div>
         <span class="badge text-bg-secondary">~${HOURS[t.weight] || '?'} h</span></div>`;
@@ -398,7 +443,13 @@
   }
 
   // ---------- boot ----------
+  function initialTheme() {
+    let t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) { /* storage unavailable */ }
+    return t === 'light' || t === 'dark' ? t : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  }
   async function main() {
+    setTheme(initialTheme());
     let cur, prog;
     try { [cur, prog] = await Promise.all([getJson(BASE + 'curriculum.json'), getJson(BASE + 'progress.json')]); }
     catch (e) { $('notice').innerHTML = `<div class="alert alert-danger">Could not load the data: ${esc(e.message)}</div>`; return; }
@@ -422,6 +473,19 @@
       b.addEventListener('shown.bs.tab', e => show(e.target.dataset.bsTarget.slice(1))));
     window.addEventListener('resize', () => Object.values(charts).forEach(c => c.resize()));
     show('tab-overview');
+
+    const toggle = $('theme-toggle');
+    const label = () => { toggle.textContent = themeName === 'dark' ? '☀ Light' : '☾ Dark'; };
+    label();
+    toggle.onclick = () => {
+      const next = themeName === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
+      setTheme(next); label();
+      Object.keys(charts).forEach(k => { charts[k].dispose(); delete charts[k]; });
+      done.clear();
+      const active = document.querySelector('.tab-pane.active');
+      show(active.id);
+    };
   }
   main();
 })();
