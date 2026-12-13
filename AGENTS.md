@@ -1,0 +1,55 @@
+# AGENTS.md
+
+Instructions for AI agents working in this repository.
+
+## What this repo is
+
+A self-paced, long-term plan to systematize computer science knowledge, built from current (2026/27) undergraduate curricula of leading universities. The owner is an experienced IT professional (15+ years) who studies at his own pace, with an AI study assistant.
+
+The repo holds data, not an application:
+
+| Path | Purpose |
+|---|---|
+| `curriculum.json` | Layer 1: the topic tree (area → module → topic), roughly 400–600 topics with prerequisites. Changes rarely. |
+| `progress.json` | Study status per topic and a log of study sessions. Changes often. |
+| `graph/<topic-id>.json` | Layer 2: a knowledge graph (entities and relations) for one topic. Created only when the owner starts studying that topic. |
+| `docs/SCHEMA.md` | The exact data schema. **Read it before touching any JSON.** |
+| `docs/CURRICULUM_BRIEF.md` | The task description for generating `curriculum.json`. |
+| `scripts/validate.py` | Validator. **Run it before every commit that touches JSON.** |
+| `index.html` (later) | Read-only GitHub Pages visualization that `fetch`es the JSON files. |
+
+`README.md` lists the source curricula with links. Do not invent sources.
+
+## Project id
+
+The project id, and the Anki tag put on every flashcard that comes from this project, is exactly the repository name: `computer-science-studying-2026`.
+
+## Rules
+
+1. **Read `docs/SCHEMA.md` first.** Keep the schema stable. If a change is needed, change `docs/SCHEMA.md`, `scripts/validate.py` and the data together, and tell the owner.
+2. **Run `python3 scripts/validate.py` before committing** JSON changes. Do not commit if it reports errors.
+3. **Facts come from sources.** When creating or changing curriculum content, check the official pages linked in `README.md` (fetch them) instead of relying on memory. Record where each topic comes from in its `sources` field.
+4. **Ids are permanent.** Never rename or reuse an id after it has been committed; progress and graphs refer to it. To retire a topic, set `"deprecated": true`.
+5. **`progress.json` records what the owner tells you**, not what you assume. Add a session only when he reports one (date, minutes, topics). Never mark a topic `done` on your own.
+6. **Small commits, clear messages**, e.g. `progress: 40 min, algo.sorting.quicksort -> done`.
+7. **Data language is English** (names, summaries, notes). Talk to the owner in the language he uses (usually Polish).
+8. No secrets, no personal data beyond what is already here.
+
+## Adaptive depth
+
+Every topic has a study depth the owner sets and may change at any time: `skip`, `survey`, `standard` or `deep` (see `docs/SCHEMA.md`). A `skip`ped topic still unlocks the topics that depend on it, and does not count towards forecasts.
+
+## Anki rules (the owner's standing preferences)
+
+- **Never create or publish Anki cards on your own.** Cards are proposed only when the owner explicitly asks. He reviews every card, and only then asks to publish.
+- Teach in small bursts and discuss first. Graph building and card creation are separate steps.
+- Card style: follow SuperMemo's 20 rules of formulating knowledge. One card checks one fact (5–10 small cards beat one big card; conceptual cards are the only exception).
+- Show proposals as a full table with all columns: note type, front, back, tags.
+- Note types: `basic-with-context` (default), `basic-reversed-with-context` (term ↔ definition), `cloze-with-context` (when the back would be only a year or a single number). If a note has the wrong type, delete and recreate it; do not convert it.
+- Plain text only on simple cards (no bold, italics or HTML).
+- Tags are the card's context: every card gets the project tag `computer-science-studying-2026` plus coarse, English, general tags that actually fit that card (e.g. `algorithms`, `programming`, `networking`). No granular tags, and not the same tag set on every card. An ambiguous front term is disambiguated by a tag, not by parentheses on the front. Cards about an acronym also get the tag `acronym`.
+- After publishing, store the Anki note ids in the matching `anki` field of the graph node or edge (see `docs/SCHEMA.md`).
+
+## Visualization (when `index.html` exists)
+
+Static, no build step, read-only (no editing UI). It reads `curriculum.json`, `progress.json` and `graph/*.json` with relative `fetch` paths. Show: knowledge graph (clustered by area, colored by status), unlocked topics, per-area progress, study-time statistics and a completion forecast shown as a range.
