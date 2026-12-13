@@ -3385,7 +3385,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "math.sets-relations.sets",
+        "math.logic-proofs.induction"
+      ],
       "sources": [
         "eth:252-0057"
       ],
@@ -3398,7 +3401,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.alphabets-words-languages"
+      ],
       "sources": [
         "eth:252-0057",
         "cmu:15-251",
@@ -3415,7 +3420,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.dfa"
+      ],
       "sources": [
         "eth:252-0057",
         "cmu:15-251",
@@ -3432,7 +3439,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.nfa"
+      ],
       "sources": [
         "eth:252-0057",
         "cmu:15-251",
@@ -3449,7 +3458,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.dfa",
+        "math.combinatorics.pigeonhole-inclusion-exclusion"
+      ],
       "sources": [
         "eth:252-0057",
         "cmu:15-251",
@@ -3482,7 +3494,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.alphabets-words-languages",
+        "prog.imperative.syntax-ebnf"
+      ],
       "sources": [
         "eth:252-0057",
         "ox:Models of Computation",
@@ -3498,7 +3513,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.context-free.context-free-grammars",
+        "theory.automata.nfa"
+      ],
       "sources": [
         "eth:252-0057",
         "ox:Models of Computation",
@@ -3514,7 +3532,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "theory.context-free.pushdown-automata",
+        "theory.automata.regular-expressions",
+        "theory.computability.turing-machines"
+      ],
       "sources": [
         "eth:252-0057",
         "ox:Models of Computation",
@@ -3530,7 +3552,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.context-free.context-free-grammars",
+        "theory.automata.non-regularity"
+      ],
       "sources": [
         "eth:252-0057",
         "ox:Models of Computation",
@@ -3563,7 +3588,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.dfa"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3580,7 +3607,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.computability.turing-machines"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3597,7 +3626,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "theory.computability.church-turing",
+        "math.sets-relations.cardinality"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3614,7 +3646,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.computability.undecidability"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3631,7 +3665,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.computability.undecidability"
+      ],
       "sources": [
         "eth:252-0057"
       ],
@@ -3661,7 +3697,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.computability.church-turing",
+        "algo.analysis.asymptotic-notation"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3678,7 +3717,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "theory.complexity.complexity-classes"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3695,7 +3736,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "theory.complexity.p-vs-np"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3712,7 +3755,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.complexity.np-completeness",
+        "math.graph-theory.eulerian-hamiltonian"
+      ],
       "sources": [
         "eth:252-0057",
         "mit:6.1400",
@@ -3729,7 +3775,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.complexity.classic-np-complete",
+        "algo.design-paradigms.backtracking",
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "eth:252-0057"
       ],
@@ -3742,7 +3792,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.complexity.np-completeness"
+      ],
       "sources": [
         "mit:6.1400",
         "cam:Complexity Theory",
@@ -3757,7 +3809,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.optimization-approximation.approximation-basics"
+      ],
       "sources": [
         "eth:252-0209"
       ],
@@ -3784,7 +3838,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.joint-distributions"
+      ],
       "sources": [
         "cam:Information Theory",
         "ox:Information Theory"
@@ -3798,7 +3854,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.information-theory.entropy",
+        "algo.design-paradigms.greedy-algorithms"
+      ],
       "sources": [
         "cam:Information Theory",
         "ox:Information Theory"
@@ -3812,7 +3871,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.information-theory.entropy",
+        "prob.tail-bounds-limits.law-of-large-numbers"
+      ],
       "sources": [
         "cam:Information Theory",
         "ox:Information Theory"
@@ -3826,7 +3888,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.number-theory-algebra.rings-fields",
+        "math.vector-spaces.subspaces-bases"
+      ],
       "sources": [
         "cam:Information Theory",
         "ox:Information Theory"
@@ -3855,7 +3920,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.eigen-svd.diagonalization-spectral",
+        "math.single-variable-analysis.real-complex-numbers"
+      ],
       "sources": [
         "cam:Quantum Computing",
         "epfl:CS-308",
@@ -3870,7 +3938,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.quantum-computing.qubits-gates",
+        "prob.probability-spaces.conditional-probability"
+      ],
       "sources": [
         "cam:Quantum Computing",
         "epfl:CS-308",
@@ -3885,7 +3956,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "theory.quantum-computing.entanglement-measurement",
+        "num.approximation.dft-fft",
+        "math.number-theory-algebra.modular-arithmetic"
+      ],
       "sources": [
         "cam:Quantum Computing",
         "epfl:CS-308",
