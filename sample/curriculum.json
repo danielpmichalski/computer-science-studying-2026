@@ -1,0 +1,750 @@
+{
+  "version": 1,
+  "project_id": "computer-science-studying-2026",
+  "areas": [
+    {
+      "id": "math",
+      "name": "Mathematical Foundations",
+      "color": "#7FA6DE",
+      "description": "Sample area"
+    },
+    {
+      "id": "prog",
+      "name": "Programming",
+      "color": "#C9A66B",
+      "description": "Sample area"
+    },
+    {
+      "id": "algo",
+      "name": "Algorithms & Data Structures",
+      "color": "#B5707A",
+      "description": "Sample area"
+    },
+    {
+      "id": "sys",
+      "name": "Computer Systems",
+      "color": "#7DB5A2",
+      "description": "Sample area"
+    }
+  ],
+  "topics": [
+    {
+      "id": "math.discrete",
+      "name": "Discrete Mathematics",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "mathematics"
+    },
+    {
+      "id": "math.linear-algebra",
+      "name": "Linear Algebra",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "mathematics"
+    },
+    {
+      "id": "math.probability",
+      "name": "Probability",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [
+        "math.discrete"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "statistics"
+    },
+    {
+      "id": "prog.basics",
+      "name": "Programming Basics",
+      "parent": "prog",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "programming"
+    },
+    {
+      "id": "prog.functional",
+      "name": "Functional Programming",
+      "parent": "prog",
+      "kind": "module",
+      "level": 1,
+      "requires": [
+        "prog.basics"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "programming"
+    },
+    {
+      "id": "algo.complexity",
+      "name": "Complexity",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [
+        "math.discrete"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "algorithms"
+    },
+    {
+      "id": "algo.sorting",
+      "name": "Sorting",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [
+        "prog.basics"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "algorithms"
+    },
+    {
+      "id": "algo.hashing",
+      "name": "Hashing",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [
+        "algo.complexity"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "algorithms"
+    },
+    {
+      "id": "algo.graphs",
+      "name": "Graph Algorithms",
+      "parent": "algo",
+      "kind": "module",
+      "level": 2,
+      "requires": [
+        "algo.complexity"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "algorithms"
+    },
+    {
+      "id": "sys.architecture",
+      "name": "Computer Architecture",
+      "parent": "sys",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "computer-architecture"
+    },
+    {
+      "id": "sys.os",
+      "name": "Operating Systems",
+      "parent": "sys",
+      "kind": "module",
+      "level": 2,
+      "requires": [
+        "sys.architecture"
+      ],
+      "sources": [
+        "eth:sample"
+      ],
+      "anki_tag": "operating-systems"
+    },
+    {
+      "id": "math.discrete.logic",
+      "name": "Propositional logic",
+      "parent": "math.discrete",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "mit:6.1200"
+      ],
+      "summary": "Connectives, truth tables and equivalences."
+    },
+    {
+      "id": "math.discrete.sets-relations",
+      "name": "Sets and relations",
+      "parent": "math.discrete",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "cmu:15-151"
+      ],
+      "summary": "Set operations, relations and functions."
+    },
+    {
+      "id": "math.discrete.proofs",
+      "name": "Proof techniques",
+      "parent": "math.discrete",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "math.discrete.logic"
+      ],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "mit:6.1200"
+      ],
+      "summary": "Direct proof, contradiction and induction."
+    },
+    {
+      "id": "math.discrete.graph-basics",
+      "name": "Graph basics",
+      "parent": "math.discrete",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "math.discrete.sets-relations"
+      ],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "mit:6.1200"
+      ],
+      "summary": "Graphs, degrees, paths and trees."
+    },
+    {
+      "id": "math.discrete.counting",
+      "name": "Counting",
+      "parent": "math.discrete",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "math.discrete.sets-relations"
+      ],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "cmu:15-151"
+      ],
+      "summary": "Permutations, combinations and the pigeonhole principle."
+    },
+    {
+      "id": "math.linear-algebra.vectors",
+      "name": "Vectors",
+      "parent": "math.linear-algebra",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:Linear Algebra",
+        "mit:18.06"
+      ],
+      "summary": "Vector spaces, dot product and norms."
+    },
+    {
+      "id": "math.linear-algebra.matrices",
+      "name": "Matrices",
+      "parent": "math.linear-algebra",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "math.linear-algebra.vectors"
+      ],
+      "sources": [
+        "eth:Linear Algebra",
+        "mit:18.06"
+      ],
+      "summary": "Matrix operations, inverses and Gaussian elimination."
+    },
+    {
+      "id": "math.linear-algebra.eigenvalues",
+      "name": "Eigenvalues and eigenvectors",
+      "parent": "math.linear-algebra",
+      "kind": "topic",
+      "level": 2,
+      "weight": 4,
+      "requires": [
+        "math.linear-algebra.matrices"
+      ],
+      "sources": [
+        "eth:Linear Algebra",
+        "mit:18.06"
+      ],
+      "summary": "Eigen-decomposition and diagonalization."
+    },
+    {
+      "id": "math.probability.events",
+      "name": "Events and probability",
+      "parent": "math.probability",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "math.discrete.counting"
+      ],
+      "sources": [
+        "eth:Probability and Statistics",
+        "mit:6.1200"
+      ],
+      "summary": "Sample spaces, conditional probability, Bayes' rule."
+    },
+    {
+      "id": "math.probability.random-variables",
+      "name": "Random variables",
+      "parent": "math.probability",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "math.probability.events"
+      ],
+      "sources": [
+        "eth:Probability and Statistics",
+        "cmu:15-259"
+      ],
+      "summary": "Distributions of discrete and continuous variables."
+    },
+    {
+      "id": "math.probability.expectation",
+      "name": "Expectation and variance",
+      "parent": "math.probability",
+      "kind": "topic",
+      "level": 2,
+      "weight": 3,
+      "requires": [
+        "math.probability.random-variables"
+      ],
+      "sources": [
+        "eth:Probability and Statistics",
+        "cmu:15-259"
+      ],
+      "summary": "Linearity of expectation, variance and concentration."
+    },
+    {
+      "id": "prog.basics.variables-types",
+      "name": "Variables and types",
+      "parent": "prog.basics",
+      "kind": "topic",
+      "level": 1,
+      "weight": 1,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Programming",
+        "mit:6.1010"
+      ],
+      "summary": "Values, types and assignment."
+    },
+    {
+      "id": "prog.basics.control-flow",
+      "name": "Control flow",
+      "parent": "prog.basics",
+      "kind": "topic",
+      "level": 1,
+      "weight": 1,
+      "requires": [
+        "prog.basics.variables-types"
+      ],
+      "sources": [
+        "eth:Introduction to Programming",
+        "mit:6.1010"
+      ],
+      "summary": "Branching and loops."
+    },
+    {
+      "id": "prog.basics.functions",
+      "name": "Functions",
+      "parent": "prog.basics",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "prog.basics.control-flow"
+      ],
+      "sources": [
+        "eth:Introduction to Programming",
+        "cmu:15-122"
+      ],
+      "summary": "Parameters, return values and scope."
+    },
+    {
+      "id": "prog.basics.recursion",
+      "name": "Recursion",
+      "parent": "prog.basics",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "prog.basics.functions"
+      ],
+      "sources": [
+        "eth:Introduction to Programming",
+        "cmu:15-150"
+      ],
+      "summary": "Recursive definitions and call stacks."
+    },
+    {
+      "id": "prog.functional.higher-order",
+      "name": "Higher-order functions",
+      "parent": "prog.functional",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "prog.basics.recursion"
+      ],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cmu:15-150"
+      ],
+      "summary": "map, filter, fold and function composition."
+    },
+    {
+      "id": "prog.functional.immutability",
+      "name": "Immutability",
+      "parent": "prog.functional",
+      "kind": "topic",
+      "level": 2,
+      "weight": 2,
+      "requires": [
+        "prog.functional.higher-order"
+      ],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cmu:15-150"
+      ],
+      "summary": "Persistent data and referential transparency."
+    },
+    {
+      "id": "prog.functional.pattern-matching",
+      "name": "Pattern matching",
+      "parent": "prog.functional",
+      "kind": "topic",
+      "level": 2,
+      "weight": 3,
+      "requires": [
+        "prog.functional.higher-order"
+      ],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cmu:15-150"
+      ],
+      "summary": "Algebraic data types and exhaustive matching."
+    },
+    {
+      "id": "algo.complexity.big-o",
+      "name": "Big-O notation",
+      "parent": "algo.complexity",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "math.discrete.proofs"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-122"
+      ],
+      "summary": "Asymptotic upper, lower and tight bounds."
+    },
+    {
+      "id": "algo.complexity.recurrences",
+      "name": "Recurrences",
+      "parent": "algo.complexity",
+      "kind": "topic",
+      "level": 2,
+      "weight": 4,
+      "requires": [
+        "algo.complexity.big-o",
+        "prog.basics.recursion"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Master theorem and recursion trees."
+    },
+    {
+      "id": "algo.sorting.insertion",
+      "name": "Insertion sort",
+      "parent": "algo.sorting",
+      "kind": "topic",
+      "level": 1,
+      "weight": 1,
+      "requires": [
+        "algo.complexity.big-o"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Simple quadratic sorting."
+    },
+    {
+      "id": "algo.sorting.mergesort",
+      "name": "Mergesort",
+      "parent": "algo.sorting",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "algo.complexity.recurrences"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Divide and conquer sorting in O(n log n)."
+    },
+    {
+      "id": "algo.sorting.quicksort",
+      "name": "Quicksort",
+      "parent": "algo.sorting",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "algo.complexity.recurrences"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-122"
+      ],
+      "summary": "Partition-based sorting; expected O(n log n)."
+    },
+    {
+      "id": "algo.sorting.lower-bound",
+      "name": "Sorting lower bound",
+      "parent": "algo.sorting",
+      "kind": "topic",
+      "level": 2,
+      "weight": 3,
+      "requires": [
+        "algo.sorting.mergesort"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Why comparison sorting needs n log n comparisons."
+    },
+    {
+      "id": "algo.hashing.hash-functions",
+      "name": "Hash functions",
+      "parent": "algo.hashing",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "algo.complexity.big-o"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Properties of good hash functions."
+    },
+    {
+      "id": "algo.hashing.hash-tables",
+      "name": "Hash tables",
+      "parent": "algo.hashing",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "algo.hashing.hash-functions"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Key-value storage with expected O(1) operations."
+    },
+    {
+      "id": "algo.hashing.collision-resolution",
+      "name": "Collision resolution",
+      "parent": "algo.hashing",
+      "kind": "topic",
+      "level": 1,
+      "weight": 3,
+      "requires": [
+        "algo.hashing.hash-tables"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Chaining and open addressing."
+    },
+    {
+      "id": "algo.graphs.bfs",
+      "name": "Breadth-first search",
+      "parent": "algo.graphs",
+      "kind": "topic",
+      "level": 2,
+      "weight": 2,
+      "requires": [
+        "math.discrete.graph-basics"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Level-order graph traversal."
+    },
+    {
+      "id": "algo.graphs.dfs",
+      "name": "Depth-first search",
+      "parent": "algo.graphs",
+      "kind": "topic",
+      "level": 2,
+      "weight": 2,
+      "requires": [
+        "math.discrete.graph-basics"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Depth-first traversal, edge classification."
+    },
+    {
+      "id": "algo.graphs.shortest-paths",
+      "name": "Shortest paths",
+      "parent": "algo.graphs",
+      "kind": "topic",
+      "level": 2,
+      "weight": 4,
+      "requires": [
+        "algo.graphs.bfs",
+        "algo.hashing.hash-tables"
+      ],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210"
+      ],
+      "summary": "Dijkstra and Bellman-Ford."
+    },
+    {
+      "id": "sys.architecture.binary-representation",
+      "name": "Binary representation",
+      "parent": "sys.architecture",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "mit:6.1910"
+      ],
+      "summary": "Integers, two's complement and floating point."
+    },
+    {
+      "id": "sys.architecture.logic-gates",
+      "name": "Logic gates",
+      "parent": "sys.architecture",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "math.discrete.logic"
+      ],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "mit:6.1910"
+      ],
+      "summary": "Combinational circuits from gates."
+    },
+    {
+      "id": "sys.architecture.cpu-pipeline",
+      "name": "CPU pipeline",
+      "parent": "sys.architecture",
+      "kind": "topic",
+      "level": 2,
+      "weight": 4,
+      "requires": [
+        "sys.architecture.logic-gates",
+        "sys.architecture.binary-representation"
+      ],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "mit:6.1910"
+      ],
+      "summary": "Instruction pipelining and hazards."
+    },
+    {
+      "id": "sys.os.processes",
+      "name": "Processes",
+      "parent": "sys.os",
+      "kind": "topic",
+      "level": 2,
+      "weight": 3,
+      "requires": [
+        "sys.architecture.cpu-pipeline"
+      ],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213"
+      ],
+      "summary": "Process abstraction and context switching."
+    },
+    {
+      "id": "sys.os.scheduling",
+      "name": "CPU scheduling",
+      "parent": "sys.os",
+      "kind": "topic",
+      "level": 2,
+      "weight": 3,
+      "requires": [
+        "sys.os.processes"
+      ],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "mit:6.1810"
+      ],
+      "summary": "Scheduling policies and trade-offs."
+    },
+    {
+      "id": "sys.os.virtual-memory",
+      "name": "Virtual memory",
+      "parent": "sys.os",
+      "kind": "topic",
+      "level": 2,
+      "weight": 5,
+      "requires": [
+        "sys.os.processes",
+        "algo.hashing.hash-tables"
+      ],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213"
+      ],
+      "summary": "Paging, TLBs and address translation."
+    }
+  ]
+}
