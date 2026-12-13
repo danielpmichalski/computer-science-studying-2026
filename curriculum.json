@@ -11547,7 +11547,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ethics.professional.ethical-frameworks"
+      ],
       "sources": [
         "cam:Economics, Law and Ethics",
         "stanford:CS182W",
@@ -11605,7 +11607,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ethics.professional.professional-responsibility"
+      ],
       "sources": [
         "cam:Economics, Law and Ethics",
         "mit:6.4590"
@@ -11632,7 +11636,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ethics.professional.ethical-frameworks",
+        "ml.foundations.learning-problem"
+      ],
       "sources": [
         "mit:6.3950"
       ],
@@ -11645,7 +11652,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ethics.ai-society.algorithmic-fairness",
+        "ethics.law-policy.data-protection"
+      ],
       "sources": [
         "mit:6.3950"
       ],
@@ -11658,7 +11668,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ethics.professional.ethical-frameworks"
+      ],
       "sources": [
         "mit:6.3950"
       ],
