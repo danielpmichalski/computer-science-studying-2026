@@ -4422,7 +4422,8 @@
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
-        "cmu:15-312"
+        "cmu:15-312",
+        "eth:252-0058"
       ],
       "anki_tag": "programming-languages",
       "summary": "The lambda calculus, typing rules, type safety, polymorphism and type inference."
@@ -4441,7 +4442,8 @@
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
-        "cmu:15-312"
+        "cmu:15-312",
+        "eth:252-0058"
       ],
       "summary": "Terms, beta reduction and encoding data as functions."
     },
@@ -4458,7 +4460,8 @@
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
-        "cmu:15-312"
+        "cmu:15-312",
+        "eth:252-0058"
       ],
       "summary": "Typing rules for the lambda calculus."
     },
@@ -6286,7 +6289,8 @@
       "requires": [],
       "sources": [
         "mit:6.1060",
-        "cmu:15-213"
+        "cmu:15-213",
+        "eth:252-0061"
       ],
       "anki_tag": "systems",
       "summary": "Measuring and improving program performance with profiling and machine-aware optimisation."
@@ -6304,7 +6308,8 @@
       ],
       "sources": [
         "mit:6.1060",
-        "cmu:15-213"
+        "cmu:15-213",
+        "eth:252-0061"
       ],
       "summary": "Timing, hardware counters and profilers."
     },
@@ -6322,7 +6327,8 @@
       ],
       "sources": [
         "mit:6.1060",
-        "cmu:15-213"
+        "cmu:15-213",
+        "eth:252-0061"
       ],
       "summary": "Optimising code for pipelines, caches and vector units."
     },
@@ -8659,7 +8665,8 @@
         "eth:227-0045",
         "eth:151-0575",
         "mit:6.3000",
-        "epfl:Signal processing"
+        "epfl:Signal processing",
+        "eth:252-0206"
       ],
       "anki_tag": "signal-processing",
       "summary": "Frequency representations of signals, the sampling theorem and aliasing."
@@ -8717,7 +8724,8 @@
         "eth:227-0045",
         "eth:151-0575",
         "mit:6.3000",
-        "epfl:Signal processing"
+        "epfl:Signal processing",
+        "eth:252-0206"
       ],
       "summary": "The sampling theorem, aliasing and reconstruction."
     },
@@ -9085,7 +9093,8 @@
       "sources": [
         "mit:6.1020",
         "mit:6.1040",
-        "cam:Software and Security Engineering"
+        "cam:Software and Security Engineering",
+        "eth:252-0216"
       ],
       "summary": "Reusable solutions to recurring object-oriented design problems."
     },
@@ -9397,7 +9406,7 @@
         "epfl:COM-301",
         "cam:Software and Security Engineering"
       ],
-      "summary": "Discretionary, mandatory and role-based access control."
+      "summary": "Discretionary, mandatory and role-based access control, enforced by reference monitors."
     },
     {
       "id": "sec.foundations.user-authentication",
@@ -9449,7 +9458,7 @@
       "sources": [
         "eth:252-0211"
       ],
-      "summary": "Formal access-control and information-flow models such as Bell-LaPadula, Biba, Chinese Wall and Clark-Wilson."
+      "summary": "Formal access-control and information-flow models: the access control matrix, Harrison-Ruzzo-Ullman, Bell-LaPadula, Biba, Chinese Wall and Clark-Wilson."
     },
     {
       "id": "sec.symmetric-crypto",
@@ -9679,6 +9688,22 @@
         "mit:6.1600"
       ],
       "summary": "How TLS secures connections on the web."
+    },
+    {
+      "id": "sec.protocols.ipsec-vpn",
+      "name": "IPsec, IKE and VPNs",
+      "parent": "sec.protocols",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "sec.protocols.authentication-protocols",
+        "net.network-layer.ip-forwarding"
+      ],
+      "sources": [
+        "eth:252-0211"
+      ],
+      "summary": "Securing traffic at the network layer with IPsec, IKE key exchange and virtual private networks."
     },
     {
       "id": "sec.protocols.network-attacks-defences",
@@ -10250,7 +10275,8 @@
       "requires": [],
       "sources": [
         "cmu:11-485",
-        "mit:6.3900"
+        "mit:6.3900",
+        "eth:252-0220"
       ],
       "anki_tag": "machine-learning",
       "summary": "Convolutional, recurrent and attention-based (transformer) networks."
@@ -10301,7 +10327,8 @@
       ],
       "sources": [
         "cmu:11-485",
-        "mit:6.3900"
+        "mit:6.3900",
+        "eth:252-0220"
       ],
       "summary": "Self-attention and the transformer architecture behind modern language models."
     },
@@ -10722,7 +10749,8 @@
       "requires": [],
       "sources": [
         "cmu:11-411",
-        "mit:6.8611"
+        "mit:6.8611",
+        "eth:252-0220"
       ],
       "anki_tag": "ai",
       "summary": "Representing and processing human language, from n-grams to neural language models."
@@ -10790,7 +10818,8 @@
       ],
       "sources": [
         "cmu:11-411",
-        "mit:6.8611"
+        "mit:6.8611",
+        "eth:252-0220"
       ],
       "summary": "Pretrained neural language models and how they are adapted."
     },
@@ -11532,7 +11561,8 @@
         "cam:Economics, Law and Ethics",
         "stanford:CS182W",
         "epfl:Responsible software",
-        "mit:6.1850"
+        "mit:6.1850",
+        "cmu:17-200"
       ],
       "anki_tag": "ethics",
       "summary": "Ethical frameworks and the professional responsibilities of people who build software."
@@ -11549,7 +11579,8 @@
         "cam:Economics, Law and Ethics",
         "stanford:CS182W",
         "epfl:Responsible software",
-        "mit:6.1850"
+        "mit:6.1850",
+        "cmu:17-200"
       ],
       "summary": "Consequentialist, deontological and virtue-based reasoning applied to computing."
     },
@@ -11567,7 +11598,8 @@
         "cam:Economics, Law and Ethics",
         "stanford:CS182W",
         "epfl:Responsible software",
-        "mit:6.1850"
+        "mit:6.1850",
+        "cmu:17-200"
       ],
       "summary": "Professional codes of conduct and responsibility for software failures."
     },
