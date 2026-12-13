@@ -8586,7 +8586,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.taylor-series"
+      ],
       "sources": [
         "eth:227-0045",
         "eth:151-0575",
@@ -8602,7 +8604,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.signals-systems.signal-types",
+        "math.vector-spaces.linear-maps"
+      ],
       "sources": [
         "eth:227-0045",
         "eth:151-0575",
@@ -8618,7 +8623,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.signals-systems.lti-systems",
+        "math.single-variable-analysis.integration"
+      ],
       "sources": [
         "eth:227-0045",
         "eth:151-0575",
@@ -8650,7 +8658,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.signals-systems.signal-types",
+        "math.single-variable-analysis.integration",
+        "math.vector-spaces.orthogonality"
+      ],
       "sources": [
         "eth:227-0045",
         "eth:151-0575",
@@ -8666,7 +8678,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sig.fourier-sampling.fourier-series",
+        "sig.signals-systems.convolution"
+      ],
       "sources": [
         "eth:227-0045",
         "eth:151-0575",
@@ -8682,7 +8697,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.fourier-sampling.fourier-transform"
+      ],
       "sources": [
         "eth:227-0045",
         "eth:151-0575",
@@ -8714,7 +8731,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.fourier-sampling.fourier-transform"
+      ],
       "sources": [
         "eth:151-0575",
         "eth:227-0045",
@@ -8730,7 +8749,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.filtering.z-transform"
+      ],
       "sources": [
         "eth:151-0575",
         "eth:227-0045",
@@ -8746,7 +8767,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sig.filtering.fir-iir-filters",
+        "sig.fourier-sampling.sampling-aliasing"
+      ],
       "sources": [
         "eth:151-0575",
         "eth:227-0045",
