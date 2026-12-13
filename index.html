@@ -42,6 +42,11 @@
     #roadmap svg text { font-family: inherit; }
     .rm-box.sel rect.bx { stroke: var(--c-text); stroke-width: 3; }
     .rm-topic { background: var(--c-card2); border: 1px solid var(--c-border); }
+    .goal-cols { display: flex; gap: .75rem; overflow-x: auto; align-items: flex-start; padding-bottom: .5rem; }
+    .goal-col { min-width: 230px; flex: 0 0 230px; }
+    .goal-chip { background: var(--c-card2); border: 1px solid var(--c-border); border-radius: 10px; padding: .45rem .6rem; margin-bottom: .45rem; font-size: .85rem; }
+    .goal-chip.ready { border-color: var(--c-unlocked); border-width: 2px; }
+    .goal-chip.goal { outline: 2px solid var(--c-text); }
     .rm-link { text-decoration: none; border-bottom: 1px dotted currentColor; }
   </style>
 </head>
@@ -62,6 +67,7 @@
         <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-graph" type="button">Knowledge graph</button></li>
         <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-roadmap" type="button">Roadmap</button></li>
         <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-metro" type="button">Metro map</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-goal" type="button">Goal path</button></li>
         <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-areas" type="button">Areas</button></li>
         <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-time" type="button">Study time</button></li>
         <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab-next" type="button">Next up</button></li>
@@ -123,6 +129,16 @@
             </div>
             <div id="metro" class="overflow-auto" style="max-height:72vh"></div>
             <div id="metro-detail" class="mt-3"></div>
+          </div></div>
+        </div>
+
+        <!-- Goal path -->
+        <div class="tab-pane fade" id="tab-goal">
+          <div class="card"><div class="card-body">
+            <h2 class="h6">What do I need to learn to reach…</h2>
+            <input id="goal-input" class="form-control mb-3" list="goal-list" placeholder="Start typing a topic or module, e.g. Distributed Systems" autocomplete="off">
+            <datalist id="goal-list"></datalist>
+            <div id="goal-out"></div>
           </div></div>
         </div>
 
