@@ -2451,22 +2451,6 @@
       "summary": "Chaining, open addressing, probing schemes and load factors."
     },
     {
-      "id": "algo.dictionaries.treaps",
-      "name": "Treaps and Random Search Trees",
-      "parent": "algo.dictionaries",
-      "kind": "topic",
-      "level": 3,
-      "weight": 2,
-      "requires": [
-        "algo.dictionaries.binary-search-trees",
-        "prob.random-variables.expectation-variance"
-      ],
-      "sources": [
-        "eth:252-0209"
-      ],
-      "summary": "Search trees balanced in expectation by randomness."
-    },
-    {
       "id": "algo.design-paradigms",
       "name": "Algorithm Design Paradigms",
       "parent": "algo",
@@ -2880,6 +2864,23 @@
       "summary": "Finding vertices and edges whose removal disconnects a graph."
     },
     {
+      "id": "algo.graph-advanced.metric-tsp-approximation",
+      "name": "Approximating the Metric TSP",
+      "parent": "algo.graph-advanced",
+      "kind": "topic",
+      "level": 1,
+      "weight": 2,
+      "requires": [
+        "algo.graph-advanced.minimum-spanning-trees",
+        "math.graph-theory.eulerian-hamiltonian",
+        "math.graph-theory.matchings-colourings"
+      ],
+      "sources": [
+        "eth:252-0030"
+      ],
+      "summary": "2- and 3/2-approximation algorithms for the travelling salesman problem."
+    },
+    {
       "id": "algo.randomized",
       "name": "Randomized Algorithms",
       "parent": "algo",
@@ -2964,24 +2965,6 @@
       "summary": "Finding long paths with random colourings."
     },
     {
-      "id": "algo.randomized.randomized-algebraic",
-      "name": "Randomized Algebraic Algorithms",
-      "parent": "algo.randomized",
-      "kind": "topic",
-      "level": 3,
-      "weight": 2,
-      "requires": [
-        "algo.randomized.las-vegas-monte-carlo",
-        "math.number-theory-algebra.rings-fields",
-        "algo.graph-advanced.bipartite-matching",
-        "math.eigen-svd.determinants"
-      ],
-      "sources": [
-        "eth:252-0209"
-      ],
-      "summary": "Algebraic randomized algorithms, e.g. polynomial identity testing for finding matchings."
-    },
-    {
       "id": "algo.geometric",
       "name": "Geometric Algorithms",
       "parent": "algo",
@@ -3028,9 +3011,38 @@
       "summary": "A randomized incremental algorithm for the smallest circle containing given points."
     },
     {
-      "id": "algo.geometric.point-location",
+      "id": "algo.randomized-advanced",
+      "name": "Advanced Randomized Algorithms",
+      "parent": "algo",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:252-0209"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Randomized search trees, point location and algebraic algorithms from a third-year algorithms course."
+    },
+    {
+      "id": "algo.randomized-advanced.treaps",
+      "name": "Treaps and Random Search Trees",
+      "parent": "algo.randomized-advanced",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "algo.dictionaries.binary-search-trees",
+        "prob.random-variables.expectation-variance"
+      ],
+      "sources": [
+        "eth:252-0209"
+      ],
+      "summary": "Search trees balanced in expectation by randomness."
+    },
+    {
+      "id": "algo.randomized-advanced.point-location",
       "name": "Point Location",
-      "parent": "algo.geometric",
+      "parent": "algo.randomized-advanced",
       "kind": "topic",
       "level": 3,
       "weight": 3,
@@ -3043,6 +3055,24 @@
         "eth:252-0209"
       ],
       "summary": "Locating a query point in a planar subdivision."
+    },
+    {
+      "id": "algo.randomized-advanced.randomized-algebraic",
+      "name": "Randomized Algebraic Algorithms",
+      "parent": "algo.randomized-advanced",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "algo.randomized.las-vegas-monte-carlo",
+        "math.number-theory-algebra.rings-fields",
+        "algo.graph-advanced.bipartite-matching",
+        "math.eigen-svd.determinants"
+      ],
+      "sources": [
+        "eth:252-0209"
+      ],
+      "summary": "Algebraic randomized algorithms, e.g. polynomial identity testing for finding matchings."
     },
     {
       "id": "algo.parallel",
@@ -3208,23 +3238,6 @@
         "cmu:15-451"
       ],
       "summary": "Approximating integer problems by solving and rounding their LP relaxations."
-    },
-    {
-      "id": "algo.optimization-approximation.metric-tsp-approximation",
-      "name": "Approximating the Metric TSP",
-      "parent": "algo.optimization-approximation",
-      "kind": "topic",
-      "level": 1,
-      "weight": 2,
-      "requires": [
-        "algo.graph-advanced.minimum-spanning-trees",
-        "math.graph-theory.eulerian-hamiltonian",
-        "math.graph-theory.matchings-colourings"
-      ],
-      "sources": [
-        "eth:252-0030"
-      ],
-      "summary": "2- and 3/2-approximation algorithms for the travelling salesman problem."
     },
     {
       "id": "algo.string-matching",
