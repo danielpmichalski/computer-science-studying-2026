@@ -5485,7 +5485,7 @@
       "parent": "arch.advanced-microarchitecture",
       "kind": "topic",
       "level": 1,
-      "weight": 2,
+      "weight": 3,
       "requires": [
         "arch.advanced-microarchitecture.out-of-order-execution"
       ],
@@ -6613,7 +6613,7 @@
       "parent": "conc.parallel-models",
       "kind": "topic",
       "level": 3,
-      "weight": 2,
+      "weight": 3,
       "requires": [
         "conc.parallel-models.data-parallelism",
         "arch.advanced-microarchitecture.gpu-architecture",
@@ -8489,7 +8489,7 @@
       "parent": "bigdata.batch-processing",
       "kind": "topic",
       "level": 3,
-      "weight": 2,
+      "weight": 3,
       "requires": [
         "bigdata.batch-processing.schemas-semi-structured",
         "db.relational-sql.sql-advanced"
@@ -10085,7 +10085,7 @@
       "parent": "ml.linear-models",
       "kind": "topic",
       "level": 3,
-      "weight": 2,
+      "weight": 3,
       "requires": [
         "ml.linear-models.gradient-descent",
         "ml.linear-models.linear-regression",
@@ -10338,7 +10338,7 @@
       "parent": "ml.deep-architectures",
       "kind": "topic",
       "level": 3,
-      "weight": 2,
+      "weight": 3,
       "requires": [
         "ml.deep-architectures.cnns",
         "ml.unsupervised.gaussian-mixtures-em"
