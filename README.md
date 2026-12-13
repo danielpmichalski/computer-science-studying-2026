@@ -28,6 +28,7 @@ All programmes below were checked online in December 2026. Everything here is pu
 - [ETH Bachelor Computer Science, programme overview](https://ethz.ch/en/studies/bachelor/bachelors-degree-programmes/engineering-sciences/computer-science.html)
 - [Structure of ETH Bachelor's degree programmes](https://ethz.ch/en/studies/bachelor/prospective-students/features-of-eth-studies/programme-structure.html)
 - [D-INFK Bachelor FAQ](https://inf.ethz.ch/studies/faq.html)
+- [ETH course catalogue (VVZ)](https://www.vorlesungen.ethz.ch/Vorlesungsverzeichnis/sucheLehrangebotPre.view?lang=en): course contents for the Computer Science Bachelor, spring 2026 and autumn 2026 semesters. In `curriculum.json`, ETH sources use these course numbers (e.g. `eth:252-0057` = Theoretical Computer Science).
 
 ### MIT
 - [6-3 Computer Science and Engineering, degree chart (MIT Catalog)](https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3)
