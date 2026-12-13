@@ -8,8 +8,8 @@ Working notes for whoever continues `docs/CURRICULUM_BRIEF.md`. Read this after 
 |---|---|
 | 1. Skeleton (areas, modules) | Done, approved by the owner: 24 areas, 134 modules. |
 | 2. Topics | Done: 549 topics, every topic has `sources`, `weight`, `level`, `summary`. |
-| 3. Prerequisites (`requires`) | **Next.** All `requires` are still empty. |
-| 4. Review | Not started. |
+| 3. Prerequisites (`requires`) | Done, awaiting owner review: 876 direct edges (268 cross-area), set on topics only (module `requires` stay empty, no module-id targets). |
+| 4. Review | **Next.** Not started. |
 
 All work is on branch `curriculum-v1`. `python3 scripts/validate.py` reports 0 errors, 0 warnings.
 
@@ -29,6 +29,14 @@ All work is on branch `curriculum-v1`. `python3 scripts/validate.py` reports 0 e
 - MIT: degree chart and EECS track lists from catalog.mit.edu (subject numbers verified, contents not syllabus-checked).
 - CMU: the official catalog (coursecatalog.web.cmu.edu) was unreachable. Core courses and constrained-elective categories come from CSD's sample schedule PDF and the SCS undergraduate info packet. CMU contents are not syllabus-checked.
 - Weakest sourcing: `vc.animation` (MIT 6.4400 title only), `compbio.sequence-alignment` / `compbio.genome-analysis` (MIT 6.8701, CMU 02-250, 02-614), `sig.*` beyond the ETH electives, `ethics.*`.
+
+## Stage 3 result
+
+- Graph shape: 12 root topics (no prerequisites), 165 leaf topics (nothing depends on them), longest chain 22 topics (ends at `ai.nlp.large-language-models`). On average a topic has 18 transitive prerequisites.
+- Roots: `math.logic-proofs.propositional-logic`, `math.matrices-linear-systems.vectors`, `prog.imperative.values-types-control-flow`, `arch.digital-logic.transistors-gates`, `arch.data-representation.integer-representation`, `net.architecture.packet-switching`, `sec.foundations.goals-threat-modelling`, `hci.design-process.user-research`, `hci.human-factors.perception-cognition`, `ethics.professional.ethical-frameworks`, `ethics.law-policy.data-protection`, `ethics.law-policy.intellectual-property`.
+- No edge goes from a lower `level` to a higher one. Where that would have been the natural edge, it was left out: `arch.sequential-logic.hardware-fsms` does not require `theory.automata.dfa`; `sys.exceptional-control-flow.signals` does not require `sys.processes-scheduling.*`; `db.storage-indexing.pages-buffer` does not require `sys.file-systems.storage-devices`; `conc.parallel-models.data-parallelism` does not require `prog.functional.*`.
+- Edges are pedagogical judgement based on the course orderings already recorded in `sources`, not on a fetched prerequisite list; no source was re-fetched for stage 3.
+- Level oddities spotted (not changed, for stage 4): `algo.optimization-approximation.metric-tsp-approximation` is level 1 inside a level-3 module; `algo.dictionaries.treaps` is level 3 inside a level-1 module; `algo.randomized.randomized-algebraic` and `algo.geometric.point-location` are level 3 inside level-1 modules.
 
 ## Hints for stage 3
 
