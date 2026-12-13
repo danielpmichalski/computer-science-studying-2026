@@ -378,7 +378,7 @@
       lanes.push({ a, y, h: LH, ms }); y += LH; maxN = Math.max(maxN, ms.length);
     });
     const W = LX + maxN * CW + 20, H = y + 10;
-    const FILLK = { done: COLOR.done, progress: COLOR.learning, available: P.card, locked: P.card };
+    const FILLK = { done: COLOR.done, progress: COLOR.learning, available: P.card, locked: P.lockedFill };
     let svg = `<svg id="metro-svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="inherit">`;
     lanes.forEach((l, i) => {
       svg += `<rect x="0" y="${l.y}" width="${W}" height="${l.h}" fill="${i % 2 ? P.laneB : P.laneA}"/>`;
@@ -400,10 +400,14 @@
     m.modules.forEach(md => {
       const q = pos[md.id], i = info[md.id], a = m.areas[md.parent], hub = deps[md.id].some(p => m.byId[p].parent !== md.parent) || m.modules.some(o => o.parent !== md.parent && deps[o.id].includes(md.id));
       const name = md.name.length > 21 ? md.name.slice(0, 20) + '…' : md.name;
-      svg += `<g class="mt-st" data-id="${esc(md.id)}" style="cursor:pointer"><title>${esc(md.name)} · ${KIND[i.kind]} · ${i.done}/${i.total}</title>
-        <circle cx="${q.x}" cy="${q.y}" r="${hub ? 10 : 8}" fill="${FILLK[i.kind]}" stroke="${i.kind === 'available' ? COLOR.unlocked : i.kind === 'locked' ? a.color : P.bg}" stroke-width="${i.kind === 'available' ? 4 : 3}"/>
-        ${hub ? `<circle cx="${q.x}" cy="${q.y}" r="${i.kind === 'available' ? 10 : 8}" fill="none" stroke="${a.color}" stroke-width="2" opacity="0"/>` : ''}
-        <text x="${q.x}" y="${q.y + 24}" text-anchor="middle" font-size="10.5" fill="${i.kind === 'locked' ? P.lockedText : P.text}">${esc(name)}</text></g>`;
+      const r = hub ? 10 : 8, st = i.kind;
+      const stroke = st === 'available' ? COLOR.unlocked : st === 'locked' ? P.lockedStroke : P.bg;
+      svg += `<g class="mt-st" data-id="${esc(md.id)}" style="cursor:pointer"><title>${esc(md.name)} · ${KIND[st]} · ${i.done}/${i.total}</title>
+        ${st === 'available' ? `<circle cx="${q.x}" cy="${q.y}" r="${r + 7}" fill="${COLOR.unlocked}" opacity=".22"/>` : ''}
+        <circle cx="${q.x}" cy="${q.y}" r="${r}" fill="${FILLK[st]}" stroke="${stroke}" stroke-width="${st === 'available' ? 4 : 3}"${st === 'locked' ? ' stroke-dasharray="3 2"' : ''}/>
+        ${st === 'done' ? `<path d="M${q.x - 4} ${q.y}l3 3.5l5-6.5" fill="none" stroke="${P.ink}" stroke-width="2" stroke-linecap="round"/>` : ''}
+        ${st === 'progress' ? `<path d="M${q.x} ${q.y - r + 1}a${r - 1} ${r - 1} 0 0 1 0 ${2 * (r - 1)}z" fill="${P.ink}" opacity=".55"/>` : ''}
+        <text x="${q.x}" y="${q.y + 26}" text-anchor="middle" font-size="10.5" ${st === 'locked' ? `opacity=".7"` : 'font-weight="600"'} fill="${st === 'locked' ? P.lockedText : P.text}">${esc(name)}</text></g>`;
     });
     $('metro').innerHTML = svg + '</svg>';
 
