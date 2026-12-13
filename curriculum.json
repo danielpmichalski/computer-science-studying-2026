@@ -93,6 +93,18 @@
       "description": "Storing and processing data at scale on cloud infrastructure."
     },
     {
+      "id": "sig",
+      "name": "Signal Processing",
+      "color": "#7ed6df",
+      "description": "Representing, transforming and filtering signals."
+    },
+    {
+      "id": "compbio",
+      "name": "Computational Biology",
+      "color": "#badc58",
+      "description": "Algorithms for biological sequences, genomes and evolution."
+    },
+    {
       "id": "se",
       "name": "Software Engineering",
       "color": "#778ca3",
@@ -642,6 +654,32 @@
       ],
       "anki_tag": "algorithms",
       "summary": "Linear programming, duality and approximation algorithms for hard optimization problems."
+    },
+    {
+      "id": "algo.string-matching",
+      "name": "String Matching",
+      "parent": "algo",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "cmu:02-614"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Exact and approximate pattern matching in strings, e.g. KMP, Rabin-Karp and edit distance."
+    },
+    {
+      "id": "algo.string-indexes",
+      "name": "String Data Structures",
+      "parent": "algo",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:02-614"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Tries, suffix trees, suffix arrays, the Burrows-Wheeler transform and compressed text indexes."
     },
     {
       "id": "theory.automata",
@@ -1535,6 +1573,89 @@
       ],
       "anki_tag": "big-data",
       "summary": "Processing unbounded data streams, and data warehouses, lakehouses and OLAP at scale."
+    },
+    {
+      "id": "sig.signals-systems",
+      "name": "Signals and Linear Systems",
+      "parent": "sig",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "mit:6.3000",
+        "epfl:Signal processing"
+      ],
+      "anki_tag": "signal-processing",
+      "summary": "Continuous and discrete signals, linear time-invariant systems and convolution."
+    },
+    {
+      "id": "sig.fourier-sampling",
+      "name": "Fourier Analysis and Sampling",
+      "parent": "sig",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "mit:6.3000",
+        "epfl:Signal processing"
+      ],
+      "anki_tag": "signal-processing",
+      "summary": "Frequency representations of signals, the sampling theorem and aliasing."
+    },
+    {
+      "id": "sig.filtering",
+      "name": "Digital Filtering",
+      "parent": "sig",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "mit:6.3000",
+        "epfl:Signal processing"
+      ],
+      "anki_tag": "signal-processing",
+      "summary": "Designing and applying digital filters, including the z-transform view."
+    },
+    {
+      "id": "compbio.sequence-alignment",
+      "name": "Sequence Alignment",
+      "parent": "compbio",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.8701",
+        "cmu:02-250"
+      ],
+      "anki_tag": "bioinformatics",
+      "summary": "Comparing DNA and protein sequences with dynamic programming and fast heuristic search."
+    },
+    {
+      "id": "compbio.genome-analysis",
+      "name": "Genome Assembly and Read Mapping",
+      "parent": "compbio",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.8701",
+        "cmu:02-614"
+      ],
+      "anki_tag": "bioinformatics",
+      "summary": "Reconstructing genomes from sequencing reads and mapping reads to a reference."
+    },
+    {
+      "id": "compbio.evolution-networks",
+      "name": "Phylogenetics and Biological Networks",
+      "parent": "compbio",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.8701"
+      ],
+      "anki_tag": "bioinformatics",
+      "summary": "Inferring evolutionary trees and analysing gene and protein networks."
     },
     {
       "id": "se.design",
