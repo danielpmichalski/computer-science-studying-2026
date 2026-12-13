@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "topics": {
+    "math.discrete.logic": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-02",
+      "finished": "2026-11-02",
+      "confidence": 3
+    },
+    "math.discrete.sets-relations": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-04",
+      "finished": "2026-11-04",
+      "confidence": 3
+    },
+    "math.discrete.proofs": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-09",
+      "finished": "2026-11-09",
+      "confidence": 3
+    },
+    "math.discrete.graph-basics": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-12",
+      "finished": "2026-11-12",
+      "confidence": 3
+    },
+    "math.discrete.counting": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-16",
+      "finished": "2026-11-16",
+      "confidence": 3
+    },
+    "prog.basics.recursion": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-19",
+      "finished": "2026-11-19",
+      "confidence": 3
+    },
+    "algo.complexity.big-o": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-24",
+      "finished": "2026-11-24",
+      "confidence": 3
+    },
+    "algo.sorting.insertion": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-11-26",
+      "finished": "2026-11-26",
+      "confidence": 3
+    },
+    "sys.architecture.binary-representation": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-12-01",
+      "finished": "2026-12-01",
+      "confidence": 3
+    },
+    "sys.architecture.logic-gates": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-12-03",
+      "finished": "2026-12-03",
+      "confidence": 3
+    },
+    "math.linear-algebra.vectors": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-12-07",
+      "finished": "2026-12-07",
+      "confidence": 3
+    },
+    "math.probability.events": {
+      "status": "done",
+      "depth": "standard",
+      "started": "2026-12-10",
+      "finished": "2026-12-10",
+      "confidence": 3
+    },
+    "prog.basics.variables-types": {
+      "status": "todo",
+      "depth": "skip",
+      "skip_reason": "known"
+    },
+    "prog.basics.control-flow": {
+      "status": "todo",
+      "depth": "skip",
+      "skip_reason": "known"
+    },
+    "prog.basics.functions": {
+      "status": "todo",
+      "depth": "skip",
+      "skip_reason": "known"
+    },
+    "algo.sorting.quicksort": {
+      "status": "learning",
+      "depth": "deep",
+      "started": "2026-12-12"
+    },
+    "algo.complexity.recurrences": {
+      "status": "learning",
+      "depth": "standard",
+      "started": "2026-12-11"
+    }
+  },
+  "sessions": [
+    {
+      "date": "2026-11-02",
+      "minutes": 60,
+      "topics": [
+        "math.discrete.logic"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-04",
+      "minutes": 45,
+      "topics": [
+        "math.discrete.sets-relations"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-09",
+      "minutes": 90,
+      "topics": [
+        "math.discrete.proofs"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-12",
+      "minutes": 40,
+      "topics": [
+        "math.discrete.graph-basics"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-16",
+      "minutes": 75,
+      "topics": [
+        "math.discrete.counting"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-19",
+      "minutes": 50,
+      "topics": [
+        "prog.basics.recursion"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-24",
+      "minutes": 60,
+      "topics": [
+        "algo.complexity.big-o"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-11-26",
+      "minutes": 30,
+      "topics": [
+        "algo.sorting.insertion"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-01",
+      "minutes": 70,
+      "topics": [
+        "sys.architecture.binary-representation"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-03",
+      "minutes": 45,
+      "topics": [
+        "sys.architecture.logic-gates"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-07",
+      "minutes": 60,
+      "topics": [
+        "math.linear-algebra.vectors"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-10",
+      "minutes": 55,
+      "topics": [
+        "math.probability.events"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-11",
+      "minutes": 40,
+      "topics": [
+        "algo.complexity.recurrences"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-12",
+      "minutes": 50,
+      "topics": [
+        "algo.complexity.recurrences"
+      ],
+      "note": "sample"
+    },
+    {
+      "date": "2026-12-13",
+      "minutes": 65,
+      "topics": [
+        "algo.sorting.quicksort"
+      ],
+      "note": "sample"
+    }
+  ]
+}
