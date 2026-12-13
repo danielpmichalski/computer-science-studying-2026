@@ -4421,7 +4421,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prog.functional.higher-order-functions",
+        "prog.functional.structural-induction"
+      ],
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
@@ -4436,7 +4439,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.lambda-calculus-types.untyped-lambda-calculus"
+      ],
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
@@ -4451,7 +4456,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.lambda-calculus-types.simply-typed-lambda-calculus",
+        "fm.semantics.small-step-semantics"
+      ],
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
@@ -4466,7 +4474,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "pl.lambda-calculus-types.simply-typed-lambda-calculus",
+        "prog.functional-advanced.type-classes"
+      ],
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
@@ -4481,7 +4492,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.lambda-calculus-types.system-f"
+      ],
       "sources": [
         "ox:Lambda Calculus and Types",
         "cam:Types",
@@ -4511,7 +4524,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "prog.imperative.procedures-recursion"
+      ],
       "sources": [
         "cmu:15-312",
         "ox:Principles of Programming Languages",
@@ -4526,7 +4541,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.language-concepts.binding-scope",
+        "pl.lambda-calculus-types.untyped-lambda-calculus"
+      ],
       "sources": [
         "cmu:15-312",
         "ox:Principles of Programming Languages",
@@ -4541,7 +4559,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.language-concepts.binding-scope",
+        "prog.functional.higher-order-functions"
+      ],
       "sources": [
         "cmu:15-312",
         "ox:Principles of Programming Languages",
@@ -4556,7 +4577,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "fm.logic-deduction.resolution"
+      ],
       "sources": [
         "cam:Prolog"
       ],
@@ -4569,7 +4592,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.c-programming.manual-memory-management"
+      ],
       "sources": [
         "eth:252-0061"
       ],
@@ -4599,7 +4624,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "theory.automata.regular-expressions"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4616,7 +4643,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.lexing-parsing.lexical-analysis",
+        "theory.context-free.context-free-grammars"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4633,7 +4663,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "pl.lexing-parsing.top-down-parsing",
+        "theory.context-free.pushdown-automata"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4650,7 +4683,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "pl.lexing-parsing.top-down-parsing",
+        "prog.functional.algebraic-data-types"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4683,7 +4719,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.lexing-parsing.abstract-syntax-trees",
+        "pl.language-concepts.binding-scope",
+        "algo.dictionaries.collision-resolution"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4699,7 +4739,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.semantic-analysis.symbol-tables",
+        "pl.lambda-calculus-types.simply-typed-lambda-calculus"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4731,7 +4774,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.semantic-analysis.type-checking-compilers",
+        "algo.graph-paths.graph-representations"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4747,7 +4793,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.code-generation.intermediate-representations",
+        "arch.isa.assembly-programming"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4763,7 +4812,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "pl.optimization.dataflow-analysis",
+        "pl.code-generation.instruction-selection",
+        "math.graph-theory.matchings-colourings"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4779,7 +4832,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.code-generation.instruction-selection",
+        "sys.machine-level.procedures-stack"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Compiler Construction",
@@ -4810,7 +4866,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "pl.code-generation.intermediate-representations"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Optimising Compilers",
@@ -4825,7 +4883,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.optimization.dataflow-analysis"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Optimising Compilers",
@@ -4840,7 +4900,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.optimization.ssa"
+      ],
       "sources": [
         "eth:252-0210",
         "cam:Optimising Compilers",
@@ -4870,7 +4932,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prog.oop.inheritance-dispatch",
+        "pl.code-generation.procedure-codegen",
+        "sys.c-programming.structs-unions"
+      ],
       "sources": [
         "eth:252-0210",
         "mit:6.1120",
@@ -4885,7 +4951,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sys.virtual-memory.dynamic-allocators",
+        "algo.graph-paths.bfs-dfs"
+      ],
       "sources": [
         "eth:252-0210",
         "mit:6.1120",
@@ -4901,7 +4970,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "pl.code-generation.register-allocation",
+        "pl.optimization.classic-optimizations"
+      ],
       "sources": [
         "mit:6.1120"
       ],
