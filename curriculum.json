@@ -187,7 +187,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.propositional-logic"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -203,7 +205,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.predicate-logic"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -219,7 +223,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.proof-methods"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -251,7 +257,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.predicate-logic"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -267,7 +275,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.sets-relations.sets"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -283,7 +293,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "math.sets-relations.relations"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -299,7 +311,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.sets-relations.functions",
+        "math.logic-proofs.proof-methods"
+      ],
       "sources": [
         "eth:252-0025",
         "mit:6.1200",
@@ -329,7 +344,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.induction"
+      ],
       "sources": [
         "eth:252-0025",
         "cam:Discrete Mathematics"
@@ -343,7 +360,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.number-theory-algebra.divisibility-gcd",
+        "math.sets-relations.relations"
+      ],
       "sources": [
         "eth:252-0025",
         "cam:Discrete Mathematics"
@@ -357,7 +377,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.number-theory-algebra.modular-arithmetic",
+        "math.sets-relations.functions"
+      ],
       "sources": [
         "eth:252-0025",
         "cam:Discrete Mathematics"
@@ -371,7 +394,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.number-theory-algebra.groups"
+      ],
       "sources": [
         "eth:252-0025",
         "cam:Discrete Mathematics"
@@ -400,7 +425,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.sets-relations.functions",
+        "math.logic-proofs.induction"
+      ],
       "sources": [
         "mit:6.1200",
         "cmu:15-151",
@@ -415,7 +443,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.combinatorics.counting-principles"
+      ],
       "sources": [
         "mit:6.1200",
         "cmu:15-151",
@@ -430,7 +460,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.combinatorics.counting-principles"
+      ],
       "sources": [
         "mit:6.1200",
         "cmu:15-151",
@@ -445,7 +477,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.combinatorics.recurrences",
+        "math.single-variable-analysis.sequences-series"
+      ],
       "sources": [
         "mit:6.1200",
         "cmu:15-151",
@@ -475,7 +510,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.sets-relations.relations",
+        "math.logic-proofs.induction"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -490,7 +528,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.graph-theory.graph-basics"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -505,7 +545,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.graph-theory.graph-basics"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -520,7 +562,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.graph-theory.graph-basics"
+      ],
       "sources": [
         "eth:252-0026",
         "eth:252-0030",
@@ -535,7 +579,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.graph-theory.trees-connectivity"
+      ],
       "sources": [
         "eth:252-0030",
         "mit:6.1200"
@@ -581,7 +627,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.matrices-linear-systems.vectors"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -597,7 +645,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.matrices-linear-systems.matrix-operations"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -613,7 +663,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.matrices-linear-systems.gaussian-elimination"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -644,7 +696,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.matrices-linear-systems.gaussian-elimination"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -659,7 +713,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.vector-spaces.subspaces-bases"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -674,7 +730,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.vector-spaces.linear-maps"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -689,7 +747,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.vector-spaces.orthogonality"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -719,7 +779,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.matrices-linear-systems.gaussian-elimination"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -734,7 +796,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.eigen-svd.determinants",
+        "math.vector-spaces.linear-maps"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -749,7 +814,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.eigen-svd.eigenvalues",
+        "math.vector-spaces.orthogonality"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -764,7 +832,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.eigen-svd.diagonalization-spectral"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -779,7 +849,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.eigen-svd.positive-definite"
+      ],
       "sources": [
         "eth:401-0131",
         "cmu:21-241",
@@ -809,7 +881,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.real-complex-numbers"
+      ],
       "sources": [
         "eth:401-0212",
         "cmu:21-122",
@@ -824,7 +898,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.sequences-series"
+      ],
       "sources": [
         "eth:401-0212",
         "cmu:21-122",
@@ -839,7 +915,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.limits-continuity"
+      ],
       "sources": [
         "eth:401-0212",
         "cmu:21-122",
@@ -854,7 +932,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.differentiation"
+      ],
       "sources": [
         "eth:401-0212",
         "cmu:21-122",
@@ -869,7 +949,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.differentiation"
+      ],
       "sources": [
         "eth:401-0212",
         "cmu:21-122",
@@ -884,7 +966,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "math.logic-proofs.proof-methods"
+      ],
       "sources": [
         "eth:401-0212"
       ],
@@ -912,7 +996,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.differentiation",
+        "math.matrices-linear-systems.matrix-operations"
+      ],
       "sources": [
         "eth:401-0213",
         "cmu:21-266",
@@ -927,7 +1014,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.multivariable-analysis.partial-derivatives",
+        "math.single-variable-analysis.taylor-series",
+        "math.eigen-svd.positive-definite"
+      ],
       "sources": [
         "eth:401-0213",
         "cmu:21-266",
@@ -942,7 +1033,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.multivariable-analysis.partial-derivatives",
+        "math.single-variable-analysis.integration",
+        "math.eigen-svd.determinants"
+      ],
       "sources": [
         "eth:401-0213",
         "cmu:21-266",
@@ -957,7 +1052,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.multivariable-analysis.multiple-integrals"
+      ],
       "sources": [
         "eth:401-0213"
       ],
