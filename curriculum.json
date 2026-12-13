@@ -6352,7 +6352,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "prog.oop.interfaces-generics"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6367,7 +6369,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.threads-basics"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6382,7 +6386,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.race-conditions"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6397,7 +6403,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.threads-basics"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6426,7 +6434,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.race-conditions"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6439,7 +6449,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.synchronization.mutual-exclusion-algorithms",
+        "algo.basic-data-structures.linked-lists"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6455,7 +6468,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.synchronization.mutual-exclusion-algorithms",
+        "algo.basic-data-structures.stacks-queues"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6471,7 +6487,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.synchronization.semaphores-monitors"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6487,7 +6505,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.synchronization.locks-granularity",
+        "math.graph-theory.graph-basics"
+      ],
       "sources": [
         "eth:252-0029",
         "cam:Concurrent and Distributed Systems",
@@ -6519,7 +6540,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.threads-basics"
+      ],
       "sources": [
         "eth:252-0029",
         "cmu:15-210",
@@ -6535,7 +6558,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.parallel-models.speedup-laws",
+        "algo.design-paradigms.divide-and-conquer"
+      ],
       "sources": [
         "eth:252-0029",
         "cmu:15-210",
@@ -6551,7 +6577,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.parallel-models.fork-join"
+      ],
       "sources": [
         "eth:252-0029",
         "cmu:15-210",
@@ -6567,7 +6595,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.parallel-models.data-parallelism",
+        "arch.advanced-microarchitecture.gpu-architecture",
+        "sys.c-programming.pointers-arrays"
+      ],
       "sources": [
         "stanford:CS149"
       ],
@@ -6593,7 +6625,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.synchronization.mutual-exclusion-algorithms"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6606,7 +6640,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.lock-free.atomics-cas",
+        "conc.synchronization.locks-granularity"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6619,7 +6656,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.lock-free.lock-free-structures"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6632,7 +6671,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.race-conditions"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6645,7 +6686,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.lock-free.linearizability"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6672,7 +6715,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.shared-memory.race-conditions"
+      ],
       "sources": [
         "eth:252-0029",
         "ox:Concurrency"
@@ -6686,7 +6731,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.message-passing.channels-actors",
+        "conc.parallel-models.speedup-laws"
+      ],
       "sources": [
         "eth:252-0029"
       ],
@@ -6699,7 +6747,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "conc.message-passing.channels-actors",
+        "conc.synchronization.deadlock"
+      ],
       "sources": [
         "ox:Concurrency"
       ],
