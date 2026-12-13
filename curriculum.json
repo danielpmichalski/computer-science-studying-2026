@@ -8800,7 +8800,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dynamic-programming.sequence-dp"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-250",
@@ -8815,7 +8817,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "compbio.sequence-alignment.pairwise-alignment",
+        "prob.random-variables.joint-distributions"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-250"
@@ -8829,7 +8834,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "compbio.sequence-alignment.scoring-schemes",
+        "algo.dictionaries.hash-functions"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-250"
@@ -8843,7 +8851,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "compbio.sequence-alignment.scoring-schemes",
+        "compbio.evolution-networks.phylogenetic-trees"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-250"
@@ -8871,7 +8882,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.discrete-random-variables"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-614"
@@ -8885,7 +8898,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "compbio.genome-analysis.sequencing-data",
+        "math.graph-theory.eulerian-hamiltonian",
+        "algo.graph-paths.graph-representations"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-614"
@@ -8899,7 +8916,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "compbio.genome-analysis.sequencing-data",
+        "algo.string-indexes.burrows-wheeler",
+        "compbio.sequence-alignment.pairwise-alignment"
+      ],
       "sources": [
         "mit:6.8701",
         "cmu:02-614"
@@ -8928,7 +8949,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "compbio.sequence-alignment.pairwise-alignment",
+        "math.graph-theory.trees-connectivity"
+      ],
       "sources": [
         "eth:636-0702",
         "mit:6.8701"
@@ -8942,7 +8966,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.graph-paths.bfs-dfs",
+        "prob.statistical-inference.hypothesis-testing"
+      ],
       "sources": [
         "eth:636-0007",
         "eth:636-0702",
@@ -8957,7 +8984,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.probabilistic.hidden-markov-models",
+        "compbio.genome-analysis.sequencing-data"
+      ],
       "sources": [
         "eth:636-0702",
         "mit:6.8701"
