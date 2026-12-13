@@ -1083,7 +1083,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.combinatorics.counting-principles"
+      ],
       "sources": [
         "eth:252-0030",
         "mit:6.1200",
@@ -1099,7 +1101,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.probability-spaces.axioms"
+      ],
       "sources": [
         "eth:252-0030",
         "mit:6.1200",
@@ -1115,7 +1119,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.probability-spaces.conditional-probability"
+      ],
       "sources": [
         "eth:252-0030",
         "mit:6.1200",
@@ -1147,7 +1153,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.probability-spaces.conditional-probability"
+      ],
       "sources": [
         "eth:252-0030",
         "eth:401-0614",
@@ -1163,7 +1171,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.discrete-random-variables"
+      ],
       "sources": [
         "eth:252-0030",
         "eth:401-0614",
@@ -1179,7 +1189,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.expectation-variance",
+        "math.single-variable-analysis.integration"
+      ],
       "sources": [
         "eth:252-0030",
         "eth:401-0614",
@@ -1195,7 +1208,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.continuous-random-variables"
+      ],
       "sources": [
         "eth:252-0030",
         "eth:401-0614",
@@ -1226,7 +1241,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.expectation-variance"
+      ],
       "sources": [
         "eth:401-0614",
         "eth:252-0030",
@@ -1241,7 +1258,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.tail-bounds-limits.markov-chebyshev",
+        "prob.random-variables.joint-distributions"
+      ],
       "sources": [
         "eth:401-0614",
         "eth:252-0030",
@@ -1256,7 +1276,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.tail-bounds-limits.markov-chebyshev",
+        "prob.random-variables.joint-distributions"
+      ],
       "sources": [
         "eth:401-0614",
         "eth:252-0030",
@@ -1271,7 +1294,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.tail-bounds-limits.law-of-large-numbers"
+      ],
       "sources": [
         "eth:401-0614",
         "eth:252-0030",
@@ -1301,7 +1326,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.tail-bounds-limits.law-of-large-numbers"
+      ],
       "sources": [
         "eth:401-0614",
         "stanford:CS109",
@@ -1316,7 +1343,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.statistical-inference.estimators"
+      ],
       "sources": [
         "eth:401-0614",
         "stanford:CS109",
@@ -1331,7 +1360,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.statistical-inference.estimators",
+        "prob.tail-bounds-limits.central-limit-theorem"
+      ],
       "sources": [
         "eth:401-0614",
         "stanford:CS109",
@@ -1346,7 +1378,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "prob.statistical-inference.confidence-intervals"
+      ],
       "sources": [
         "eth:401-0614",
         "stanford:CS109",
