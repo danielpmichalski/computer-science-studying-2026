@@ -1408,7 +1408,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.data-representation.ieee-floating-point"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1421,7 +1423,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.numerical-linear-algebra.rounding-error-analysis",
+        "math.matrices-linear-systems.lu-decomposition"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1434,7 +1439,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "num.numerical-linear-algebra.conditioning-stability",
+        "math.vector-spaces.least-squares",
+        "math.eigen-svd.svd"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1460,7 +1469,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.taylor-series",
+        "math.matrices-linear-systems.gaussian-elimination"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1473,7 +1485,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "num.approximation.polynomial-interpolation",
+        "algo.design-paradigms.divide-and-conquer"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1486,7 +1501,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.approximation.polynomial-interpolation",
+        "math.single-variable-analysis.integration"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1512,7 +1530,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.single-variable-analysis.differentiation"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1525,7 +1545,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.nonlinear-ode.root-finding",
+        "math.multivariable-analysis.partial-derivatives"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1538,7 +1561,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "num.approximation.numerical-quadrature"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1551,7 +1576,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "num.nonlinear-ode.explicit-ode-solvers",
+        "num.nonlinear-ode.newton-method",
+        "math.eigen-svd.eigenvalues"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1564,7 +1593,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.nonlinear-ode.explicit-ode-solvers"
+      ],
       "sources": [
         "eth:401-0663"
       ],
@@ -1577,7 +1608,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.nonlinear-ode.stiff-implicit-methods"
+      ],
       "sources": [
         "eth:401-0663"
       ],
