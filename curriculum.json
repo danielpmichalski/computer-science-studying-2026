@@ -9374,7 +9374,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.foundations.goals-threat-modelling",
+        "sys.os-architecture.protection-isolation"
+      ],
       "sources": [
         "eth:252-0211",
         "mit:6.1600",
@@ -9390,7 +9393,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.symmetric-crypto.hash-functions-macs"
+      ],
       "sources": [
         "eth:252-0211",
         "mit:6.1600",
@@ -9406,7 +9411,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.foundations.access-control-models"
+      ],
       "sources": [
         "eth:252-0211",
         "mit:6.1600",
@@ -9422,7 +9429,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.foundations.access-control-models",
+        "math.sets-relations.relations"
+      ],
       "sources": [
         "eth:252-0211"
       ],
@@ -9450,7 +9460,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sec.foundations.goals-threat-modelling",
+        "prob.probability-spaces.conditional-probability",
+        "theory.complexity.complexity-classes"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9465,7 +9479,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.symmetric-crypto.encryption-security-definitions",
+        "arch.data-representation.bit-manipulation",
+        "math.number-theory-algebra.rings-fields"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9480,7 +9498,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.symmetric-crypto.block-stream-ciphers",
+        "sec.symmetric-crypto.hash-functions-macs"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9495,7 +9516,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.symmetric-crypto.encryption-security-definitions",
+        "algo.dictionaries.hash-functions"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9525,7 +9549,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.number-theory-algebra.groups",
+        "sec.symmetric-crypto.encryption-security-definitions"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9540,7 +9567,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.symmetric-crypto.encryption-security-definitions",
+        "math.number-theory-algebra.groups",
+        "algo.randomized.primality-testing"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9555,7 +9586,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.public-key-crypto.rsa",
+        "sec.symmetric-crypto.hash-functions-macs"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9570,7 +9604,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.public-key-crypto.digital-signatures"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cryptography",
@@ -9600,7 +9636,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sec.public-key-crypto.diffie-hellman",
+        "sec.symmetric-crypto.modes-authenticated-encryption",
+        "sec.foundations.user-authentication"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cybersecurity",
@@ -9615,7 +9655,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.protocols.authentication-protocols",
+        "sec.public-key-crypto.pki-certificates",
+        "net.transport.tcp"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cybersecurity",
@@ -9630,7 +9674,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.foundations.goals-threat-modelling",
+        "net.transport.tcp",
+        "net.network-layer.ip-forwarding"
+      ],
       "sources": [
         "eth:252-0211",
         "cam:Cybersecurity",
@@ -9645,7 +9693,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.protocols.authentication-protocols",
+        "fm.model-checking.transition-systems"
+      ],
       "sources": [
         "eth:252-0211"
       ],
@@ -9674,7 +9725,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "sys.machine-level.procedures-stack",
+        "sys.c-programming.manual-memory-management"
+      ],
       "sources": [
         "mit:6.1600",
         "cmu:15-213",
@@ -9690,7 +9744,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.software-security.memory-corruption",
+        "sys.virtual-memory.address-translation"
+      ],
       "sources": [
         "mit:6.1600",
         "cmu:15-213",
@@ -9706,7 +9763,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.application.http-web",
+        "db.relational-sql.sql-queries",
+        "sec.foundations.goals-threat-modelling"
+      ],
       "sources": [
         "mit:6.1600",
         "cmu:15-213",
@@ -9722,7 +9783,12 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.software-security.web-attacks",
+        "sec.software-security.memory-corruption",
+        "se.testing.fuzzing",
+        "sec.foundations.security-design-principles"
+      ],
       "sources": [
         "mit:6.1600",
         "cmu:15-213",
@@ -9753,7 +9819,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.foundations.goals-threat-modelling",
+        "db.relational-sql.relational-model"
+      ],
       "sources": [
         "eth:252-0211",
         "epfl:COM-301",
@@ -9768,7 +9837,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.privacy.anonymization",
+        "sec.public-key-crypto.diffie-hellman"
+      ],
       "sources": [
         "eth:252-0211",
         "epfl:COM-301"
@@ -9782,7 +9854,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.privacy.anonymization",
+        "prob.random-variables.continuous-random-variables"
+      ],
       "sources": [
         "epfl:COM-301",
         "cmu:15-316"
@@ -9796,7 +9871,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sec.privacy.privacy-enhancing-technologies",
+        "net.network-layer.ip-forwarding"
+      ],
       "sources": [
         "eth:252-0211"
       ],
