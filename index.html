@@ -88,10 +88,10 @@
               <div class="col-auto"><label class="col-form-label" for="graph-area">Area</label></div>
               <div class="col-auto"><select id="graph-area" class="form-select form-select-sm"></select></div>
               <div class="col small text-body-secondary">
-                Columns run left to right: a topic sits to the right of everything it requires. Faded dots with a coloured ring are prerequisites from other areas. Node size = effort, blue ring = unlocked. Hover a topic to highlight its connections.
+                Layers run top to bottom: a topic sits below everything it requires. Scroll or pinch to zoom, drag to pan. Faded dots with a coloured ring are prerequisites from other areas. Node size = effort, blue ring = unlocked. Hover a topic to highlight its connections.
               </div>
             </div>
-            <div class="overflow-auto" style="max-height:75vh"><div id="chart-graph" style="width:1000px;height:640px"></div></div>
+            <div id="chart-graph" class="chart tall" style="height:75vh;min-height:560px"></div>
           </div></div>
         </div>
 

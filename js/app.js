@@ -217,19 +217,25 @@
         cols[ci].forEach((id, i) => { row[id] = i; });
       });
     }
-    const COLW = 250, ROWH = 24, maxRows = Math.max(...cols.map(c => c.length));
-    const gw = Math.max(1000, cols.length * COLW + 80), gh = Math.max(560, maxRows * ROWH + 60);
-    const wrap = $('chart-graph');
-    wrap.style.width = gw + 'px'; wrap.style.height = gh + 'px';
+    // top-down: one band per layer, wide layers wrap into several sub-rows
+    const COLW = 170, PER = 7, SUBH = 60, GAP = 50, pos = {};
+    let yy = 0;
+    cols.forEach(c => {
+      const nsr = Math.ceil(c.length / PER);
+      c.forEach((id, i) => {
+        const sr = Math.floor(i / PER), k = i % PER, cnt = Math.min(PER, c.length - sr * PER);
+        pos[id] = { x: (k - (cnt - 1) / 2) * COLW + (sr % 2 ? COLW / 3 : 0), y: yy + sr * SUBH };
+      });
+      yy += nsr * SUBH + GAP;
+    });
     const chart = chartOf('chart-graph');
-    chart.resize({ width: gw, height: gh });
+    chart.resize();
     const gnodes = order.map(n => {
       const a = m.areaOf(n), s = m.state(n), un = m.isUnlocked(n), ghost = ghosts.has(n.id), c = lvl[n.id];
-      const y = 30 + row[n.id] * ROWH + (maxRows - cols[c].length) * ROWH / 2;
       return {
-        id: n.id, name: n.name, x: 40 + c * COLW, y, fixed: true, symbolSize: 9 + (n.weight || 1) * 2,
+        id: n.id, name: n.name, x: pos[n.id].x, y: pos[n.id].y, fixed: true, symbolSize: 9 + (n.weight || 1) * 2,
         itemStyle: { color: COLOR[s], opacity: ghost ? .5 : 1, borderColor: un ? COLOR.unlocked : ghost ? a.color : P.card, borderWidth: un ? 3 : ghost ? 2 : 1 },
-        label: { show: true, position: 'right', color: ghost ? P.muted : TXT, fontSize: 11, width: COLW - 60, overflow: 'truncate' },
+        label: { show: true, position: 'bottom', color: ghost ? P.muted : TXT, fontSize: 11, width: COLW - 14, overflow: 'break', lineHeight: 13 },
         tip: { n, a, s, un, ghost }
       };
     });
@@ -246,7 +252,7 @@
         }
       },
       series: [{
-        type: 'graph', layout: 'none', roam: false, data: gnodes, links, symbol: 'circle',
+        type: 'graph', layout: 'none', roam: true,  labelLayout: { hideOverlap: true }, scaleLimit: { min: .4, max: 6 }, data: gnodes, links, symbol: 'circle',
         edgeSymbol: ['none', 'arrow'], edgeSymbolSize: 5,
         emphasis: { focus: 'adjacency', lineStyle: { width: 2, opacity: 1, color: COLOR.module } }
       }]
