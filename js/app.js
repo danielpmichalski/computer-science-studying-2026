@@ -197,6 +197,89 @@
     }, true);
   }
 
+  function renderRoadmap(m) {
+    const modOf = id => { const t = m.byId[id]; return !t ? null : t.kind === 'module' ? t.id : t.parent; };
+    const deps = {};
+    m.modules.forEach(md => {
+      const set = new Set(), add = r => { const x = modOf(r); if (x && x !== md.id) set.add(x); };
+      (md.requires || []).forEach(add);
+      (m.kids[md.id] || []).forEach(t => (t.requires || []).forEach(add));
+      deps[md.id] = [...set];
+    });
+    const depth = {}, busy = new Set();      // longest prerequisite chain = column; cycles are cut
+    const col = id => {
+      if (id in depth) return depth[id];
+      if (busy.has(id)) return 0;
+      busy.add(id);
+      const d = Math.max(0, ...deps[id].map(p => col(p) + 1));
+      busy.delete(id); return (depth[id] = d);
+    };
+    m.modules.forEach(md => col(md.id));
+
+    const info = {};
+    m.modules.forEach(md => {
+      const ts = m.kids[md.id] || [], act = ts.filter(t => m.state(t) !== 'skip');
+      const done = act.filter(t => m.state(t) === 'done').length;
+      const started = act.some(t => ['done', 'learning'].includes(m.state(t)));
+      info[md.id] = { done, total: act.length, kind: !act.length || done === act.length ? 'done' : started ? 'progress' : ts.some(m.isUnlocked) ? 'available' : 'locked' };
+    });
+    const missing = id => deps[id].filter(p => info[p].kind !== 'done');
+
+    const CW = 240, RH = 68, BW = 206, BH = 50, LX = 150, PAD = 14;
+    const pos = {}; let y = 0; const lanes = [];
+    Object.values(m.areas).forEach(a => {
+      const ms = m.modules.filter(md => md.parent === a.id); if (!ms.length) return;
+      const rows = {}; ms.forEach(md => { const d = depth[md.id]; pos[md.id] = { x: LX + d * CW, y: y + PAD + (rows[d] = (rows[d] || 0) + 1) * RH - RH }; });
+      const h = Math.max(...Object.values(rows)) * RH + 2 * PAD;
+      lanes.push({ a, y, h }); y += h;
+    });
+    const W = LX + (Math.max(...Object.values(depth)) + 1) * CW + 10, H = y;
+
+    const FILL = { done: ['#A3C1AD', '#06182e', null], progress: ['#D2C295', '#06182e', null], available: ['#0f2d55', '#e8eef7', COLOR.unlocked], locked: ['#091a30', '#6f86a6', '#44566f'] };
+    let svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" font-family="inherit"><defs>
+      <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#5f86bd"/></marker></defs>`;
+    lanes.forEach((l, i) => {
+      svg += `<rect x="0" y="${l.y}" width="${W}" height="${l.h}" fill="${i % 2 ? '#09203d' : '#0b2444'}"/><rect x="0" y="${l.y}" width="5" height="${l.h}" fill="${l.a.color}"/>`;
+      const words = l.a.name.split(' '), lines = []; let cur = '';
+      words.forEach(w => { if ((cur + ' ' + w).trim().length > 17) { lines.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); }); lines.push(cur);
+      lines.forEach((t, k) => { svg += `<text x="14" y="${l.y + l.h / 2 + (k - (lines.length - 1) / 2) * 16 + 4}" fill="${l.a.color}" font-size="13" font-weight="600">${esc(t)}</text>`; });
+    });
+    m.modules.forEach(md => deps[md.id].forEach(p => {
+      const a = pos[p], b = pos[md.id], x1 = a.x + BW, y1 = a.y + BH / 2, x2 = b.x, y2 = b.y + BH / 2, c = Math.max(30, Math.abs(x2 - x1) / 2);
+      svg += `<path class="rm-edge" data-from="${esc(p)}" data-to="${esc(md.id)}" d="M${x1} ${y1}C${x1 + c} ${y1},${x2 - c} ${y2},${x2} ${y2}" fill="none" stroke="#3b5f94" stroke-opacity=".55" stroke-width="1.3" marker-end="url(#arr)"/>`;
+    }));
+    m.modules.forEach(md => {
+      const p = pos[md.id], i = info[md.id], [fill, txt, stroke] = FILL[i.kind], light = i.kind === 'done' || i.kind === 'progress';
+      const name = md.name.length > 23 ? md.name.slice(0, 22) + '…' : md.name, frac = i.total ? i.done / i.total : 1;
+      const need = missing(md.id).map(id => m.byId[id].name);
+      svg += `<g class="rm-box" data-id="${esc(md.id)}"><title>${esc(md.name)}${need.length && i.kind !== 'done' ? '\nNeeds first: ' + esc(need.join(', ')) : ''}</title>
+        <rect class="bx" x="${p.x}" y="${p.y}" width="${BW}" height="${BH}" rx="8" fill="${fill}"${stroke ? ` stroke="${stroke}" stroke-width="${i.kind === 'available' ? 2.5 : 1.2}"` : ''}${i.kind === 'locked' ? ' stroke-dasharray="4 3"' : ''}/>
+        <text x="${p.x + 10}" y="${p.y + 20}" fill="${txt}" font-size="12.5" font-weight="600">${esc(name)}</text>
+        <text x="${p.x + BW - 10}" y="${p.y + 20}" fill="${txt}" font-size="11" text-anchor="end" opacity=".85">${i.done}/${i.total}</text>
+        <rect x="${p.x + 10}" y="${p.y + 33}" width="${BW - 20}" height="5" rx="2.5" fill="${light ? '#00000033' : '#ffffff1f'}"/>
+        <rect x="${p.x + 10}" y="${p.y + 33}" width="${(BW - 20) * frac}" height="5" rx="2.5" fill="${light ? '#06182e' : COLOR.done}"/></g>`;
+    });
+    $('roadmap').innerHTML = svg + '</svg>';
+
+    const KIND = { done: 'Done', progress: 'In progress', available: 'Available now', locked: 'Locked' };
+    const select = id => {
+      document.querySelectorAll('.rm-edge').forEach(e => {
+        const into = e.dataset.to === id, out = e.dataset.from === id;
+        e.setAttribute('stroke', into ? '#7FA6DE' : out ? '#D2C295' : '#3b5f94');
+        e.setAttribute('stroke-opacity', into || out ? 1 : .25); e.setAttribute('stroke-width', into || out ? 2.4 : 1.3);
+      });
+      const md = m.byId[id], need = missing(id), opens = m.modules.filter(o => deps[o.id].includes(id));
+      const names = ids => ids.map(x => esc(m.byId[x]?.name || x.name)).join(', ') || '–';
+      $('roadmap-detail').innerHTML = `<div class="border rounded p-3"><div class="h6 mb-1">${esc(md.name)}
+        <span class="badge text-bg-secondary ms-2">${KIND[info[id].kind]}</span></div>
+        <div class="small text-body-secondary mb-2">${esc(m.areas[md.parent].name)} · ${info[id].done}/${info[id].total} topics done</div>
+        <div class="small mb-1"><b>Needs first:</b> ${need.length ? names(need) : 'nothing, all prerequisites are done'}</div>
+        <div class="small mb-2"><b>Opens up:</b> ${opens.length ? opens.map(o => esc(o.name)).join(', ') : '–'}</div>
+        <div class="small">${(m.kids[id] || []).map(t => `<span class="me-3 d-inline-block"><span class="dot" style="background:${COLOR[m.state(t)]}${m.isUnlocked(t) ? ';outline:2px solid ' + COLOR.unlocked : ''}"></span>${esc(t.name)}</span>`).join('')}</div></div>`;
+    };
+    $('roadmap').onclick = e => { const g = e.target.closest('.rm-box'); if (g) select(g.dataset.id); };
+  }
+
   function renderAreas(m) {
     const tree = Object.values(m.areas).map(a => ({
       name: a.name, itemStyle: { color: a.color },
@@ -287,7 +370,7 @@
     const last = m.sessions.length ? m.sessions[m.sessions.length - 1].date : null;
     $('updated').textContent = last ? 'Last session: ' + last : '';
 
-    const views = { 'tab-overview': () => renderOverview(m, st), 'tab-graph': () => renderGraph(m, st), 'tab-areas': () => renderAreas(m), 'tab-time': () => renderTime(m, st), 'tab-next': () => renderNext(m, st) };
+    const views = { 'tab-overview': () => renderOverview(m, st), 'tab-graph': () => renderGraph(m, st), 'tab-roadmap': () => renderRoadmap(m), 'tab-areas': () => renderAreas(m), 'tab-time': () => renderTime(m, st), 'tab-next': () => renderNext(m, st) };
     const done = new Set();
     const show = id => { if (!done.has(id)) { done.add(id); views[id](); } else Object.values(charts).forEach(c => c.resize()); };
     document.querySelectorAll('[data-bs-toggle="tab"]').forEach(b =>
