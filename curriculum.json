@@ -7067,7 +7067,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "net.architecture.packet-switching"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7083,7 +7085,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "net.architecture.protocol-layering"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7099,7 +7103,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.architecture.protocol-layering",
+        "sys.exceptional-control-flow.unix-io"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7115,7 +7122,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "net.network-layer.ip-forwarding",
+        "net.transport.tcp"
+      ],
       "sources": [
         "eth:252-0064"
       ],
@@ -7143,7 +7153,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.transport.tcp"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7158,7 +7170,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.transport.udp-multiplexing"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7173,7 +7187,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.application.http-web",
+        "net.application.dns"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7204,7 +7221,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "net.architecture.protocol-layering"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7220,7 +7239,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.transport.udp-multiplexing"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7236,7 +7257,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.transport.reliable-transfer"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7252,7 +7275,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "net.transport.tcp"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7284,7 +7309,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.architecture.protocol-layering",
+        "arch.data-representation.bit-manipulation"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7300,7 +7328,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.network-layer.ip-forwarding",
+        "algo.graph-paths.bellman-ford"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7316,7 +7347,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.network-layer.routing-algorithms"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7332,7 +7365,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.network-layer.ip-forwarding",
+        "net.transport.udp-multiplexing"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7348,7 +7384,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.network-layer.bgp"
+      ],
       "sources": [
         "eth:252-0064"
       ],
@@ -7361,7 +7399,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.network-layer.routing-security"
+      ],
       "sources": [
         "eth:252-0064"
       ],
@@ -7389,7 +7429,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.architecture.protocol-layering",
+        "math.number-theory-algebra.rings-fields"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7404,7 +7447,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.link-layer.framing-error-detection"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7419,7 +7464,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.link-layer.medium-access"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
@@ -7434,7 +7481,9 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.link-layer.medium-access"
+      ],
       "sources": [
         "eth:252-0064",
         "cam:Computer Networking",
