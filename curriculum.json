@@ -1,6 +1,1936 @@
 {
   "version": 1,
   "project_id": "computer-science-studying-2026",
-  "areas": [],
-  "topics": []
+  "areas": [
+    {
+      "id": "math",
+      "name": "Mathematical Foundations",
+      "color": "#6c5ce7",
+      "description": "Discrete mathematics, linear algebra and analysis."
+    },
+    {
+      "id": "prob",
+      "name": "Probability & Statistics",
+      "color": "#a55eea",
+      "description": "Probability theory, tail bounds and statistical inference."
+    },
+    {
+      "id": "num",
+      "name": "Numerical Methods",
+      "color": "#8854d0",
+      "description": "Numerical algorithms and their accuracy on floating-point machines."
+    },
+    {
+      "id": "prog",
+      "name": "Programming & Paradigms",
+      "color": "#20bf6b",
+      "description": "Imperative, object-oriented and functional programming, and reasoning about programs."
+    },
+    {
+      "id": "algo",
+      "name": "Algorithms & Data Structures",
+      "color": "#4f8ef7",
+      "description": "Design and analysis of sequential, randomized and parallel algorithms."
+    },
+    {
+      "id": "theory",
+      "name": "Theory of Computation",
+      "color": "#3867d6",
+      "description": "Automata, computability, complexity, information and quantum computation."
+    },
+    {
+      "id": "fm",
+      "name": "Formal Methods & Logic",
+      "color": "#0fb9b1",
+      "description": "Logic, semantics and verification of programs and systems."
+    },
+    {
+      "id": "pl",
+      "name": "Programming Languages & Compilers",
+      "color": "#2d98da",
+      "description": "Language foundations, type systems and compiler construction."
+    },
+    {
+      "id": "arch",
+      "name": "Digital Design & Computer Architecture",
+      "color": "#fa8231",
+      "description": "From logic gates to processors, memory hierarchies and multicores."
+    },
+    {
+      "id": "sys",
+      "name": "Systems Programming & Operating Systems",
+      "color": "#fd9644",
+      "description": "How programs run on the machine and how operating systems manage it."
+    },
+    {
+      "id": "conc",
+      "name": "Concurrency & Parallelism",
+      "color": "#f7b731",
+      "description": "Shared-memory and message-passing concurrency and parallel programming."
+    },
+    {
+      "id": "dist",
+      "name": "Distributed Systems",
+      "color": "#e1b12c",
+      "description": "Systems of communicating machines: time, coordination, consensus and replication."
+    },
+    {
+      "id": "net",
+      "name": "Computer Networks",
+      "color": "#26de81",
+      "description": "Internet architecture and protocols, layer by layer."
+    },
+    {
+      "id": "db",
+      "name": "Databases & Data Management",
+      "color": "#45aaf2",
+      "description": "Data models, query languages and database system internals."
+    },
+    {
+      "id": "se",
+      "name": "Software Engineering",
+      "color": "#778ca3",
+      "description": "Designing, testing and building software in teams."
+    },
+    {
+      "id": "sec",
+      "name": "Security & Cryptography",
+      "color": "#eb3b5a",
+      "description": "Cryptography, secure protocols, software security and privacy."
+    },
+    {
+      "id": "ml",
+      "name": "Machine Learning",
+      "color": "#fc5c65",
+      "description": "Statistical learning, from linear models to deep networks."
+    },
+    {
+      "id": "ai",
+      "name": "Artificial Intelligence",
+      "color": "#e84393",
+      "description": "Search, reasoning, decision making and language."
+    },
+    {
+      "id": "vc",
+      "name": "Visual Computing & Graphics",
+      "color": "#fd79a8",
+      "description": "Image processing, computer vision and computer graphics."
+    },
+    {
+      "id": "hci",
+      "name": "Human-Computer Interaction",
+      "color": "#4b6584",
+      "description": "Designing and evaluating interactive systems for people."
+    },
+    {
+      "id": "ethics",
+      "name": "Ethics, Law & Society",
+      "color": "#a5b1c2",
+      "description": "Professional, legal and societal responsibilities of computing."
+    }
+  ],
+  "topics": [
+    {
+      "id": "math.logic-proofs",
+      "name": "Logic and Proof Techniques",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "mit:6.1200",
+        "cmu:15-151",
+        "ox:Introduction to Proof Systems"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Propositional and predicate logic as used in proofs, and proof methods such as induction, contradiction and contraposition."
+    },
+    {
+      "id": "math.sets-relations",
+      "name": "Sets, Relations and Functions",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "mit:6.1200",
+        "cmu:15-151",
+        "cam:Discrete Mathematics"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Sets, relations, orders, equivalences, functions and cardinality."
+    },
+    {
+      "id": "math.number-theory-algebra",
+      "name": "Number Theory and Algebraic Structures",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Discrete Mathematics",
+        "cam:Discrete Mathematics"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Modular arithmetic, primes, groups, rings and finite fields, as used in cryptography and coding."
+    },
+    {
+      "id": "math.combinatorics",
+      "name": "Combinatorics and Counting",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "mit:6.1200",
+        "cmu:15-151",
+        "cam:Discrete Mathematics"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Counting principles, binomial coefficients, recurrences and generating functions."
+    },
+    {
+      "id": "math.graph-theory",
+      "name": "Graph Theory",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Algorithms and Probability",
+        "mit:6.1200"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Graphs, trees, connectivity, cycles, matchings and colourings as mathematical objects."
+    },
+    {
+      "id": "math.matrices-linear-systems",
+      "name": "Matrices and Linear Systems",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Linear Algebra",
+        "cmu:21-241",
+        "mit:Linear Algebra",
+        "ox:Linear Algebra"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Vectors, matrix operations, Gaussian elimination, inverses and LU decomposition."
+    },
+    {
+      "id": "math.vector-spaces",
+      "name": "Vector Spaces and Orthogonality",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Linear Algebra",
+        "cmu:21-241",
+        "mit:Linear Algebra"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Bases, dimension, linear maps, inner products, orthogonal projections and least squares."
+    },
+    {
+      "id": "math.eigen-svd",
+      "name": "Eigenvalues and Matrix Decompositions",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Linear Algebra",
+        "cmu:21-241",
+        "mit:Linear Algebra and Optimization"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Determinants, eigenvalues, diagonalization, positive definite matrices and the singular value decomposition."
+    },
+    {
+      "id": "math.single-variable-analysis",
+      "name": "Single-Variable Analysis",
+      "parent": "math",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Analysis I",
+        "cmu:21-122",
+        "ox:Continuous Mathematics"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Sequences, series, limits, continuity, differentiation and integration of functions of one variable."
+    },
+    {
+      "id": "math.multivariable-analysis",
+      "name": "Multivariable Analysis",
+      "parent": "math",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Analysis II",
+        "cmu:21-266",
+        "ox:Continuous Mathematics"
+      ],
+      "anki_tag": "mathematics",
+      "summary": "Partial derivatives, gradients, Taylor expansion, multiple integrals and basic differential equations."
+    },
+    {
+      "id": "prob.probability-spaces",
+      "name": "Probability Spaces and Conditioning",
+      "parent": "prob",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Algorithms and Probability",
+        "mit:6.1200",
+        "cam:Introduction to Probability",
+        "stanford:CS109"
+      ],
+      "anki_tag": "probability",
+      "summary": "Events, probability axioms, conditional probability, independence and Bayes' rule."
+    },
+    {
+      "id": "prob.random-variables",
+      "name": "Random Variables and Distributions",
+      "parent": "prob",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Algorithms and Probability",
+        "eth:Probability and Statistics",
+        "cam:Introduction to Probability",
+        "stanford:CS109"
+      ],
+      "anki_tag": "probability",
+      "summary": "Discrete and continuous random variables, common distributions, expectation, variance and covariance."
+    },
+    {
+      "id": "prob.tail-bounds-limits",
+      "name": "Tail Bounds and Limit Theorems",
+      "parent": "prob",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Probability and Statistics",
+        "eth:Algorithms and Probability",
+        "stanford:CS109"
+      ],
+      "anki_tag": "probability",
+      "summary": "Markov, Chebyshev and Chernoff bounds, the law of large numbers and the central limit theorem."
+    },
+    {
+      "id": "prob.statistical-inference",
+      "name": "Statistical Inference",
+      "parent": "prob",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Probability and Statistics",
+        "stanford:CS109",
+        "mit:Introduction to Inference"
+      ],
+      "anki_tag": "statistics",
+      "summary": "Estimators, maximum likelihood, confidence intervals and hypothesis tests."
+    },
+    {
+      "id": "num.numerical-linear-algebra",
+      "name": "Numerical Linear Algebra",
+      "parent": "num",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Numerical Methods for Computer Science"
+      ],
+      "anki_tag": "numerical-methods",
+      "summary": "Floating-point error, conditioning and stability, direct solvers, least squares and the SVD in practice."
+    },
+    {
+      "id": "num.approximation",
+      "name": "Interpolation, Quadrature and Fourier Methods",
+      "parent": "num",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Numerical Methods for Computer Science"
+      ],
+      "anki_tag": "numerical-methods",
+      "summary": "Polynomial and piecewise interpolation, numerical integration, the discrete Fourier transform and the FFT."
+    },
+    {
+      "id": "num.nonlinear-ode",
+      "name": "Nonlinear Equations and ODE Solvers",
+      "parent": "num",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Numerical Methods for Computer Science"
+      ],
+      "anki_tag": "numerical-methods",
+      "summary": "Iterative methods for nonlinear equations and single-step methods for ordinary differential equations."
+    },
+    {
+      "id": "prog.imperative",
+      "name": "Imperative Programming",
+      "parent": "prog",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Programming",
+        "mit:6.1010",
+        "ox:Imperative Programming",
+        "cmu:15-122"
+      ],
+      "anki_tag": "programming",
+      "summary": "Variables, control flow, procedures, recursion, arrays and the structure of imperative programs."
+    },
+    {
+      "id": "prog.oop",
+      "name": "Object-Oriented Programming",
+      "parent": "prog",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Programming",
+        "cam:Object-Oriented Programming",
+        "mit:6.1020"
+      ],
+      "anki_tag": "programming",
+      "summary": "Classes, objects, encapsulation, inheritance, interfaces and polymorphism."
+    },
+    {
+      "id": "prog.program-reasoning",
+      "name": "Reasoning About Imperative Programs",
+      "parent": "prog",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Programming",
+        "cmu:15-122",
+        "mit:6.1020"
+      ],
+      "anki_tag": "programming",
+      "summary": "Contracts, preconditions, postconditions and loop invariants for arguing that code is correct."
+    },
+    {
+      "id": "prog.functional",
+      "name": "Functional Programming",
+      "parent": "prog",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cmu:15-150",
+        "ox:Functional Programming",
+        "cam:Foundations of Computer Science"
+      ],
+      "anki_tag": "programming",
+      "summary": "Pure functions, recursion, algebraic data types, pattern matching, higher-order functions and proofs by structural induction."
+    },
+    {
+      "id": "prog.functional-advanced",
+      "name": "Advanced Functional Programming",
+      "parent": "prog",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cmu:15-150"
+      ],
+      "anki_tag": "programming",
+      "summary": "Polymorphism, type classes, lazy evaluation, monads and effects in a functional language."
+    },
+    {
+      "id": "algo.analysis",
+      "name": "Algorithm Analysis",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-451"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Asymptotic notation, recurrences, amortized analysis and lower bounds."
+    },
+    {
+      "id": "algo.sorting-searching",
+      "name": "Sorting and Searching",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-122"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Binary search and comparison and non-comparison sorting algorithms."
+    },
+    {
+      "id": "algo.basic-data-structures",
+      "name": "Basic Data Structures",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-122"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Arrays, linked lists, stacks, queues, heaps and priority queues."
+    },
+    {
+      "id": "algo.dictionaries",
+      "name": "Search Trees and Hashing",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-122"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Dictionary data structures: binary search trees, balanced trees and hash tables."
+    },
+    {
+      "id": "algo.design-paradigms",
+      "name": "Algorithm Design Paradigms",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-451"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Divide and conquer, greedy algorithms and exhaustive search with backtracking."
+    },
+    {
+      "id": "algo.dynamic-programming",
+      "name": "Dynamic Programming",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cmu:15-451"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Solving problems by combining solutions of overlapping subproblems."
+    },
+    {
+      "id": "algo.graph-paths",
+      "name": "Graph Traversal and Shortest Paths",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "mit:6.1210",
+        "cam:Algorithms 2"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Graph representations, BFS, DFS, topological sorting and shortest-path algorithms."
+    },
+    {
+      "id": "algo.graph-advanced",
+      "name": "Spanning Trees, Flows and Matchings",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Data Structures and Algorithms",
+        "eth:Algorithms and Probability",
+        "mit:6.1220",
+        "cmu:15-451"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Minimum spanning trees, maximum flow, minimum cut and bipartite matching."
+    },
+    {
+      "id": "algo.randomized",
+      "name": "Randomized Algorithms",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Algorithms and Probability",
+        "eth:Algorithms, Probability, and Computing",
+        "cam:Randomised Algorithms",
+        "cmu:15-451"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Algorithms that use randomness, with expected-time and high-probability analysis."
+    },
+    {
+      "id": "algo.geometric",
+      "name": "Geometric Algorithms",
+      "parent": "algo",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Algorithms and Probability"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Basic computational geometry such as convex hulls and enclosing shapes."
+    },
+    {
+      "id": "algo.parallel",
+      "name": "Parallel Algorithms",
+      "parent": "algo",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "cmu:15-210",
+        "eth:Parallel Programming"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Designing and analysing algorithms by work and span for parallel execution."
+    },
+    {
+      "id": "algo.optimization-approximation",
+      "name": "Linear Programming and Approximation",
+      "parent": "algo",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Algorithms, Probability, and Computing",
+        "mit:6.1220",
+        "cmu:15-451"
+      ],
+      "anki_tag": "algorithms",
+      "summary": "Linear programming, duality and approximation algorithms for hard optimization problems."
+    },
+    {
+      "id": "theory.automata",
+      "name": "Finite Automata and Regular Languages",
+      "parent": "theory",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Theoretical Computer Science",
+        "cmu:15-251",
+        "ox:Models of Computation",
+        "cam:Formal Models of Language",
+        "stanford:CS103"
+      ],
+      "anki_tag": "theory",
+      "summary": "Deterministic and nondeterministic finite automata, regular expressions and their limits."
+    },
+    {
+      "id": "theory.context-free",
+      "name": "Context-Free Languages",
+      "parent": "theory",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Theoretical Computer Science",
+        "ox:Models of Computation",
+        "cam:Formal Models of Language",
+        "mit:18.404"
+      ],
+      "anki_tag": "theory",
+      "summary": "Grammars, context-free languages, pushdown automata and their limits."
+    },
+    {
+      "id": "theory.computability",
+      "name": "Computability",
+      "parent": "theory",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Theoretical Computer Science",
+        "mit:6.1400",
+        "cmu:15-251",
+        "cam:Computation Theory",
+        "stanford:CS103"
+      ],
+      "anki_tag": "theory",
+      "summary": "Turing machines, decidability, reductions and undecidable problems."
+    },
+    {
+      "id": "theory.complexity",
+      "name": "Computational Complexity",
+      "parent": "theory",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Theoretical Computer Science",
+        "mit:6.1400",
+        "cmu:15-251",
+        "cam:Complexity Theory",
+        "stanford:CS154"
+      ],
+      "anki_tag": "theory",
+      "summary": "Time and space complexity classes, P versus NP and NP-completeness."
+    },
+    {
+      "id": "theory.information-theory",
+      "name": "Information Theory and Coding",
+      "parent": "theory",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cam:Information Theory",
+        "ox:Information Theory"
+      ],
+      "anki_tag": "theory",
+      "summary": "Entropy, data compression, channel capacity and error-correcting codes."
+    },
+    {
+      "id": "theory.quantum-computing",
+      "name": "Quantum Computing",
+      "parent": "theory",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cam:Quantum Computing",
+        "epfl:CS-308",
+        "ox:Quantum Information"
+      ],
+      "anki_tag": "theory",
+      "summary": "Qubits, quantum circuits and basic quantum algorithms."
+    },
+    {
+      "id": "fm.logic-deduction",
+      "name": "Formal Logic and Deduction",
+      "parent": "fm",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "ox:Logic and Proof",
+        "cam:Logic and Proof",
+        "cmu:15-317"
+      ],
+      "anki_tag": "formal-methods",
+      "summary": "Proof systems such as natural deduction, soundness and completeness, and mechanised reasoning."
+    },
+    {
+      "id": "fm.semantics",
+      "name": "Operational Semantics",
+      "parent": "fm",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cam:Semantics of Programming Languages",
+        "cmu:15-312"
+      ],
+      "anki_tag": "formal-methods",
+      "summary": "Defining what programs mean with big-step and small-step operational semantics."
+    },
+    {
+      "id": "fm.program-verification",
+      "name": "Axiomatic Semantics and Program Verification",
+      "parent": "fm",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cam:Hoare Logic and Model Checking",
+        "cmu:15-414"
+      ],
+      "anki_tag": "formal-methods",
+      "summary": "Hoare logic, weakest preconditions and proving programs correct."
+    },
+    {
+      "id": "fm.model-checking",
+      "name": "Modelling and Model Checking",
+      "parent": "fm",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Formal Methods and Functional Programming",
+        "cam:Hoare Logic and Model Checking",
+        "ox:Computer Aided Formal Verification"
+      ],
+      "anki_tag": "formal-methods",
+      "summary": "Transition systems, temporal logic and automatic checking of system models."
+    },
+    {
+      "id": "fm.static-analysis",
+      "name": "Static Program Analysis",
+      "parent": "fm",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Rigorous Software Engineering"
+      ],
+      "anki_tag": "formal-methods",
+      "summary": "Analysing program behaviour without running it, e.g. by abstract interpretation and symbolic execution."
+    },
+    {
+      "id": "pl.lambda-calculus-types",
+      "name": "Lambda Calculus and Type Systems",
+      "parent": "pl",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "ox:Lambda Calculus and Types",
+        "cam:Types",
+        "cmu:15-312"
+      ],
+      "anki_tag": "programming-languages",
+      "summary": "The lambda calculus, typing rules, type safety, polymorphism and type inference."
+    },
+    {
+      "id": "pl.language-concepts",
+      "name": "Language Design Concepts",
+      "parent": "pl",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "cmu:15-312",
+        "ox:Principles of Programming Languages",
+        "cam:Prolog"
+      ],
+      "anki_tag": "programming-languages",
+      "summary": "Binding and scope, evaluation strategies, closures, and paradigms beyond the mainstream such as logic programming."
+    },
+    {
+      "id": "pl.lexing-parsing",
+      "name": "Lexical Analysis and Parsing",
+      "parent": "pl",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Compiler Design",
+        "cam:Compiler Construction",
+        "mit:6.1100",
+        "ox:Compilers",
+        "cmu:15-411"
+      ],
+      "anki_tag": "compilers",
+      "summary": "Turning source text into tokens and syntax trees with lexers and top-down or bottom-up parsers."
+    },
+    {
+      "id": "pl.semantic-analysis",
+      "name": "Semantic Analysis",
+      "parent": "pl",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Compiler Design",
+        "cam:Compiler Construction",
+        "mit:6.1100",
+        "cmu:15-411"
+      ],
+      "anki_tag": "compilers",
+      "summary": "Name resolution, symbol tables and type checking inside a compiler."
+    },
+    {
+      "id": "pl.code-generation",
+      "name": "Intermediate Representations and Code Generation",
+      "parent": "pl",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Compiler Design",
+        "cam:Compiler Construction",
+        "mit:6.1100",
+        "cmu:15-411"
+      ],
+      "anki_tag": "compilers",
+      "summary": "Lowering programs to intermediate code and machine code, including instruction selection and register allocation."
+    },
+    {
+      "id": "pl.optimization",
+      "name": "Compiler Optimization",
+      "parent": "pl",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Compiler Design",
+        "cam:Optimising Compilers",
+        "cmu:15-411"
+      ],
+      "anki_tag": "compilers",
+      "summary": "Data-flow analysis, SSA form and program transformations that make code faster."
+    },
+    {
+      "id": "pl.runtime-systems",
+      "name": "Runtime Systems",
+      "parent": "pl",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Compiler Design",
+        "mit:6.1120",
+        "cam:Compiler Construction"
+      ],
+      "anki_tag": "compilers",
+      "summary": "Object layout, dynamic dispatch, garbage collection and just-in-time compilation."
+    },
+    {
+      "id": "arch.digital-logic",
+      "name": "Combinational Logic",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "cam:Digital Electronics",
+        "ox:Digital Systems"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Boolean algebra, logic gates, minimisation and combinational building blocks."
+    },
+    {
+      "id": "arch.sequential-logic",
+      "name": "Sequential Logic and Hardware Description",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "cam:Digital Electronics",
+        "ox:Digital Systems"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Latches, flip-flops, finite state machines, timing and describing hardware in an HDL."
+    },
+    {
+      "id": "arch.data-representation",
+      "name": "Data Representation",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213",
+        "mit:6.1903"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Binary integers, two's complement, bit-level operations and IEEE floating point."
+    },
+    {
+      "id": "arch.isa",
+      "name": "Instruction Set Architecture",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "mit:6.1910",
+        "cam:Introduction to Computer Architecture"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "The hardware/software interface: instructions, registers, addressing modes and assembly language."
+    },
+    {
+      "id": "arch.pipelining",
+      "name": "Microarchitecture and Pipelining",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "mit:6.1910"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Single-cycle and multi-cycle processors, pipelining and hazards."
+    },
+    {
+      "id": "arch.advanced-microarchitecture",
+      "name": "Advanced Microarchitecture",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "cam:Advanced Computer Architecture",
+        "mit:6.1920"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Out-of-order execution, branch prediction, superscalar and VLIW designs, SIMD and GPU execution."
+    },
+    {
+      "id": "arch.memory-hierarchy",
+      "name": "Memory Hierarchy",
+      "parent": "arch",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Digital Design and Computer Architecture",
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213",
+        "mit:6.1910"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Locality, caches, main memory and their effect on program performance."
+    },
+    {
+      "id": "arch.multicore",
+      "name": "Multicore, Coherence and Memory Consistency",
+      "parent": "arch",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "cam:Advanced Computer Architecture"
+      ],
+      "anki_tag": "computer-architecture",
+      "summary": "Cache coherence protocols and memory consistency models of multicore processors."
+    },
+    {
+      "id": "sys.c-programming",
+      "name": "Systems Programming in C",
+      "parent": "sys",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "mit:6.1903",
+        "cmu:15-213",
+        "cam:Programming in C and C++"
+      ],
+      "anki_tag": "systems",
+      "summary": "Pointers, manual memory management, the C toolchain and undefined behaviour."
+    },
+    {
+      "id": "sys.machine-level",
+      "name": "Machine-Level Programs and Linking",
+      "parent": "sys",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213",
+        "mit:6.1903"
+      ],
+      "anki_tag": "systems",
+      "summary": "How compiled code looks in assembly, calling conventions, stack frames, linking and loading."
+    },
+    {
+      "id": "sys.exceptional-control-flow",
+      "name": "Exceptions, Interrupts and I/O",
+      "parent": "sys",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213"
+      ],
+      "anki_tag": "systems",
+      "summary": "Exceptions, interrupts, signals, devices and how the OS mediates I/O."
+    },
+    {
+      "id": "sys.virtual-memory",
+      "name": "Virtual Memory and Memory Allocation",
+      "parent": "sys",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Systems Programming and Computer Architecture",
+        "cmu:15-213",
+        "eth:Computer Systems"
+      ],
+      "anki_tag": "systems",
+      "summary": "Address translation, paging, page tables, TLBs and dynamic memory allocators."
+    },
+    {
+      "id": "sys.processes-scheduling",
+      "name": "Processes, Threads and Scheduling",
+      "parent": "sys",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Computer Systems",
+        "mit:6.1810",
+        "stanford:CS111",
+        "epfl:CS-202",
+        "cam:Operating Systems"
+      ],
+      "anki_tag": "operating-systems",
+      "summary": "Process and thread abstractions, context switching, system calls and CPU scheduling."
+    },
+    {
+      "id": "sys.file-systems",
+      "name": "File Systems and Storage",
+      "parent": "sys",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Computer Systems",
+        "mit:6.1810",
+        "stanford:CS111"
+      ],
+      "anki_tag": "operating-systems",
+      "summary": "Storage devices, file system design, crash consistency and journaling."
+    },
+    {
+      "id": "sys.os-architecture",
+      "name": "OS Architecture and Virtualization",
+      "parent": "sys",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Computer Systems",
+        "mit:6.1800",
+        "mit:6.1810"
+      ],
+      "anki_tag": "operating-systems",
+      "summary": "Kernel structures, protection, virtual machines and containers."
+    },
+    {
+      "id": "sys.performance-engineering",
+      "name": "Software Performance Engineering",
+      "parent": "sys",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.1060",
+        "cmu:15-213"
+      ],
+      "anki_tag": "systems",
+      "summary": "Measuring and improving program performance with profiling and machine-aware optimisation."
+    },
+    {
+      "id": "conc.shared-memory",
+      "name": "Threads and Shared Memory",
+      "parent": "conc",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Parallel Programming",
+        "cam:Concurrent and Distributed Systems",
+        "ox:Concurrent Programming"
+      ],
+      "anki_tag": "concurrency",
+      "summary": "Threads, shared state, race conditions and the need for synchronisation."
+    },
+    {
+      "id": "conc.synchronization",
+      "name": "Locks and Synchronization Primitives",
+      "parent": "conc",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Parallel Programming",
+        "cam:Concurrent and Distributed Systems",
+        "ox:Concurrent Programming",
+        "epfl:Parallelism and concurrency in software"
+      ],
+      "anki_tag": "concurrency",
+      "summary": "Mutual exclusion, locks, semaphores, monitors, condition variables and deadlock."
+    },
+    {
+      "id": "conc.parallel-models",
+      "name": "Parallel Programming Models",
+      "parent": "conc",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Parallel Programming",
+        "cmu:15-210",
+        "mit:6.5081",
+        "stanford:CS149"
+      ],
+      "anki_tag": "concurrency",
+      "summary": "Task and data parallelism, fork/join, speedup laws, and GPU-style data-parallel programming."
+    },
+    {
+      "id": "conc.lock-free",
+      "name": "Lock-Free Programming and Linearizability",
+      "parent": "conc",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Parallel Programming"
+      ],
+      "anki_tag": "concurrency",
+      "summary": "Atomic operations, compare-and-swap, lock-free data structures and correctness conditions."
+    },
+    {
+      "id": "conc.message-passing",
+      "name": "Message Passing and Process Calculi",
+      "parent": "conc",
+      "kind": "module",
+      "level": 1,
+      "requires": [],
+      "sources": [
+        "eth:Parallel Programming",
+        "ox:Concurrency"
+      ],
+      "anki_tag": "concurrency",
+      "summary": "Concurrency without shared memory: messages, channels, actors and CSP-style models."
+    },
+    {
+      "id": "dist.models-time",
+      "name": "Distributed System Models and Time",
+      "parent": "dist",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Computer Systems",
+        "cam:Concurrent and Distributed Systems",
+        "cmu:15-440"
+      ],
+      "anki_tag": "distributed-systems",
+      "summary": "System and failure models, RPC, physical and logical clocks."
+    },
+    {
+      "id": "dist.consensus",
+      "name": "Coordination and Consensus",
+      "parent": "dist",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Computer Systems",
+        "cam:Concurrent and Distributed Systems",
+        "cmu:15-440"
+      ],
+      "anki_tag": "distributed-systems",
+      "summary": "Leader election, atomic commit and consensus protocols such as Paxos and Raft."
+    },
+    {
+      "id": "dist.replication",
+      "name": "Replication and Consistency",
+      "parent": "dist",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Computer Systems",
+        "cam:Concurrent and Distributed Systems",
+        "cmu:15-440"
+      ],
+      "anki_tag": "distributed-systems",
+      "summary": "Replicated state, consistency models and the trade-offs captured by CAP."
+    },
+    {
+      "id": "net.architecture",
+      "name": "Network Architecture and Layering",
+      "parent": "net",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Computer Networks",
+        "cam:Computer Networking",
+        "cmu:15-441",
+        "stanford:CS144"
+      ],
+      "anki_tag": "networking",
+      "summary": "Packet switching, layering, protocol design principles and performance metrics."
+    },
+    {
+      "id": "net.application",
+      "name": "Application Layer",
+      "parent": "net",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Computer Networks",
+        "cam:Computer Networking",
+        "cmu:15-441"
+      ],
+      "anki_tag": "networking",
+      "summary": "HTTP, DNS, content delivery and other application protocols."
+    },
+    {
+      "id": "net.transport",
+      "name": "Transport Layer",
+      "parent": "net",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Computer Networks",
+        "cam:Computer Networking",
+        "cmu:15-441",
+        "stanford:CS144"
+      ],
+      "anki_tag": "networking",
+      "summary": "UDP, TCP, reliable delivery, flow control and congestion control."
+    },
+    {
+      "id": "net.network-layer",
+      "name": "Network Layer and Routing",
+      "parent": "net",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Computer Networks",
+        "cam:Computer Networking",
+        "cmu:15-441",
+        "stanford:CS144"
+      ],
+      "anki_tag": "networking",
+      "summary": "IP addressing and forwarding, routing algorithms and inter-domain routing."
+    },
+    {
+      "id": "net.link-layer",
+      "name": "Link Layer and Local Networks",
+      "parent": "net",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Computer Networks",
+        "cam:Computer Networking",
+        "cmu:15-441"
+      ],
+      "anki_tag": "networking",
+      "summary": "Framing, media access, Ethernet, switching and wireless links."
+    },
+    {
+      "id": "db.relational-sql",
+      "name": "Relational Model and SQL",
+      "parent": "db",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Data Modeling and Databases",
+        "cam:Databases",
+        "cmu:15-445",
+        "mit:6.5831"
+      ],
+      "anki_tag": "databases",
+      "summary": "Relations, relational algebra and querying data with SQL."
+    },
+    {
+      "id": "db.design",
+      "name": "Database Design and Normalization",
+      "parent": "db",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Data Modeling and Databases",
+        "cam:Databases"
+      ],
+      "anki_tag": "databases",
+      "summary": "Entity-relationship modelling, functional dependencies and normal forms."
+    },
+    {
+      "id": "db.storage-indexing",
+      "name": "Storage and Indexing",
+      "parent": "db",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Data Modeling and Databases",
+        "cmu:15-445",
+        "mit:6.5831"
+      ],
+      "anki_tag": "databases",
+      "summary": "Pages, buffer management, B+ trees and hash indexes."
+    },
+    {
+      "id": "db.query-processing",
+      "name": "Query Processing and Optimization",
+      "parent": "db",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Data Modeling and Databases",
+        "cmu:15-445",
+        "mit:6.5831"
+      ],
+      "anki_tag": "databases",
+      "summary": "Executing relational operators, join algorithms and cost-based query optimization."
+    },
+    {
+      "id": "db.transactions",
+      "name": "Transactions, Concurrency Control and Recovery",
+      "parent": "db",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "eth:Data Modeling and Databases",
+        "cmu:15-445",
+        "mit:6.5831"
+      ],
+      "anki_tag": "databases",
+      "summary": "ACID transactions, serializability, locking and multiversion schemes, logging and recovery."
+    },
+    {
+      "id": "db.non-relational",
+      "name": "Non-Relational Data Models",
+      "parent": "db",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "cam:Databases",
+        "epfl:CS-300"
+      ],
+      "anki_tag": "databases",
+      "summary": "Document, key-value and graph data models and when to use them."
+    },
+    {
+      "id": "se.design",
+      "name": "Software Design and Abstraction",
+      "parent": "se",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "mit:6.1020",
+        "mit:6.1040",
+        "cam:Software and Security Engineering"
+      ],
+      "anki_tag": "software-engineering",
+      "summary": "Abstract data types, specifications, modularity and design patterns."
+    },
+    {
+      "id": "se.testing",
+      "name": "Testing and Debugging",
+      "parent": "se",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "mit:6.1020",
+        "eth:Rigorous Software Engineering",
+        "cmu:15-414"
+      ],
+      "anki_tag": "software-engineering",
+      "summary": "Test design, coverage, automated testing and systematic debugging."
+    },
+    {
+      "id": "se.requirements-architecture",
+      "name": "Requirements and Software Architecture",
+      "parent": "se",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:17-313",
+        "cam:Software and Security Engineering"
+      ],
+      "anki_tag": "software-engineering",
+      "summary": "Eliciting requirements, modelling systems and choosing architectural styles."
+    },
+    {
+      "id": "se.process",
+      "name": "Development Process and Collaboration",
+      "parent": "se",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:17-313",
+        "epfl:The software enterprise - from ideas to products"
+      ],
+      "anki_tag": "software-engineering",
+      "summary": "Development processes, version control, code review, continuous integration and teamwork."
+    },
+    {
+      "id": "sec.foundations",
+      "name": "Security Foundations and Access Control",
+      "parent": "sec",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Information Security",
+        "mit:6.1600",
+        "epfl:COM-301",
+        "cam:Software and Security Engineering"
+      ],
+      "anki_tag": "security",
+      "summary": "Security goals, threat models, policies and access control."
+    },
+    {
+      "id": "sec.symmetric-crypto",
+      "name": "Symmetric Cryptography",
+      "parent": "sec",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Information Security",
+        "cam:Cryptography",
+        "mit:6.1600"
+      ],
+      "anki_tag": "cryptography",
+      "summary": "Security definitions, block and stream ciphers, modes of operation, hash functions and MACs."
+    },
+    {
+      "id": "sec.public-key-crypto",
+      "name": "Public-Key Cryptography",
+      "parent": "sec",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Information Security",
+        "cam:Cryptography",
+        "mit:6.1600"
+      ],
+      "anki_tag": "cryptography",
+      "summary": "Key exchange, public-key encryption, digital signatures and public-key infrastructure."
+    },
+    {
+      "id": "sec.protocols",
+      "name": "Security Protocols and Network Security",
+      "parent": "sec",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Information Security",
+        "cam:Cybersecurity",
+        "mit:6.1600"
+      ],
+      "anki_tag": "security",
+      "summary": "Authentication and key-establishment protocols, TLS and attacks on networks."
+    },
+    {
+      "id": "sec.software-security",
+      "name": "Software and Web Security",
+      "parent": "sec",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.1600",
+        "cmu:15-213",
+        "cam:Cybersecurity",
+        "cmu:15-316"
+      ],
+      "anki_tag": "security",
+      "summary": "Memory-safety vulnerabilities, exploitation and defences, and common web application attacks."
+    },
+    {
+      "id": "sec.privacy",
+      "name": "Privacy",
+      "parent": "sec",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "epfl:COM-301",
+        "cmu:15-316"
+      ],
+      "anki_tag": "security",
+      "summary": "Privacy threats and privacy-enhancing techniques such as anonymisation."
+    },
+    {
+      "id": "ml.foundations",
+      "name": "Supervised Learning Foundations",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Machine Learning",
+        "mit:6.3900",
+        "epfl:CS-233",
+        "cam:Machine Learning and Real-world Data"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Learning from labelled data: loss functions, generalization, bias and variance, validation and regularization."
+    },
+    {
+      "id": "ml.linear-models",
+      "name": "Linear and Kernel Models",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Machine Learning",
+        "mit:6.3900",
+        "epfl:CS-233"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Linear and logistic regression, gradient-based training, support vector machines and kernels."
+    },
+    {
+      "id": "ml.nonparametric",
+      "name": "Nearest Neighbours, Trees and Ensembles",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.3900",
+        "epfl:CS-233"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Instance-based learning, decision trees, bagging and boosting."
+    },
+    {
+      "id": "ml.neural-networks",
+      "name": "Neural Networks",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Machine Learning",
+        "mit:6.3900",
+        "cmu:11-485"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Multilayer perceptrons, backpropagation and practical training of neural networks."
+    },
+    {
+      "id": "ml.deep-architectures",
+      "name": "Deep Learning Architectures",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:11-485",
+        "mit:6.3900"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Convolutional, recurrent and attention-based (transformer) networks."
+    },
+    {
+      "id": "ml.unsupervised",
+      "name": "Unsupervised Learning",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Machine Learning",
+        "mit:6.3900",
+        "epfl:CS-233"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Clustering, dimensionality reduction and density estimation."
+    },
+    {
+      "id": "ml.probabilistic",
+      "name": "Probabilistic Models and Bayesian Inference",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Introduction to Machine Learning",
+        "cam:Machine Learning and Bayesian Inference",
+        "cmu:15-281"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Generative models, Bayesian networks, hidden Markov models and Bayesian inference."
+    },
+    {
+      "id": "ai.search",
+      "name": "Search and Games",
+      "parent": "ai",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:15-281",
+        "mit:6.4100",
+        "cam:Artificial Intelligence",
+        "stanford:CS221"
+      ],
+      "anki_tag": "ai",
+      "summary": "Uninformed and heuristic search, A* and adversarial search in games."
+    },
+    {
+      "id": "ai.constraints-logic",
+      "name": "Constraint Satisfaction and Knowledge Representation",
+      "parent": "ai",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:15-281",
+        "mit:6.4110",
+        "cam:Artificial Intelligence"
+      ],
+      "anki_tag": "ai",
+      "summary": "Constraint satisfaction problems, logical agents and planning."
+    },
+    {
+      "id": "ai.decision-making",
+      "name": "Sequential Decision Making and Reinforcement Learning",
+      "parent": "ai",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:15-281",
+        "stanford:CS221"
+      ],
+      "anki_tag": "ai",
+      "summary": "Markov decision processes, value and policy iteration, and reinforcement learning."
+    },
+    {
+      "id": "ai.nlp",
+      "name": "Natural Language Processing",
+      "parent": "ai",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:11-411",
+        "mit:6.8611"
+      ],
+      "anki_tag": "ai",
+      "summary": "Representing and processing human language, from n-grams to neural language models."
+    },
+    {
+      "id": "vc.image-processing",
+      "name": "Image Processing",
+      "parent": "vc",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Visual Computing"
+      ],
+      "anki_tag": "graphics",
+      "summary": "Digital images, filtering, convolution and frequency-domain processing."
+    },
+    {
+      "id": "vc.computer-vision",
+      "name": "Computer Vision",
+      "parent": "vc",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Visual Computing",
+        "mit:6.8301",
+        "cmu:16-385"
+      ],
+      "anki_tag": "graphics",
+      "summary": "Features, segmentation, motion and camera geometry."
+    },
+    {
+      "id": "vc.rasterization",
+      "name": "Transformations and Rasterization",
+      "parent": "vc",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Visual Computing",
+        "cam:Introduction to Graphics",
+        "mit:6.4400",
+        "cmu:15-462"
+      ],
+      "anki_tag": "graphics",
+      "summary": "Geometric transformations, projection, the rasterization pipeline and shading."
+    },
+    {
+      "id": "vc.ray-tracing",
+      "name": "Ray Tracing and Global Illumination",
+      "parent": "vc",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cam:Further Graphics",
+        "mit:6.4400",
+        "cmu:15-462"
+      ],
+      "anki_tag": "graphics",
+      "summary": "Ray tracing, light transport and physically based rendering."
+    },
+    {
+      "id": "vc.geometry",
+      "name": "Geometric Modelling",
+      "parent": "vc",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "ox:Geometric Modelling",
+        "cam:Further Graphics",
+        "cmu:15-462"
+      ],
+      "anki_tag": "graphics",
+      "summary": "Curves, surfaces and polygon meshes."
+    },
+    {
+      "id": "vc.animation",
+      "name": "Physically Based Animation",
+      "parent": "vc",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Visual Computing",
+        "mit:6.4400"
+      ],
+      "anki_tag": "graphics",
+      "summary": "Animating objects by simulating physics, from particles to rigid bodies."
+    },
+    {
+      "id": "hci.design-process",
+      "name": "User-Centred Design",
+      "parent": "hci",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Human Computer Interaction",
+        "cam:Interaction Design",
+        "stanford:CS147",
+        "cmu:05-391"
+      ],
+      "anki_tag": "hci",
+      "summary": "Understanding users, ideation, prototyping and iterative design."
+    },
+    {
+      "id": "hci.human-factors",
+      "name": "Human Perception and Interaction Models",
+      "parent": "hci",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Human Computer Interaction",
+        "cam:Interaction Design",
+        "cam:Further Human-Computer Interaction"
+      ],
+      "anki_tag": "hci",
+      "summary": "Perception, cognition and predictive models of human performance such as Fitts' law."
+    },
+    {
+      "id": "hci.evaluation",
+      "name": "Usability Evaluation and Experiments",
+      "parent": "hci",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "eth:Human Computer Interaction",
+        "cam:Further Human-Computer Interaction",
+        "stanford:CS147"
+      ],
+      "anki_tag": "hci",
+      "summary": "Usability testing, controlled experiments and analysing their results."
+    },
+    {
+      "id": "ethics.professional",
+      "name": "Professional Ethics",
+      "parent": "ethics",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "cam:Economics, Law and Ethics",
+        "stanford:CS182W",
+        "epfl:Responsible software",
+        "mit:6.1850"
+      ],
+      "anki_tag": "ethics",
+      "summary": "Ethical frameworks and the professional responsibilities of people who build software."
+    },
+    {
+      "id": "ethics.law-policy",
+      "name": "Law, Privacy and Information Policy",
+      "parent": "ethics",
+      "kind": "module",
+      "level": 2,
+      "requires": [],
+      "sources": [
+        "cam:Economics, Law and Ethics",
+        "mit:6.4590"
+      ],
+      "anki_tag": "ethics",
+      "summary": "Data protection, intellectual property, software licensing and information policy."
+    },
+    {
+      "id": "ethics.ai-society",
+      "name": "AI, Fairness and Society",
+      "parent": "ethics",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "mit:6.3950"
+      ],
+      "anki_tag": "ethics",
+      "summary": "Fairness, accountability and the societal effects of automated decision making."
+    }
+  ]
 }
