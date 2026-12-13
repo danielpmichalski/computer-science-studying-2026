@@ -8,6 +8,7 @@
   const COLOR = { done: '#A3C1AD', learning: '#D2C295', todo: '#8A8B8C', skip: '#44546A', module: '#7FA6DE', unlocked: '#C41230' };
   const LABEL = { done: 'Done', learning: 'Learning', todo: 'To do', skip: 'Skipped' };
   const STATES = ['done', 'learning', 'todo', 'skip'];
+  const KIND = { done: 'Done', progress: 'In progress', available: 'Available now', locked: 'Locked' };
   const TXT = '#cfd8e6', LINE = '#1c3a66';
 
   const $ = id => document.getElementById(id);
@@ -92,6 +93,16 @@
   };
   const base = { backgroundColor: 'transparent', textStyle: { color: TXT } };
   const tip = { backgroundColor: '#0b2444', borderColor: LINE, textStyle: { color: '#e8eef7' } };
+
+  const mix = (hex, into, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * (1 - t) + parseInt(into.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
+
+  // Module status: done / progress / available (a topic is unlocked) / locked.
+  function moduleInfo(m, md) {
+    const ts = m.kids[md.id] || [], act = ts.filter(t => m.state(t) !== 'skip');
+    const done = act.filter(t => m.state(t) === 'done').length;
+    const started = act.some(t => ['done', 'learning'].includes(m.state(t)));
+    return { done, total: act.length, kind: !act.length || done === act.length ? 'done' : started ? 'progress' : ts.some(m.isUnlocked) ? 'available' : 'locked' };
+  }
 
   // ---------- views ----------
   function renderOverview(m, st) {
@@ -216,13 +227,7 @@
     };
     m.modules.forEach(md => col(md.id));
 
-    const info = {};
-    m.modules.forEach(md => {
-      const ts = m.kids[md.id] || [], act = ts.filter(t => m.state(t) !== 'skip');
-      const done = act.filter(t => m.state(t) === 'done').length;
-      const started = act.some(t => ['done', 'learning'].includes(m.state(t)));
-      info[md.id] = { done, total: act.length, kind: !act.length || done === act.length ? 'done' : started ? 'progress' : ts.some(m.isUnlocked) ? 'available' : 'locked' };
-    });
+    const info = Object.fromEntries(m.modules.map(md => [md.id, moduleInfo(m, md)]));
     const missing = id => deps[id].filter(p => info[p].kind !== 'done');
 
     const CW = 240, RH = 68, BW = 206, BH = 50, LX = 150, PAD = 14;
@@ -261,7 +266,6 @@
     });
     $('roadmap').innerHTML = svg + '</svg>';
 
-    const KIND = { done: 'Done', progress: 'In progress', available: 'Available now', locked: 'Locked' };
     const select = id => {
       document.querySelectorAll('.rm-edge').forEach(e => {
         const into = e.dataset.to === id, out = e.dataset.from === id;
@@ -280,22 +284,63 @@
     $('roadmap').onclick = e => { const g = e.target.closest('.rm-box'); if (g) select(g.dataset.id); };
   }
 
-  function renderAreas(m) {
-    const tree = Object.values(m.areas).map(a => ({
-      name: a.name, itemStyle: { color: a.color },
-      children: m.modules.filter(md => md.parent === a.id).map(md => ({
-        name: md.name, itemStyle: { color: a.color, opacity: .7 },
-        children: (m.kids[md.id] || []).map(t => ({ name: t.name, value: Math.max(m.hours(t), .1), itemStyle: { color: COLOR[m.state(t)], opacity: 1 } }))
-      }))
-    }));
-    chartOf('chart-sunburst').setOption({
-      ...base, tooltip: { ...tip, formatter: p => `${esc(p.name)}<br>${fmtH(p.value)}` },
-      series: [{
-        type: 'sunburst', data: tree, radius: ['8%', '95%'], sort: undefined, emphasis: { focus: 'ancestor' },
-        itemStyle: { borderColor: '#06182e', borderWidth: 1 }, label: { color: '#06182e', fontSize: 10, minAngle: 8 },
-        levels: [{}, { r0: '8%', r: '30%', label: { rotate: 'tangential', color: '#06182e', fontWeight: 600 } }, { r0: '30%', r: '58%' }, { r0: '58%', r: '95%', label: { show: false } }]
-      }]
+  // Curriculum map: areas + modules by default; click to drill down (area -> modules + topics -> topics).
+  let sbRoot = null;                                   // null | { type: 'area' | 'module', id }
+  function renderSunburst(m) {
+    const hrs = ts => sum(ts, m.hours);
+    const topicNode = t => {
+      const un = m.isUnlocked(t);
+      return { id: t.id, kind: 'topic', name: t.name, value: Math.max(m.hours(t), .1),
+        itemStyle: { color: COLOR[m.state(t)], borderColor: un ? COLOR.unlocked : '#06182e', borderWidth: un ? 2 : 1 },
+        tip: `${LABEL[m.state(t)]}${un ? ' · unlocked' : ''} · ~${fmtH(m.hours(t))}<br>${esc(t.summary || '')}` };
+    };
+    const moduleNode = (md, withTopics) => {
+      const a = m.areas[md.parent], i = moduleInfo(m, md), ts = m.kids[md.id] || [];
+      const node = { id: md.id, kind: 'module', name: md.name,
+        itemStyle: { color: i.kind === 'done' ? COLOR.done : i.kind === 'progress' ? COLOR.learning : i.kind === 'locked' ? mix(a.color, '#06182e', .6) : a.color },
+        tip: `${KIND[i.kind]} · ${i.done}/${i.total} topics done · ${fmtH(hrs(ts))}` };
+      if (withTopics) node.children = ts.map(topicNode); else node.value = Math.max(hrs(ts), .1);
+      return node;
+    };
+    const lab = { color: '#e8eef7', textBorderColor: '#06182e', textBorderWidth: 2, fontSize: 10 };
+    let data, levels, path = 'All areas';
+    if (!sbRoot) {
+      data = Object.values(m.areas).map(a => {
+        const mods = m.modules.filter(md => md.parent === a.id), ts = mods.flatMap(md => m.kids[md.id] || []), done = ts.filter(t => m.state(t) === 'done');
+        return { id: a.id, kind: 'area', name: a.name, itemStyle: { color: a.color }, children: mods.map(md => moduleNode(md, false)),
+          tip: `${mods.length} modules · ${ts.length} topics · ${fmtH(hrs(ts))} · ${done.length} done` };
+      });
+      levels = [{}, { r0: '22%', r: '66%', label: { ...lab, fontSize: 12, fontWeight: 600, rotate: 'radial', minAngle: 5 } }, { r0: '66%', r: '94%', label: { show: false } }];
+    } else if (sbRoot.type === 'area') {
+      const a = m.areas[sbRoot.id]; path = a.name;
+      data = m.modules.filter(md => md.parent === a.id).map(md => moduleNode(md, true));
+      levels = [{}, { r0: '18%', r: '56%', label: { ...lab, fontWeight: 600, rotate: 'radial', minAngle: 4 } }, { r0: '56%', r: '94%', label: { ...lab, rotate: 'radial', minAngle: 5 } }];
+    } else {
+      const md = m.byId[sbRoot.id]; path = `${m.areas[md.parent].name} / ${md.name}`;
+      data = (m.kids[md.id] || []).map(topicNode);
+      levels = [{}, { r0: '10%', r: '94%', label: { ...lab, fontSize: 11, minAngle: 4 } }];
+    }
+    $('sb-path').textContent = path;
+    $('sb-back').classList.toggle('d-none', !sbRoot);
+    const chart = chartOf('chart-sunburst');
+    chart.setOption({
+      ...base, tooltip: { ...tip, formatter: p => `<b>${esc(p.name)}</b><br>${p.data.tip || ''}` },
+      series: [{ type: 'sunburst', data, radius: ['6%', '95%'], sort: undefined, nodeClick: false, emphasis: { focus: 'ancestor' },
+        itemStyle: { borderColor: '#06182e', borderWidth: 1 }, levels }]
     }, true);
+    chart.off('click');
+    chart.on('click', p => {
+      const d = p.data;
+      if (d.kind === 'area') sbRoot = { type: 'area', id: d.id };
+      else if (d.kind === 'module') sbRoot = { type: 'module', id: d.id };
+      else return;
+      renderSunburst(m);
+    });
+    $('sb-back').onclick = () => { sbRoot = sbRoot.type === 'module' ? { type: 'area', id: m.byId[sbRoot.id].parent } : null; renderSunburst(m); };
+  }
+
+  function renderAreas(m) {
+    renderSunburst(m);
 
     const list = Object.values(m.areas);
     const sumH = (a, s) => sum(m.topics.filter(t => m.areaOf(t).id === a.id && m.state(t) === s), m.hours);
