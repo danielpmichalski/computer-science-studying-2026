@@ -16,6 +16,8 @@ The repo holds data, not an application:
 | `docs/SCHEMA.md` | The exact data schema. **Read it before touching any JSON.** |
 | `docs/CURRICULUM_BRIEF.md` | The task description for generating `curriculum.json`. |
 | `scripts/validate.py` | Validator. **Run it before every commit that touches JSON.** |
+| `scripts/status.py` | Read-only study status: in progress, unlocked topics, Anki coverage of graphs. |
+| `.claude/skills/study-cs/` | Skill for study sessions: what to learn next, recording progress, growing graphs, Anki workflow. |
 | `index.html` (later) | Read-only GitHub Pages visualization that `fetch`es the JSON files. |
 
 `README.md` lists the source curricula with links. Do not invent sources.
