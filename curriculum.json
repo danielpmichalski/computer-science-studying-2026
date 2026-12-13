@@ -536,7 +536,7 @@
         "eth:252-0030",
         "mit:6.1200"
       ],
-      "summary": "Trees, k-connectivity, Menger's theorem, articulation points and bridges."
+      "summary": "Trees, k-connectivity and Menger's theorem."
     },
     {
       "id": "math.graph-theory.eulerian-hamiltonian",
@@ -6693,8 +6693,8 @@
       "summary": "What the Java memory model guarantees, and volatile and happens-before."
     },
     {
-      "id": "conc.lock-free.consensus-transactional-memory",
-      "name": "Consensus Numbers and Transactional Memory",
+      "id": "conc.lock-free.consensus-number",
+      "name": "Consensus Numbers",
       "parent": "conc.lock-free",
       "kind": "topic",
       "level": 1,
@@ -6705,7 +6705,22 @@
       "sources": [
         "eth:252-0029"
       ],
-      "summary": "Why some atomic primitives are more powerful than others, and transactional memory as an alternative to locks."
+      "summary": "Why some atomic primitives, such as compare-and-swap, are more powerful than others."
+    },
+    {
+      "id": "conc.lock-free.transactional-memory",
+      "name": "Transactional Memory",
+      "parent": "conc.lock-free",
+      "kind": "topic",
+      "level": 1,
+      "weight": 1,
+      "requires": [
+        "conc.lock-free.lock-free-structures"
+      ],
+      "sources": [
+        "eth:252-0029"
+      ],
+      "summary": "Grouping memory operations into atomic transactions as an alternative to locks."
     },
     {
       "id": "conc.message-passing",
@@ -8198,7 +8213,7 @@
         "eth:263-3010",
         "cmu:15-440"
       ],
-      "summary": "IaaS, PaaS, SaaS and serverless offerings."
+      "summary": "The IaaS, PaaS and SaaS service models and who manages what in each."
     },
     {
       "id": "bigdata.cloud-infrastructure.datacenter-architecture",
@@ -8263,9 +8278,12 @@
         "sys.os-architecture.containers"
       ],
       "sources": [
-        "eth:263-3855"
+        "eth:263-3855",
+        "eth:263-3010",
+        "epfl:CS-300",
+        "cmu:15-440"
       ],
-      "summary": "Scheduling and placing workloads across a data-center cluster."
+      "summary": "Scheduling and placing workloads across a data-center cluster, including resource managers such as YARN."
     },
     {
       "id": "bigdata.distributed-storage",
@@ -8441,24 +8459,6 @@
         "cmu:15-440"
       ],
       "summary": "File formats such as Parquet and JSON for large datasets."
-    },
-    {
-      "id": "bigdata.batch-processing.resource-management",
-      "name": "Cluster Resource Management",
-      "parent": "bigdata.batch-processing",
-      "kind": "topic",
-      "level": 3,
-      "weight": 2,
-      "requires": [
-        "bigdata.batch-processing.mapreduce",
-        "bigdata.cloud-infrastructure.cluster-management"
-      ],
-      "sources": [
-        "eth:263-3010",
-        "epfl:CS-300",
-        "cmu:15-440"
-      ],
-      "summary": "Sharing a cluster between jobs with resource managers such as YARN."
     },
     {
       "id": "bigdata.batch-processing.schemas-semi-structured",
@@ -9808,7 +9808,7 @@
         "cam:Cybersecurity",
         "cmu:15-316"
       ],
-      "summary": "Input validation, least privilege and security testing in development."
+      "summary": "Input validation, safe APIs and security testing during development."
     },
     {
       "id": "sec.privacy",
@@ -9858,7 +9858,7 @@
         "eth:252-0211",
         "epfl:COM-301"
       ],
-      "summary": "Technical tools that limit what data reveals."
+      "summary": "Privacy policies, policy languages and technical mechanisms that limit what data reveals."
     },
     {
       "id": "sec.privacy.differential-privacy",
