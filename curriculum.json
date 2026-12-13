@@ -4509,7 +4509,7 @@
       "level": 2,
       "weight": 2,
       "requires": [
-        "pl.lambda-calculus-types.system-f"
+        "pl.lambda-calculus-types.simply-typed-lambda-calculus"
       ],
       "sources": [
         "ox:Lambda Calculus and Types",
@@ -6969,7 +6969,8 @@
       "level": 3,
       "weight": 2,
       "requires": [
-        "dist.consensus.paxos"
+        "dist.consensus.leader-election",
+        "dist.replication.replication-strategies"
       ],
       "sources": [
         "eth:252-0217",
@@ -8151,7 +8152,8 @@
       "weight": 2,
       "requires": [
         "math.eigen-svd.eigenvalues",
-        "prob.probability-spaces.conditional-probability"
+        "prob.probability-spaces.conditional-probability",
+        "algo.graph-paths.graph-representations"
       ],
       "sources": [
         "eth:252-0341"
