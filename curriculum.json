@@ -10801,7 +10801,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.matrices-linear-systems.matrix-operations"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -10814,7 +10816,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.image-formation",
+        "sig.signals-systems.convolution"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -10827,7 +10832,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.linear-filtering",
+        "sig.fourier-sampling.fourier-transform",
+        "num.approximation.dft-fft"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -10840,7 +10849,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.linear-filtering",
+        "math.multivariable-analysis.partial-derivatives"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -10853,7 +10865,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.edge-detection"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -10866,7 +10880,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.frequency-domain-images",
+        "theory.information-theory.source-coding",
+        "vc.computer-vision.optical-flow"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -10894,7 +10912,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.edge-detection",
+        "ml.unsupervised.k-means",
+        "algo.graph-advanced.min-cut"
+      ],
       "sources": [
         "mit:6.8301",
         "cmu:16-385"
@@ -10908,7 +10930,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.edge-detection",
+        "math.eigen-svd.eigenvalues"
+      ],
       "sources": [
         "mit:6.8301",
         "cmu:16-385"
@@ -10922,7 +10947,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.edge-detection",
+        "math.vector-spaces.least-squares"
+      ],
       "sources": [
         "eth:252-0206",
         "mit:6.8301",
@@ -10937,7 +10965,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "vc.computer-vision.feature-matching",
+        "vc.rasterization.viewing-projection",
+        "math.eigen-svd.svd"
+      ],
       "sources": [
         "mit:6.8301",
         "cmu:16-385",
@@ -10968,7 +11000,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.vector-spaces.linear-maps"
+      ],
       "sources": [
         "eth:252-0206",
         "cam:Introduction to Graphics",
@@ -10984,7 +11018,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.rasterization.transformations"
+      ],
       "sources": [
         "eth:252-0206",
         "cam:Introduction to Graphics",
@@ -11000,7 +11036,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.rasterization.viewing-projection"
+      ],
       "sources": [
         "eth:252-0206",
         "cam:Introduction to Graphics",
@@ -11016,7 +11054,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.rasterization.rasterization-pipeline",
+        "vc.rasterization.colour-perception"
+      ],
       "sources": [
         "eth:252-0206",
         "cam:Introduction to Graphics",
@@ -11032,7 +11073,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "vc.image-processing.image-formation"
+      ],
       "sources": [
         "eth:252-0206"
       ],
@@ -11060,7 +11103,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.rasterization.shading-texturing"
+      ],
       "sources": [
         "cam:Further Graphics",
         "mit:6.4400",
@@ -11075,7 +11120,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.ray-tracing.ray-tracing-basics",
+        "algo.dictionaries.binary-search-trees"
+      ],
       "sources": [
         "cam:Further Graphics",
         "mit:6.4400",
@@ -11090,7 +11138,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "vc.ray-tracing.ray-tracing-basics",
+        "math.multivariable-analysis.multiple-integrals",
+        "prob.random-variables.continuous-random-variables"
+      ],
       "sources": [
         "eth:252-0206",
         "cam:Further Graphics",
@@ -11121,7 +11173,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.approximation.polynomial-interpolation",
+        "vc.rasterization.transformations"
+      ],
       "sources": [
         "ox:Geometric Modelling",
         "cam:Further Graphics",
@@ -11136,7 +11191,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.geometry.parametric-curves",
+        "vc.geometry.polygon-meshes"
+      ],
       "sources": [
         "ox:Geometric Modelling",
         "cam:Further Graphics",
@@ -11151,7 +11209,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.graph-theory.planar-graphs",
+        "vc.rasterization.transformations"
+      ],
       "sources": [
         "ox:Geometric Modelling",
         "cam:Further Graphics",
@@ -11179,7 +11240,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.geometry.parametric-curves"
+      ],
       "sources": [
         "mit:6.4400"
       ],
@@ -11192,7 +11255,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "num.nonlinear-ode.explicit-ode-solvers"
+      ],
       "sources": [
         "mit:6.4400"
       ],
@@ -11205,7 +11270,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "vc.animation.particle-systems",
+        "vc.ray-tracing.acceleration-structures"
+      ],
       "sources": [
         "mit:6.4400"
       ],
