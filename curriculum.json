@@ -9903,7 +9903,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "prob.random-variables.joint-distributions"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -9919,7 +9921,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.learning-problem",
+        "prob.tail-bounds-limits.law-of-large-numbers"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -9935,7 +9940,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.loss-empirical-risk",
+        "prob.statistical-inference.estimators"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -9951,7 +9959,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.bias-variance"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -9967,7 +9977,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.bias-variance",
+        "ml.linear-models.linear-regression",
+        "ml.probabilistic.bayesian-inference"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -9998,7 +10012,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.loss-empirical-risk",
+        "math.vector-spaces.least-squares"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10013,7 +10030,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.loss-empirical-risk",
+        "math.multivariable-analysis.partial-derivatives"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10028,7 +10048,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.linear-models.gradient-descent",
+        "ml.linear-models.linear-regression",
+        "prob.statistical-inference.maximum-likelihood"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10043,7 +10067,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.linear-models.logistic-regression",
+        "math.multivariable-analysis.multivariable-optimization"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10058,7 +10085,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "ml.linear-models.svm"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10087,7 +10116,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "ml.foundations.model-selection",
+        "math.matrices-linear-systems.vectors"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10102,7 +10134,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.model-selection",
+        "theory.information-theory.entropy"
+      ],
       "sources": [
         "mit:6.3900",
         "epfl:CS-233"
@@ -10116,7 +10151,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.nonparametric.decision-trees"
+      ],
       "sources": [
         "mit:6.3900",
         "epfl:CS-233"
@@ -10145,7 +10182,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.linear-models.logistic-regression"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10160,7 +10199,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.neural-networks.mlp",
+        "algo.graph-paths.topological-sort"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10175,7 +10217,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.neural-networks.backpropagation",
+        "ml.foundations.regularization"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10204,7 +10249,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.neural-networks.training-practice",
+        "sig.signals-systems.convolution"
+      ],
       "sources": [
         "eth:252-0220",
         "cmu:11-485",
@@ -10219,7 +10267,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.neural-networks.training-practice"
+      ],
       "sources": [
         "cmu:11-485",
         "mit:6.3900"
@@ -10233,7 +10283,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "ml.deep-architectures.rnns"
+      ],
       "sources": [
         "cmu:11-485",
         "mit:6.3900"
@@ -10247,7 +10299,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.deep-architectures.cnns",
+        "ml.unsupervised.gaussian-mixtures-em"
+      ],
       "sources": [
         "cmu:11-485",
         "eth:252-0220"
@@ -10276,7 +10331,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.learning-problem",
+        "math.matrices-linear-systems.vectors"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10291,7 +10349,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.unsupervised.k-means",
+        "prob.statistical-inference.maximum-likelihood"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10306,7 +10367,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "math.eigen-svd.svd",
+        "ml.foundations.learning-problem"
+      ],
       "sources": [
         "eth:252-0220",
         "mit:6.3900",
@@ -10336,7 +10400,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.foundations.learning-problem",
+        "prob.statistical-inference.maximum-likelihood",
+        "prob.probability-spaces.bayes-rule"
+      ],
       "sources": [
         "eth:252-0220",
         "cam:Machine Learning and Bayesian Inference",
@@ -10351,7 +10419,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.probabilistic.bayesian-inference"
+      ],
       "sources": [
         "eth:252-0220",
         "cam:Machine Learning and Bayesian Inference",
@@ -10366,7 +10436,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.probabilistic.bayesian-inference",
+        "algo.graph-paths.topological-sort"
+      ],
       "sources": [
         "eth:252-0220",
         "cam:Machine Learning and Bayesian Inference",
@@ -10381,7 +10454,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.probabilistic.bayesian-networks",
+        "algo.dynamic-programming.dp-principles"
+      ],
       "sources": [
         "eth:252-0220",
         "cam:Machine Learning and Bayesian Inference",
@@ -10396,7 +10472,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "ml.probabilistic.bayesian-inference",
+        "prob.statistical-inference.hypothesis-testing"
+      ],
       "sources": [
         "eth:252-0220"
       ],
