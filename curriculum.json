@@ -8177,7 +8177,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "sys.os-architecture.virtual-machines"
+      ],
       "sources": [
         "eth:263-3855",
         "eth:263-3010",
@@ -8192,7 +8194,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "net.link-layer.ethernet-switching",
+        "sys.file-systems.storage-devices"
+      ],
       "sources": [
         "eth:263-3855",
         "eth:263-3010",
@@ -8207,7 +8212,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.cloud-infrastructure.cloud-service-models"
+      ],
       "sources": [
         "eth:263-3855",
         "eth:263-3010",
@@ -8222,7 +8229,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.cloud-infrastructure.elasticity",
+        "sys.os-architecture.containers"
+      ],
       "sources": [
         "eth:263-3855"
       ],
@@ -8235,7 +8245,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.cloud-infrastructure.datacenter-architecture",
+        "sys.os-architecture.containers"
+      ],
       "sources": [
         "eth:263-3855"
       ],
@@ -8263,7 +8276,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.cloud-infrastructure.cloud-service-models",
+        "net.application.http-web"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8278,7 +8294,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "sys.file-systems.file-system-design",
+        "dist.replication.replication-strategies",
+        "bigdata.cloud-infrastructure.datacenter-architecture"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8293,7 +8313,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.distributed-storage.distributed-file-systems",
+        "bigdata.distributed-storage.partitioning-consistent-hashing",
+        "db.non-relational.key-value-stores"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8308,7 +8332,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "algo.dictionaries.hash-functions",
+        "dist.replication.replication-strategies"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8338,7 +8365,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.distributed-storage.distributed-file-systems",
+        "prog.functional.higher-order-functions"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8353,7 +8383,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "bigdata.batch-processing.mapreduce"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8368,7 +8400,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.batch-processing.spark",
+        "db.relational-sql.sql-queries"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8383,7 +8418,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "db.storage-indexing.row-column-storage",
+        "bigdata.batch-processing.schemas-semi-structured"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8398,7 +8436,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.batch-processing.mapreduce",
+        "bigdata.cloud-infrastructure.cluster-management"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8413,7 +8454,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "db.non-relational.document-stores"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8428,7 +8471,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.batch-processing.schemas-semi-structured",
+        "db.relational-sql.sql-advanced"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300",
@@ -8457,7 +8503,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.batch-processing.spark",
+        "bigdata.streaming-analytics.distributed-logs"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300"
@@ -8471,7 +8520,9 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.distributed-storage.partitioning-consistent-hashing"
+      ],
       "sources": [
         "eth:263-3010",
         "epfl:CS-300"
@@ -8485,7 +8536,11 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "bigdata.batch-processing.data-formats",
+        "bigdata.distributed-storage.object-storage",
+        "bigdata.batch-processing.dataframes-at-scale"
+      ],
       "sources": [
         "eth:263-3010",
         "eth:252-0063"
@@ -8499,7 +8554,10 @@
       "kind": "topic",
       "level": 3,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "db.relational-sql.sql-advanced",
+        "bigdata.streaming-analytics.warehouses-lakehouses"
+      ],
       "sources": [
         "eth:263-3010"
       ],
