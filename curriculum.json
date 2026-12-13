@@ -5016,7 +5016,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.digital-logic.transistors-gates",
+        "math.logic-proofs.propositional-logic"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Digital Electronics",
@@ -5031,7 +5034,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.digital-logic.boolean-algebra",
+        "arch.data-representation.integer-representation"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Digital Electronics",
@@ -5061,7 +5067,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.digital-logic.boolean-algebra"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Digital Electronics",
@@ -5076,7 +5084,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.sequential-logic.latches-flip-flops",
+        "arch.digital-logic.combinational-blocks"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Digital Electronics",
@@ -5091,7 +5102,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.sequential-logic.latches-flip-flops"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Digital Electronics",
@@ -5106,7 +5119,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.sequential-logic.hardware-fsms"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Digital Electronics",
@@ -5153,7 +5168,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "arch.data-representation.integer-representation"
+      ],
       "sources": [
         "eth:227-0003",
         "eth:252-0061",
@@ -5169,7 +5186,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.data-representation.integer-representation"
+      ],
       "sources": [
         "eth:227-0003",
         "eth:252-0061",
@@ -5200,7 +5219,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.digital-logic.combinational-blocks"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910",
@@ -5215,7 +5236,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.isa.isa-principles",
+        "prog.imperative.procedures-recursion"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910",
@@ -5230,7 +5254,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "arch.isa.isa-principles",
+        "arch.data-representation.bit-manipulation"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910",
@@ -5259,7 +5286,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.isa.instruction-encoding",
+        "arch.sequential-logic.latches-flip-flops"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910"
@@ -5273,7 +5303,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.single-cycle-datapath",
+        "arch.sequential-logic.hardware-fsms"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910"
@@ -5287,7 +5320,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.multi-cycle-processor",
+        "arch.sequential-logic.timing"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910"
@@ -5301,7 +5337,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.pipelined-execution"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910"
@@ -5315,7 +5353,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.pipelined-execution"
+      ],
       "sources": [
         "eth:227-0003",
         "mit:6.1910"
@@ -5344,7 +5384,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.pipeline-hazards"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Advanced Computer Architecture",
@@ -5359,7 +5401,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.pipeline-hazards"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Advanced Computer Architecture",
@@ -5374,7 +5418,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.advanced-microarchitecture.out-of-order-execution"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Advanced Computer Architecture",
@@ -5389,7 +5435,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.pipelining.pipelined-execution"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Advanced Computer Architecture",
@@ -5404,7 +5452,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.advanced-microarchitecture.simd-vector",
+        "arch.advanced-microarchitecture.dataflow-systolic-multithreading"
+      ],
       "sources": [
         "eth:227-0003",
         "cam:Advanced Computer Architecture",
@@ -5419,7 +5470,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.advanced-microarchitecture.out-of-order-execution"
+      ],
       "sources": [
         "eth:227-0003"
       ],
@@ -5448,7 +5501,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "prog.imperative.arrays-strings"
+      ],
       "sources": [
         "eth:227-0003",
         "eth:252-0061",
@@ -5464,7 +5519,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.locality",
+        "arch.data-representation.bit-manipulation"
+      ],
       "sources": [
         "eth:227-0003",
         "eth:252-0061",
@@ -5480,7 +5538,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.cache-organization"
+      ],
       "sources": [
         "eth:252-0061",
         "cmu:15-213"
@@ -5494,7 +5554,10 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.memory-technologies",
+        "arch.memory-hierarchy.cache-organization"
+      ],
       "sources": [
         "eth:227-0003",
         "eth:252-0061",
@@ -5510,7 +5573,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 1,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.dram-main-memory"
+      ],
       "sources": [
         "eth:227-0003"
       ],
@@ -5523,7 +5588,9 @@
       "kind": "topic",
       "level": 1,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.sequential-logic.latches-flip-flops"
+      ],
       "sources": [
         "eth:227-0003"
       ],
@@ -5550,7 +5617,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.memory-hierarchy.cache-organization",
+        "arch.sequential-logic.hardware-fsms"
+      ],
       "sources": [
         "eth:252-0061",
         "cam:Advanced Computer Architecture"
@@ -5564,7 +5634,10 @@
       "kind": "topic",
       "level": 2,
       "weight": 3,
-      "requires": [],
+      "requires": [
+        "arch.multicore.cache-coherence",
+        "arch.advanced-microarchitecture.out-of-order-execution"
+      ],
       "sources": [
         "eth:252-0061",
         "cam:Advanced Computer Architecture"
@@ -5578,7 +5651,11 @@
       "kind": "topic",
       "level": 2,
       "weight": 2,
-      "requires": [],
+      "requires": [
+        "arch.multicore.cache-coherence",
+        "arch.memory-hierarchy.dram-main-memory",
+        "arch.memory-hierarchy.cache-aware-programming"
+      ],
       "sources": [
         "eth:252-0061",
         "cam:Advanced Computer Architecture"
