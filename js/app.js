@@ -601,11 +601,13 @@
   }
 
   // ---------- boot ----------
-  function initialTheme() {
+  const LIGHT_MQ = matchMedia('(prefers-color-scheme: light)');
+  function storedTheme() {
     let t = null;
     try { t = localStorage.getItem('theme'); } catch (e) { /* storage unavailable */ }
-    return t === 'light' || t === 'dark' ? t : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    return t === 'light' || t === 'dark' ? t : null;
   }
+  function initialTheme() { return storedTheme() || (LIGHT_MQ.matches ? 'light' : 'dark'); }
   async function main() {
     setTheme(initialTheme());
     let cur, prog;
@@ -635,15 +637,24 @@
     const toggle = $('theme-toggle');
     const label = () => { toggle.textContent = themeName === 'dark' ? '☀ Light' : '☾ Dark'; };
     label();
-    toggle.onclick = () => {
-      const next = themeName === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
-      setTheme(next); label();
+    const applyTheme = name => {
+      setTheme(name); label();
       Object.keys(charts).forEach(k => { charts[k].dispose(); delete charts[k]; });
       done.clear();
       const active = document.querySelector('.tab-pane.active');
       show(active.id);
     };
+    toggle.onclick = () => {
+      const next = themeName === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
+      applyTheme(next);
+    };
+    // Follow the system theme live, unless the owner picked a theme with the toggle.
+    LIGHT_MQ.addEventListener('change', e => {
+      if (storedTheme()) return;
+      const next = e.matches ? 'light' : 'dark';
+      if (next !== themeName) applyTheme(next);
+    });
   }
   main();
 })();
