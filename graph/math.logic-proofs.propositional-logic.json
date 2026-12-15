@@ -143,6 +143,33 @@
           1797366646375
         ]
       }
+    },
+    {
+      "id": "contrapositive",
+      "label": "Contrapositive",
+      "type": "concept",
+      "summary": "The contrapositive of 'if P then Q' is 'if not Q, then not P'; it is logically equivalent to the original.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367717741,
+          1797367717742
+        ]
+      }
+    },
+    {
+      "id": "converse",
+      "label": "Converse",
+      "type": "concept",
+      "summary": "The converse of 'if P then Q' is 'if Q then P'; it is not equivalent to the original (they differ when P and Q differ).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367717743,
+          1797367717744,
+          1797367717745
+        ]
+      }
     }
   ],
   "edges": [
@@ -249,6 +276,42 @@
       "from": "implication-as-disjunction",
       "relation": "example-of",
       "to": "logical-equivalence",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "contrapositive",
+      "relation": "is-a",
+      "to": "implication",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "converse",
+      "relation": "is-a",
+      "to": "implication",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "contrapositive",
+      "relation": "has-property",
+      "to": "logical-equivalence",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "converse",
+      "relation": "contrasts-with",
+      "to": "contrapositive",
       "anki": {
         "status": "none",
         "note_ids": []
