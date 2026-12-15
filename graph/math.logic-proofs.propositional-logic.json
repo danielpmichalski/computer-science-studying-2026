@@ -127,7 +127,20 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797366326552
+          1797366326552,
+          1797366646376
+        ]
+      }
+    },
+    {
+      "id": "logical-equivalence",
+      "label": "Logical equivalence",
+      "type": "definition",
+      "summary": "Two statements are logically equivalent when they have the same truth value in every row of the truth table.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366646375
         ]
       }
     }
@@ -227,6 +240,15 @@
       "from": "logical-connective",
       "relation": "requires",
       "to": "proposition",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication-as-disjunction",
+      "relation": "example-of",
+      "to": "logical-equivalence",
       "anki": {
         "status": "none",
         "note_ids": []
