@@ -184,6 +184,44 @@
           1797367750538
         ]
       }
+    },
+    {
+      "id": "de-morgans-laws",
+      "label": "De Morgan's laws",
+      "type": "theorem",
+      "summary": "A negation moves inside brackets and swaps 'and' with 'or'.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368211469,
+          1797368211471
+        ]
+      }
+    },
+    {
+      "id": "de-morgan-first-law",
+      "label": "De Morgan's first law",
+      "type": "theorem",
+      "summary": "not (P and Q) equals (not P) or (not Q).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368211467,
+          1797368211470
+        ]
+      }
+    },
+    {
+      "id": "de-morgan-second-law",
+      "label": "De Morgan's second law",
+      "type": "theorem",
+      "summary": "not (P or Q) equals (not P) and (not Q).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368211468
+        ]
+      }
     }
   ],
   "edges": [
@@ -326,6 +364,42 @@
       "from": "converse",
       "relation": "contrasts-with",
       "to": "contrapositive",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgan-first-law",
+      "relation": "part-of",
+      "to": "de-morgans-laws",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgan-second-law",
+      "relation": "part-of",
+      "to": "de-morgans-laws",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgans-laws",
+      "relation": "example-of",
+      "to": "logical-equivalence",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgans-laws",
+      "relation": "requires",
+      "to": "negation",
       "anki": {
         "status": "none",
         "note_ids": []
