@@ -11,12 +11,13 @@ The repo holds data, not an application:
 | Path | Purpose |
 |---|---|
 | `curriculum.json` | Layer 1: the topic tree (area → module → topic), roughly 400–600 topics with prerequisites. Changes rarely. |
+| `tracks/<track-id>.json` | Curated learning paths (stages of topic ids in study order) towards a specialisation. No progress inside. |
 | `progress.json` | Study status per topic and a log of study sessions. Changes often. |
 | `graph/<topic-id>.json` | Layer 2: a knowledge graph (entities and relations) for one topic. Created only when the owner starts studying that topic. |
 | `docs/SCHEMA.md` | The exact data schema. **Read it before touching any JSON.** |
 | `docs/CURRICULUM_BRIEF.md` | The task description for generating `curriculum.json`. |
 | `scripts/validate.py` | Validator. **Run it before every commit that touches JSON.** |
-| `scripts/status.py` | Read-only study status: in progress, unlocked topics, Anki coverage of graphs. |
+| `scripts/status.py` | Read-only study status: in progress, unlocked topics, Anki coverage of graphs; `--track <id>` adds progress and next topics of a track. |
 | `.claude/skills/study-cs/` | Skill for study sessions: what to learn next, recording progress, growing graphs, Anki workflow. |
 | `index.html` (later) | Read-only GitHub Pages visualization that `fetch`es the JSON files. |
 

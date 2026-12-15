@@ -304,6 +304,56 @@ def check_graph(path, nodes, rep):
         check_anki(e.get("anki", {}), where, rep)
 
 
+def check_track(path, nodes, rep):
+    w = f"tracks/{path.name}"
+    t = load(path, rep)
+    if not t:
+        return
+    if t.get("version") != 1:
+        rep.err(w, "version must be 1")
+    if t.get("id") != path.stem or not SLUG_RE.match(str(t.get("id"))):
+        rep.err(w, f"id must be a slug equal to the file name ({path.stem!r})")
+    if not t.get("name"):
+        rep.err(w, "missing name")
+    order, seen = [], set()
+    for st in t.get("stages", []):
+        if not SLUG_RE.match(str(st.get("id"))) or not st.get("name"):
+            rep.err(w, f"stage needs a slug id and a name: {st.get('id')!r}")
+        for x in st.get("topics", []):
+            if x not in nodes or nodes[x].get("kind") != "topic":
+                rep.err(w, f"{x!r} is not a topic of curriculum.json")
+            elif nodes[x].get("deprecated"):
+                rep.err(w, f"{x}: topic is deprecated")
+            elif x in seen:
+                rep.err(w, f"{x}: listed twice")
+            else:
+                seen.add(x)
+                order.append(x)
+    for x in t.get("targets", []):
+        if x not in seen:
+            rep.err(w, f"target {x!r} is not in any stage")
+
+    def direct(x):
+        out = []
+        for r in nodes[x].get("requires", []):
+            if r in nodes and nodes[r].get("kind") == "module":
+                out += [c for c, n in nodes.items() if n.get("parent") == r and not n.get("deprecated")]
+            else:
+                out.append(r)
+        m = nodes.get(nodes[x].get("parent"), {})
+        for r in m.get("requires", []):
+            out += [c for c, n in nodes.items() if n.get("parent") == r] if nodes.get(r, {}).get("kind") == "module" else [r]
+        return out
+
+    pos = {x: i for i, x in enumerate(order)}
+    for x in order:
+        for d in direct(x):
+            if d not in pos:
+                rep.err(w, f"{x}: prerequisite {d} is missing from the track")
+            elif pos[d] > pos[x]:
+                rep.err(w, f"{x}: appears before its prerequisite {d}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default=str(Path(__file__).resolve().parent.parent))
@@ -319,6 +369,11 @@ def main():
     if gdir.is_dir():
         for p in sorted(gdir.glob("*.json")):
             check_graph(p, nodes, rep)
+
+    tdir = root / "tracks"
+    if tdir.is_dir():
+        for p in sorted(tdir.glob("*.json")):
+            check_track(p, nodes, rep)
 
     for m in rep.warnings:
         print("WARNING", m)

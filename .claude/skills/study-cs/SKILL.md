@@ -10,6 +10,7 @@ You guide the owner through his self-paced CS curriculum and keep the repo data 
 ## 1. Start of a session
 
 1. Run `python3 scripts/status.py`. It prints topics in progress, unlocked topics (ready to study) and Anki coverage per graph.
+1a. If he follows a track (`tracks/<id>.json`, currently `ai-ml-llm`), run `python3 scripts/status.py --track <id>` and suggest the next topics in track order instead of picking by level.
 2. Tell him briefly: what is in progress, and 2-3 suggested next topics (prefer finishing `learning` topics, then low level and light effort, and topics that unlock many others; ask which he feels like). Keep it short.
 3. Respect each topic's `depth`: `skip` = do not teach (still counts as met), `survey` = overview and a handful of graph nodes, `standard` = normal, `deep` = full graph. He may change depth at any time; ask when it is unclear.
 
