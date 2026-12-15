@@ -10,7 +10,8 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797366326545
+          1797366326545,
+          1797367750528
         ]
       }
     },
@@ -32,8 +33,10 @@
       "type": "concept",
       "summary": "An operator (not, and, or, xor, if-then) that builds compound propositions from simpler ones.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797367750529
+        ]
       }
     },
     {
@@ -42,8 +45,10 @@
       "type": "technique",
       "summary": "Lists the value of a compound proposition for every combination of values of its parts.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797367750535
+        ]
       }
     },
     {
@@ -54,7 +59,8 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797366326547
+          1797366326547,
+          1797367750530
         ]
       }
     },
@@ -66,7 +72,8 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797366326548
+          1797366326548,
+          1797367750531
         ]
       }
     },
@@ -78,7 +85,8 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797366326549
+          1797366326549,
+          1797367750532
         ]
       }
     },
@@ -88,8 +96,10 @@
       "type": "concept",
       "summary": "True when exactly one of P, Q is true; the everyday 'tea or coffee'.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797367750533
+        ]
       }
     },
     {
@@ -102,7 +112,8 @@
         "note_ids": [
           1797366326550,
           1797366326553,
-          1797366326554
+          1797366326554,
+          1797367750534
         ]
       }
     },
@@ -140,7 +151,8 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797366646375
+          1797366646375,
+          1797367750536
         ]
       }
     },
@@ -153,7 +165,8 @@
         "status": "published",
         "note_ids": [
           1797367717741,
-          1797367717742
+          1797367717742,
+          1797367750537
         ]
       }
     },
@@ -167,7 +180,8 @@
         "note_ids": [
           1797367717743,
           1797367717744,
-          1797367717745
+          1797367717745,
+          1797367750538
         ]
       }
     }
