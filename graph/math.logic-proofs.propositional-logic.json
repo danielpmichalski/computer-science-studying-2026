@@ -252,6 +252,46 @@
           1797368319192
         ]
       }
+    },
+    {
+      "id": "literal",
+      "label": "Literal",
+      "type": "definition",
+      "summary": "A propositional variable or its negation, e.g. P or not P.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "disjunctive-normal-form",
+      "label": "Disjunctive normal form (DNF)",
+      "type": "definition",
+      "summary": "An 'or' of groups, each group an 'and' of literals.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "conjunctive-normal-form",
+      "label": "Conjunctive normal form (CNF)",
+      "type": "definition",
+      "summary": "An 'and' of groups, each group an 'or' of literals; the input format of SAT solvers.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "truth-table-to-dnf",
+      "label": "Reading a DNF from a truth table",
+      "type": "technique",
+      "summary": "Each true row becomes an 'and' group of literals matching that row; join the groups with 'or'. For CNF use the false rows, flip the literals and join 'or' groups with 'and'.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
     }
   ],
   "edges": [
@@ -448,6 +488,60 @@
       "from": "short-circuit-evaluation",
       "relation": "used-for",
       "to": "boolean-operators-in-code",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunctive-normal-form",
+      "relation": "requires",
+      "to": "literal",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "conjunctive-normal-form",
+      "relation": "requires",
+      "to": "literal",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunctive-normal-form",
+      "relation": "contrasts-with",
+      "to": "conjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table-to-dnf",
+      "relation": "requires",
+      "to": "truth-table",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table-to-dnf",
+      "relation": "used-for",
+      "to": "disjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table-to-dnf",
+      "relation": "used-for",
+      "to": "conjunctive-normal-form",
       "anki": {
         "status": "none",
         "note_ids": []
