@@ -1,0 +1,551 @@
+{
+  "version": 1,
+  "topic": "math.logic-proofs.propositional-logic",
+  "nodes": [
+    {
+      "id": "proposition",
+      "label": "Proposition",
+      "type": "definition",
+      "summary": "A statement that is exactly either true or false.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326545,
+          1797367750528
+        ]
+      }
+    },
+    {
+      "id": "liar-paradox",
+      "label": "Liar paradox",
+      "type": "example",
+      "summary": "'This sentence is false' cannot be given either truth value, so it is not a proposition.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326546
+        ]
+      }
+    },
+    {
+      "id": "logical-connective",
+      "label": "Logical connective",
+      "type": "concept",
+      "summary": "An operator (not, and, or, xor, if-then) that builds compound propositions from simpler ones.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367750529
+        ]
+      }
+    },
+    {
+      "id": "truth-table",
+      "label": "Truth table",
+      "type": "technique",
+      "summary": "Lists the value of a compound proposition for every combination of values of its parts.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367750535
+        ]
+      }
+    },
+    {
+      "id": "negation",
+      "label": "Negation (not)",
+      "type": "concept",
+      "summary": "not P is true exactly when P is false.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326547,
+          1797367750530
+        ]
+      }
+    },
+    {
+      "id": "conjunction",
+      "label": "Conjunction (and)",
+      "type": "concept",
+      "summary": "P and Q is true only when both P and Q are true.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326548,
+          1797367750531
+        ]
+      }
+    },
+    {
+      "id": "disjunction",
+      "label": "Disjunction (inclusive or)",
+      "type": "concept",
+      "summary": "P or Q is true when at least one of P, Q is true; both true also counts.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326549,
+          1797367750532
+        ]
+      }
+    },
+    {
+      "id": "exclusive-or",
+      "label": "Exclusive or (xor)",
+      "type": "concept",
+      "summary": "True when exactly one of P, Q is true; the everyday 'tea or coffee'.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367750533,
+          1797368319190,
+          1797368319191
+        ]
+      }
+    },
+    {
+      "id": "implication",
+      "label": "Implication (if P then Q)",
+      "type": "concept",
+      "summary": "False only when P is true and Q is false; true in all other rows.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326550,
+          1797366326553,
+          1797366326554,
+          1797367750534
+        ]
+      }
+    },
+    {
+      "id": "vacuous-truth",
+      "label": "Vacuous truth",
+      "type": "concept",
+      "summary": "An implication with a false premise is true whatever the conclusion, because the promise is never tested.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326551,
+          1797366326555
+        ]
+      }
+    },
+    {
+      "id": "implication-as-disjunction",
+      "label": "If P then Q equals (not P) or Q",
+      "type": "theorem",
+      "summary": "The implication and (not P) or Q have identical truth tables, so they are logically equivalent.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326552,
+          1797366646376,
+          1797368319186
+        ]
+      }
+    },
+    {
+      "id": "logical-equivalence",
+      "label": "Logical equivalence",
+      "type": "definition",
+      "summary": "Two statements are logically equivalent when they have the same truth value in every row of the truth table.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366646375,
+          1797367750536
+        ]
+      }
+    },
+    {
+      "id": "contrapositive",
+      "label": "Contrapositive",
+      "type": "concept",
+      "summary": "The contrapositive of 'if P then Q' is 'if not Q, then not P'; it is logically equivalent to the original.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367717741,
+          1797367717742,
+          1797367750537
+        ]
+      }
+    },
+    {
+      "id": "converse",
+      "label": "Converse",
+      "type": "concept",
+      "summary": "The converse of 'if P then Q' is 'if Q then P'; it is not equivalent to the original (they differ when P and Q differ).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797367717743,
+          1797367717744,
+          1797367717745,
+          1797367750538
+        ]
+      }
+    },
+    {
+      "id": "de-morgans-laws",
+      "label": "De Morgan's laws",
+      "type": "theorem",
+      "summary": "A negation moves inside brackets and swaps 'and' with 'or'.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368211469,
+          1797368211471
+        ]
+      }
+    },
+    {
+      "id": "de-morgan-first-law",
+      "label": "De Morgan's first law",
+      "type": "theorem",
+      "summary": "not (P and Q) equals (not P) or (not Q).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368211467,
+          1797368211470,
+          1797368319187
+        ]
+      }
+    },
+    {
+      "id": "de-morgan-second-law",
+      "label": "De Morgan's second law",
+      "type": "theorem",
+      "summary": "not (P or Q) equals (not P) and (not Q).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368211468,
+          1797368319188
+        ]
+      }
+    },
+    {
+      "id": "boolean-operators-in-code",
+      "label": "Boolean operators in Java and JavaScript",
+      "type": "tool",
+      "summary": "&&, || and ! implement and, or, not; an implication is written !p || q.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368319185
+        ]
+      }
+    },
+    {
+      "id": "short-circuit-evaluation",
+      "label": "Short-circuit evaluation",
+      "type": "concept",
+      "summary": "&& skips its right operand when the left is false; & in Java always evaluates both.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368319189,
+          1797368319192
+        ]
+      }
+    },
+    {
+      "id": "literal",
+      "label": "Literal",
+      "type": "definition",
+      "summary": "A propositional variable or its negation, e.g. P or not P.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "disjunctive-normal-form",
+      "label": "Disjunctive normal form (DNF)",
+      "type": "definition",
+      "summary": "An 'or' of groups, each group an 'and' of literals.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "conjunctive-normal-form",
+      "label": "Conjunctive normal form (CNF)",
+      "type": "definition",
+      "summary": "An 'and' of groups, each group an 'or' of literals; the input format of SAT solvers.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "truth-table-to-dnf",
+      "label": "Reading a DNF from a truth table",
+      "type": "technique",
+      "summary": "Each true row becomes an 'and' group of literals matching that row; join the groups with 'or'. For CNF use the false rows, flip the literals and join 'or' groups with 'and'.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "liar-paradox",
+      "relation": "contrasts-with",
+      "to": "proposition",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "negation",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "conjunction",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunction",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "exclusive-or",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "exclusive-or",
+      "relation": "contrasts-with",
+      "to": "disjunction",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table",
+      "relation": "used-for",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication",
+      "relation": "has-property",
+      "to": "vacuous-truth",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication",
+      "relation": "has-property",
+      "to": "implication-as-disjunction",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "logical-connective",
+      "relation": "requires",
+      "to": "proposition",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication-as-disjunction",
+      "relation": "example-of",
+      "to": "logical-equivalence",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "contrapositive",
+      "relation": "is-a",
+      "to": "implication",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "converse",
+      "relation": "is-a",
+      "to": "implication",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "contrapositive",
+      "relation": "has-property",
+      "to": "logical-equivalence",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "converse",
+      "relation": "contrasts-with",
+      "to": "contrapositive",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgan-first-law",
+      "relation": "part-of",
+      "to": "de-morgans-laws",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgan-second-law",
+      "relation": "part-of",
+      "to": "de-morgans-laws",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgans-laws",
+      "relation": "example-of",
+      "to": "logical-equivalence",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "de-morgans-laws",
+      "relation": "requires",
+      "to": "negation",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "boolean-operators-in-code",
+      "relation": "implements",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "short-circuit-evaluation",
+      "relation": "used-for",
+      "to": "boolean-operators-in-code",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunctive-normal-form",
+      "relation": "requires",
+      "to": "literal",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "conjunctive-normal-form",
+      "relation": "requires",
+      "to": "literal",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunctive-normal-form",
+      "relation": "contrasts-with",
+      "to": "conjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table-to-dnf",
+      "relation": "requires",
+      "to": "truth-table",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table-to-dnf",
+      "relation": "used-for",
+      "to": "disjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table-to-dnf",
+      "relation": "used-for",
+      "to": "conjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    }
+  ]
+}

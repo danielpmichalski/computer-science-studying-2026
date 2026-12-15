@@ -18,6 +18,7 @@ You guide the owner through his self-paced CS curriculum and keep the repo data 
 
 - Teach in slow, small bursts and discuss first. Short answers; he will ask to go deeper. Do not dump a whole lecture.
 - Use the topic's `summary` and `sources` (university course refs in `README.md`) as the scope. Check official course pages when content matters; do not rely on memory for facts that can be wrong.
+- Rigor (owner's explicit wish): simple intro material may come from general knowledge, but for harder topics and for precise details, fetch the official course pages (and their listed materials) before teaching, so he learns what universities really teach. Name the source you used; if it cannot be fetched, say so.
 - When he starts a topic, set its `progress.json` status to `learning` (only after he confirms he is starting) and create `graph/<topic-id>.json` if it does not exist.
 
 ## 3. Recording progress (only what he reports)
@@ -41,9 +42,9 @@ Hard rules from the owner:
 - **Never create or publish cards on your own.** Only when he explicitly asks for card suggestions.
 - Flow: he asks -> you propose cards as a full table (note type, front, back, tags) -> he reviews every card and may change them -> only after he explicitly asks to publish, create them.
 - Style: SuperMemo's 20 rules, one fact per card (5-10 small cards beat one big one; conceptual cards are the only exception). Plain text on simple cards. Note types: `basic-with-context` (default), `basic-reversed-with-context` (term <-> definition), `cloze-with-context` (back would be only a year or a single number). If a note has the wrong type, delete and recreate it.
-- Tags are the card's context: always the project tag `computer-science-studying-2026`, plus coarse English tags that actually fit that card (not the same set on every card, not granular). Disambiguate ambiguous front terms with a tag, not parentheses. Acronym cards also get `acronym`.
+- Tags are the card's context: every card goes into the deck `Computer Science Studying 2026` and gets a topic tag (the curriculum topic name, not the module, as a lowercase hyphenated slug, e.g. `propositional-logic`), plus coarse English tags that actually fit that card (not the same set on every card, not granular). Disambiguate ambiguous front terms with a tag, not parentheses. Acronym cards also get `acronym`.
 - After publishing: write the returned note ids into the `anki` field of the matching graph node or edge (`status: published`, `note_ids`). Cards proposed but not approved are `proposed`.
-- Topic coverage is derived, not stored: count `anki.status` over the topic's nodes and edges (`scripts/status.py` prints it). To check what really exists, search Anki Cloud notes by the project tag.
+- Topic coverage is derived, not stored: count `anki.status` over the topic's nodes and edges (`scripts/status.py` prints it). To check what really exists, search Anki Cloud notes by the topic tag (or in the deck).
 - Reviewing due cards is a different job: use the `anki-review` skill.
 
 ## 6. Do not

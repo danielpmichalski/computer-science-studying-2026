@@ -1,5 +1,19 @@
 {
   "version": 1,
-  "topics": {},
-  "sessions": []
+  "topics": {
+    "math.logic-proofs.propositional-logic": {
+      "status": "learning",
+      "depth": "standard"
+    }
+  },
+  "sessions": [
+    {
+      "date": "2026-12-15",
+      "minutes": 74,
+      "topics": [
+        "math.logic-proofs.propositional-logic"
+      ],
+      "note": "Connectives, truth tables, implication, equivalences (contrapositive, converse, De Morgan), intro to DNF/CNF; 42 Anki cards. Time estimated from 21:00 start to 22:14."
+    }
+  ]
 }

@@ -25,7 +25,7 @@ The repo holds data, not an application:
 
 ## Project id
 
-The project id, and the Anki tag put on every flashcard that comes from this project, is exactly the repository name: `computer-science-studying-2026`.
+The project id is exactly the repository name: `computer-science-studying-2026`. All flashcards from this project go into the Anki deck `Computer Science Studying 2026` (not into a project tag).
 
 ## Rules
 
@@ -43,6 +43,7 @@ The project id, and the Anki tag put on every flashcard that comes from this pro
 - The owner follows the track `ai-ml-llm` (`tracks/ai-ml-llm.json`): a path from first principles to machine learning, LLMs and building LLM applications. Goal: specialise in AI/ML and LLM integration (he is a full-stack developer, Java and React).
 - He studies **from zero, no `skip` or `survey`**: every topic on the track is `standard` depth, in track order. Do not suggest skipping topics he may know.
 - Where he is: `progress.json` (status, sessions) is the source of truth, not this file. Run `python3 scripts/status.py --track ai-ml-llm` to see stage progress and the next topics. Continue with the first topic that is not `done`; if one is `learning`, resume it.
+- Rigor: the owner wants to learn what universities actually teach. Basic topics may be taught from general knowledge, but as topics get harder (and always for details such as definitions, exact theorem statements, notation, algorithms and course scope), fetch and follow the official course pages of the topic's `sources` (links in `README.md`) before teaching, and say which source you used. If a source cannot be fetched, say so instead of filling the gap from memory.
 - Teaching style: small bursts, discuss first, short answers; knowledge graph in `graph/<topic-id>.json` as concepts are discussed; Anki cards only when he asks (see Anki rules). Full procedure: `.claude/skills/study-cs/SKILL.md`.
 - Open work: issue #23 (show tracks in the web app's Goal path tab).
 
@@ -58,7 +59,7 @@ Every topic has a study depth the owner sets and may change at any time: `skip`,
 - Show proposals as a full table with all columns: note type, front, back, tags.
 - Note types: `basic-with-context` (default), `basic-reversed-with-context` (term ↔ definition), `cloze-with-context` (when the back would be only a year or a single number). If a note has the wrong type, delete and recreate it; do not convert it.
 - Plain text only on simple cards (no bold, italics or HTML).
-- Tags are the card's context: every card gets the project tag `computer-science-studying-2026` plus coarse, English, general tags that actually fit that card (e.g. `algorithms`, `programming`, `networking`). No granular tags, and not the same tag set on every card. An ambiguous front term is disambiguated by a tag, not by parentheses on the front. Cards about an acronym also get the tag `acronym`.
+- Tags are the card's context: every card goes into the deck `Computer Science Studying 2026` and gets (1) a topic tag: the curriculum topic name (not the module) as a lowercase hyphenated slug, e.g. `propositional-logic`, plus (2) coarse, English, general tags that actually fit that card (e.g. `logic`, `algorithms`, `programming`, `networking`). No granular tags, and not the same tag set on every card. An ambiguous front term is disambiguated by a tag, not by parentheses on the front. Cards about an acronym also get the tag `acronym`.
 - After publishing, store the Anki note ids in the matching `anki` field of the graph node or edge (see `docs/SCHEMA.md`).
 
 ## Visualization (when `index.html` exists)
