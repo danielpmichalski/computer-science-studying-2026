@@ -1,6 +1,236 @@
 {
   "version": 1,
   "topic": "math.logic-proofs.propositional-logic",
-  "nodes": [],
-  "edges": []
+  "nodes": [
+    {
+      "id": "proposition",
+      "label": "Proposition",
+      "type": "definition",
+      "summary": "A statement that is exactly either true or false.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326545
+        ]
+      }
+    },
+    {
+      "id": "liar-paradox",
+      "label": "Liar paradox",
+      "type": "example",
+      "summary": "'This sentence is false' cannot be given either truth value, so it is not a proposition.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326546
+        ]
+      }
+    },
+    {
+      "id": "logical-connective",
+      "label": "Logical connective",
+      "type": "concept",
+      "summary": "An operator (not, and, or, xor, if-then) that builds compound propositions from simpler ones.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "truth-table",
+      "label": "Truth table",
+      "type": "technique",
+      "summary": "Lists the value of a compound proposition for every combination of values of its parts.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "negation",
+      "label": "Negation (not)",
+      "type": "concept",
+      "summary": "not P is true exactly when P is false.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326547
+        ]
+      }
+    },
+    {
+      "id": "conjunction",
+      "label": "Conjunction (and)",
+      "type": "concept",
+      "summary": "P and Q is true only when both P and Q are true.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326548
+        ]
+      }
+    },
+    {
+      "id": "disjunction",
+      "label": "Disjunction (inclusive or)",
+      "type": "concept",
+      "summary": "P or Q is true when at least one of P, Q is true; both true also counts.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326549
+        ]
+      }
+    },
+    {
+      "id": "exclusive-or",
+      "label": "Exclusive or (xor)",
+      "type": "concept",
+      "summary": "True when exactly one of P, Q is true; the everyday 'tea or coffee'.",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "id": "implication",
+      "label": "Implication (if P then Q)",
+      "type": "concept",
+      "summary": "False only when P is true and Q is false; true in all other rows.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326550,
+          1797366326553,
+          1797366326554
+        ]
+      }
+    },
+    {
+      "id": "vacuous-truth",
+      "label": "Vacuous truth",
+      "type": "concept",
+      "summary": "An implication with a false premise is true whatever the conclusion, because the promise is never tested.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326551,
+          1797366326555
+        ]
+      }
+    },
+    {
+      "id": "implication-as-disjunction",
+      "label": "If P then Q equals (not P) or Q",
+      "type": "theorem",
+      "summary": "The implication and (not P) or Q have identical truth tables, so they are logically equivalent.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797366326552
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "from": "liar-paradox",
+      "relation": "contrasts-with",
+      "to": "proposition",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "negation",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "conjunction",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunction",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "exclusive-or",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "exclusive-or",
+      "relation": "contrasts-with",
+      "to": "disjunction",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "truth-table",
+      "relation": "used-for",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication",
+      "relation": "has-property",
+      "to": "vacuous-truth",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "implication",
+      "relation": "has-property",
+      "to": "implication-as-disjunction",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "logical-connective",
+      "relation": "requires",
+      "to": "proposition",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    }
+  ]
 }
