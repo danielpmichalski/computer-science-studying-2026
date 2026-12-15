@@ -43,6 +43,7 @@ The project id, and the Anki tag put on every flashcard that comes from this pro
 - The owner follows the track `ai-ml-llm` (`tracks/ai-ml-llm.json`): a path from first principles to machine learning, LLMs and building LLM applications. Goal: specialise in AI/ML and LLM integration (he is a full-stack developer, Java and React).
 - He studies **from zero, no `skip` or `survey`**: every topic on the track is `standard` depth, in track order. Do not suggest skipping topics he may know.
 - Where he is: `progress.json` (status, sessions) is the source of truth, not this file. Run `python3 scripts/status.py --track ai-ml-llm` to see stage progress and the next topics. Continue with the first topic that is not `done`; if one is `learning`, resume it.
+- Rigor: the owner wants to learn what universities actually teach. Basic topics may be taught from general knowledge, but as topics get harder (and always for details such as definitions, exact theorem statements, notation, algorithms and course scope), fetch and follow the official course pages of the topic's `sources` (links in `README.md`) before teaching, and say which source you used. If a source cannot be fetched, say so instead of filling the gap from memory.
 - Teaching style: small bursts, discuss first, short answers; knowledge graph in `graph/<topic-id>.json` as concepts are discussed; Anki cards only when he asks (see Anki rules). Full procedure: `.claude/skills/study-cs/SKILL.md`.
 - Open work: issue #23 (show tracks in the web app's Goal path tab).
 
