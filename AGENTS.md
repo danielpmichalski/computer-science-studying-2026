@@ -25,7 +25,7 @@ The repo holds data, not an application:
 
 ## Project id
 
-The project id, and the Anki tag put on every flashcard that comes from this project, is exactly the repository name: `computer-science-studying-2026`.
+The project id is exactly the repository name: `computer-science-studying-2026`. All flashcards from this project go into the Anki deck `Computer Science Studying 2026` (not into a project tag).
 
 ## Rules
 
@@ -59,7 +59,7 @@ Every topic has a study depth the owner sets and may change at any time: `skip`,
 - Show proposals as a full table with all columns: note type, front, back, tags.
 - Note types: `basic-with-context` (default), `basic-reversed-with-context` (term ↔ definition), `cloze-with-context` (when the back would be only a year or a single number). If a note has the wrong type, delete and recreate it; do not convert it.
 - Plain text only on simple cards (no bold, italics or HTML).
-- Tags are the card's context: every card gets the project tag `computer-science-studying-2026` plus coarse, English, general tags that actually fit that card (e.g. `algorithms`, `programming`, `networking`). No granular tags, and not the same tag set on every card. An ambiguous front term is disambiguated by a tag, not by parentheses on the front. Cards about an acronym also get the tag `acronym`.
+- Tags are the card's context: every card goes into the deck `Computer Science Studying 2026` and gets (1) a topic tag: the curriculum topic name (not the module) as a lowercase hyphenated slug, e.g. `propositional-logic`, plus (2) coarse, English, general tags that actually fit that card (e.g. `logic`, `algorithms`, `programming`, `networking`). No granular tags, and not the same tag set on every card. An ambiguous front term is disambiguated by a tag, not by parentheses on the front. Cards about an acronym also get the tag `acronym`.
 - After publishing, store the Anki note ids in the matching `anki` field of the graph node or edge (see `docs/SCHEMA.md`).
 
 ## Visualization (when `index.html` exists)
