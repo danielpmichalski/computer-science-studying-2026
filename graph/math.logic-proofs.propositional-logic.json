@@ -98,7 +98,9 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797367750533
+          1797367750533,
+          1797368319190,
+          1797368319191
         ]
       }
     },
@@ -139,7 +141,8 @@
         "status": "published",
         "note_ids": [
           1797366326552,
-          1797366646376
+          1797366646376,
+          1797368319186
         ]
       }
     },
@@ -207,7 +210,8 @@
         "status": "published",
         "note_ids": [
           1797368211467,
-          1797368211470
+          1797368211470,
+          1797368319187
         ]
       }
     },
@@ -219,7 +223,33 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797368211468
+          1797368211468,
+          1797368319188
+        ]
+      }
+    },
+    {
+      "id": "boolean-operators-in-code",
+      "label": "Boolean operators in Java and JavaScript",
+      "type": "tool",
+      "summary": "&&, || and ! implement and, or, not; an implication is written !p || q.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368319185
+        ]
+      }
+    },
+    {
+      "id": "short-circuit-evaluation",
+      "label": "Short-circuit evaluation",
+      "type": "concept",
+      "summary": "&& skips its right operand when the left is false; & in Java always evaluates both.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797368319189,
+          1797368319192
         ]
       }
     }
@@ -400,6 +430,24 @@
       "from": "de-morgans-laws",
       "relation": "requires",
       "to": "negation",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "boolean-operators-in-code",
+      "relation": "implements",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "short-circuit-evaluation",
+      "relation": "used-for",
+      "to": "boolean-operators-in-code",
       "anki": {
         "status": "none",
         "note_ids": []
