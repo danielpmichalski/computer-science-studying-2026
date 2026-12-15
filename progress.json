@@ -13,7 +13,7 @@
       "topics": [
         "math.logic-proofs.propositional-logic"
       ],
-      "note": "Connectives, truth tables, implication, equivalences (contrapositive, converse, De Morgan), intro to DNF/CNF; 42 Anki cards. Time estimated from 21:00 start to 22:14."
+      "note": "Connectives, truth tables, implication, equivalences (contrapositive, converse, De Morgan), intro to DNF/CNF; 42 Anki cards. Time estimated from 21:00 start to 22:14. Resume: normal forms, in the middle of building the CNF of xor from the false rows: (not P or not Q) and (P or Q); then DNF/CNF cards."
     }
   ]
 }
