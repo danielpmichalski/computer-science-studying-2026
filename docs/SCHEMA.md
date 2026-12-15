@@ -143,9 +143,32 @@ One file per topic, created when the owner starts studying it. Example `graph/al
 - `anki.status`: `none` (no card), `proposed` (card suggested, owner has not approved), `published` (card exists; `note_ids` filled). Graph building never creates cards on its own.
 - The graph grows as the owner studies. How big it gets follows the topic's `depth`.
 
+## `tracks/<track-id>.json`
+
+A track is a curated learning path through `curriculum.json` towards a goal (for example a specialisation). It holds no progress: status, depth and time stay in `progress.json`, so tracks can overlap and change without touching the study data.
+
+```json
+{
+  "version": 1,
+  "id": "ai-ml-llm",
+  "name": "AI, Machine Learning and LLM Integration",
+  "description": "...",
+  "targets": ["ai.llm-applications.production-llm-systems"],
+  "stages": [
+    { "id": "foundations", "name": "Foundations", "topics": ["math.logic-proofs.propositional-logic"] }
+  ]
+}
+```
+
+- `id`: slug, equal to the file name.
+- `targets`: topics the path leads to; each must appear in a stage.
+- `stages`: ordered; `topics` are topic ids (not modules) in study order, each listed once. The whole path is in dependency order: every prerequisite of a topic (including those inherited from its module) appears earlier.
+- A track lists every prerequisite of its targets. A topic with `depth: skip` stays in the list and still counts as met.
+
 ## Source of truth
 
 - Structure and prerequisites: `curriculum.json`.
+- Learning paths: `tracks/*.json` (order only, no state).
 - Progress and time: `progress.json`.
 - Entities and relations: `graph/*.json`.
 - Memory strength: Anki (read it, do not copy it into the JSON).

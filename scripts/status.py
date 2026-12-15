@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Print study status: topics in progress, unlocked topics, Anki coverage of graphs.
 
-Usage: python3 scripts/status.py [--root DIR] [--limit N]
+Usage: python3 scripts/status.py [--root DIR] [--limit N] [--track ID]
 Read-only. Standard library only.
 """
 import argparse, json, os, sys
@@ -21,6 +21,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
     ap.add_argument("--limit", type=int, default=15)
+    ap.add_argument("--track", help="id of a file in tracks/ to show progress and next topics for")
     a = ap.parse_args()
     cur = load(os.path.join(a.root, "curriculum.json"))
     prog = load(os.path.join(a.root, "progress.json"), {"topics": {}, "sessions": []})
@@ -63,6 +64,24 @@ def main():
         print(f"  {t['id']}  L{t.get('level')} ~{HOURS.get(t.get('weight'), '?')}h  {t['name']}")
     if len(un) > a.limit:
         print(f"  ... {len(un) - a.limit} more")
+
+    if a.track:
+        tr = load(os.path.join(a.root, "tracks", a.track + ".json"))
+        if not tr:
+            sys.exit(f"tracks/{a.track}.json not found")
+        print(f"\nTRACK {tr['id']}: {tr['name']}")
+        left = 0.0
+        for stg in tr["stages"]:
+            ids = [i for i in stg["topics"] if depth(i) != "skip"]
+            nd = sum(1 for i in ids if st(i) == "done")
+            hrs = sum(HOURS.get(byid[i].get("weight"), 0) for i in ids if st(i) != "done")
+            left += hrs
+            print(f"  {stg['name']}: {nd}/{len(ids)} done, ~{hrs:g}h left")
+        print(f"  Total remaining: ~{left:g}h")
+        nxt = [i for stg in tr["stages"] for i in stg["topics"] if st(i) != "done" and depth(i) != "skip"]
+        print("  NEXT ON TRACK (in order)")
+        for i in nxt[: a.limit]:
+            print(f"    {i}  [{st(i)}] ~{HOURS.get(byid[i].get('weight'), '?')}h  {byid[i]['name']}")
 
     print("\nANKI COVERAGE (from graph/*.json)")
     gdir = os.path.join(a.root, "graph")

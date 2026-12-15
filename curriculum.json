@@ -11722,6 +11722,286 @@
         "mit:6.3950"
       ],
       "summary": "Effects of AI and automation on work and society."
+    },
+    {
+      "id": "ai.llm-applications",
+      "name": "Building Applications with LLMs",
+      "parent": "ai",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "stanford:CS 224G",
+        "stanford:CS 329Z",
+        "cmu:11-766",
+        "epfl:CS-552"
+      ],
+      "anki_tag": "ai",
+      "summary": "Using pretrained language models inside applications: prompting, retrieval, tools, agents, evaluation and deployment."
+    },
+    {
+      "id": "ai.llm-applications.prompting-in-context-learning",
+      "name": "Prompting and In-Context Learning",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.nlp.large-language-models"
+      ],
+      "sources": [
+        "cmu:11-766",
+        "epfl:CS-552",
+        "stanford:CS 224G"
+      ],
+      "summary": "Steering a pretrained model with instructions and examples in the context window."
+    },
+    {
+      "id": "ai.llm-applications.embeddings-vector-search",
+      "name": "Embeddings and Vector Search",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.nlp.word-embeddings",
+        "db.ir-ranking.vector-space-model"
+      ],
+      "sources": [
+        "cmu:11-766"
+      ],
+      "summary": "Dense embeddings of text and nearest-neighbour retrieval as knowledge storage."
+    },
+    {
+      "id": "ai.llm-applications.rag",
+      "name": "Retrieval-Augmented Generation",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.llm-applications.embeddings-vector-search",
+        "ai.llm-applications.prompting-in-context-learning"
+      ],
+      "sources": [
+        "stanford:CS 224G",
+        "stanford:CS 329Z",
+        "stanford:CS 224V",
+        "cmu:11-766",
+        "epfl:CS-552"
+      ],
+      "summary": "Grounding model answers in retrieved documents to reduce hallucination."
+    },
+    {
+      "id": "ai.llm-applications.tool-use-function-calling",
+      "name": "Tool Use and Function Calling",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.llm-applications.prompting-in-context-learning"
+      ],
+      "sources": [
+        "stanford:CS 329Z",
+        "cmu:11-766",
+        "epfl:CS-552"
+      ],
+      "summary": "Letting a model call external functions and APIs with structured arguments."
+    },
+    {
+      "id": "ai.llm-applications.agent-loops",
+      "name": "Agents and Agentic Workflows",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 3,
+      "requires": [
+        "ai.llm-applications.rag",
+        "ai.llm-applications.tool-use-function-calling"
+      ],
+      "sources": [
+        "stanford:CS 329Z",
+        "stanford:CS 224V",
+        "stanford:CS 224G",
+        "cmu:11-766"
+      ],
+      "summary": "Loops of planning, tool calls and observation; compound and multi-agent systems."
+    },
+    {
+      "id": "ai.llm-applications.fine-tuning-adaptation",
+      "name": "Fine-Tuning and Parameter-Efficient Adaptation",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 3,
+      "requires": [
+        "ai.llm-applications.prompting-in-context-learning"
+      ],
+      "sources": [
+        "cmu:11-766",
+        "epfl:CS-552"
+      ],
+      "summary": "Prompting versus fine-tuning, instruction tuning and efficient adaptation methods."
+    },
+    {
+      "id": "ai.llm-applications.llm-evaluation",
+      "name": "Evaluating LLM Applications",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.llm-applications.prompting-in-context-learning",
+        "db.ir-ranking.search-evaluation"
+      ],
+      "sources": [
+        "stanford:CS 224G",
+        "stanford:CS 329Z",
+        "cmu:11-766"
+      ],
+      "summary": "Benchmarks, LLM-as-a-judge, synthetic data and user simulation for evaluation."
+    },
+    {
+      "id": "ai.llm-applications.safety-guardrails",
+      "name": "Safety, Attacks and Guardrails",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.llm-applications.prompting-in-context-learning"
+      ],
+      "sources": [
+        "stanford:CS 224G",
+        "cmu:11-766"
+      ],
+      "summary": "Prompt injection and other attacks, red teaming and guardrails for LLM applications."
+    },
+    {
+      "id": "ai.llm-applications.production-llm-systems",
+      "name": "Deploying and Observing LLM Systems",
+      "parent": "ai.llm-applications",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ai.llm-applications.agent-loops",
+        "ml.production.monitoring-drift"
+      ],
+      "sources": [
+        "stanford:CS 224G",
+        "cmu:11-766"
+      ],
+      "summary": "Serving, cost, latency, observability and operating LLM applications in production."
+    },
+    {
+      "id": "ml.production",
+      "name": "Machine Learning in Production",
+      "parent": "ml",
+      "kind": "module",
+      "level": 3,
+      "requires": [],
+      "sources": [
+        "cmu:17-445",
+        "cmu:11-695"
+      ],
+      "anki_tag": "machine-learning",
+      "summary": "Engineering ML-enabled systems: requirements, testing, pipelines, deployment, monitoring and reproducibility."
+    },
+    {
+      "id": "ml.production.requirements-risk",
+      "name": "Requirements and Risk for ML Systems",
+      "parent": "ml.production",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ml.foundations.model-selection",
+        "se.requirements-architecture.requirements-engineering"
+      ],
+      "sources": [
+        "cmu:17-445"
+      ],
+      "summary": "Setting goals, correctness and risk, and planning for model mistakes."
+    },
+    {
+      "id": "ml.production.model-testing",
+      "name": "Testing Models and ML Pipelines",
+      "parent": "ml.production",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ml.foundations.model-selection",
+        "se.testing.unit-integration-testing"
+      ],
+      "sources": [
+        "cmu:17-445"
+      ],
+      "summary": "Model quality, behavioural testing and testing data and pipelines."
+    },
+    {
+      "id": "ml.production.pipelines-deployment",
+      "name": "ML Pipelines and Deployment",
+      "parent": "ml.production",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ml.production.model-testing",
+        "se.process.ci-cd",
+        "sys.os-architecture.containers"
+      ],
+      "sources": [
+        "cmu:17-445"
+      ],
+      "summary": "Automating pipelines and deploying models as services."
+    },
+    {
+      "id": "ml.production.monitoring-drift",
+      "name": "Monitoring and Data Drift",
+      "parent": "ml.production",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ml.production.pipelines-deployment"
+      ],
+      "sources": [
+        "cmu:17-445"
+      ],
+      "summary": "Monitoring deployed models, data quality, drift and experimenting in production."
+    },
+    {
+      "id": "ml.production.versioning-reproducibility",
+      "name": "Versioning, Provenance and Reproducibility",
+      "parent": "ml.production",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ml.production.pipelines-deployment"
+      ],
+      "sources": [
+        "cmu:17-445"
+      ],
+      "summary": "Versioning data and models, provenance and technical debt in ML systems."
+    },
+    {
+      "id": "ml.production.ml-security",
+      "name": "Security of ML Systems",
+      "parent": "ml.production",
+      "kind": "topic",
+      "level": 3,
+      "weight": 2,
+      "requires": [
+        "ml.production.pipelines-deployment"
+      ],
+      "sources": [
+        "cmu:17-445"
+      ],
+      "summary": "Attacks on models and data and securing ML-enabled systems."
     }
   ]
 }

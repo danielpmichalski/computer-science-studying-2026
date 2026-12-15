@@ -64,6 +64,16 @@ All programmes below were checked online in December 2026. Everything here is pu
 - [Computer Science, Bachelor's programme](https://www.epfl.ch/education/bachelor/programmes/informatique/)
 - [English-taught Bachelor courses in Computer Science](https://www.epfl.ch/education/international/en/coming-to-epfl/semester-courses/studies/english-bachelor-courses/computer-science)
 
+### Applied LLM and ML-engineering courses (added December 2026)
+Used for the topics in `ai.llm-applications` and `ml.production`; these are mostly graduate or project courses, listed here because the core undergraduate programmes above cover little on building LLM applications.
+- [Stanford CS 224G: Building and Scaling LLM Applications](https://web.stanford.edu/class/cs224g/)
+- [Stanford CS 329Z: Engineering AI Agents](https://bulletin.stanford.edu/course/cs-329z)
+- [Stanford CS 224V: Agentic AI](https://bulletin.stanford.edu/course/cs-224v)
+- [CMU 11-766: Large Language Model Applications, spring 2026 (third-party summary, to be verified against the CMU page)](https://www.beri.net/learning/cmu-11-766-llm-applications-spring-2026)
+- [CMU 17-445: Machine Learning in Production, spring 2026](https://mlip-cmu.github.io/s2026)
+- [EPFL CS-552: Modern Natural Language Processing](https://nlp.epfl.ch/cs-552-modern-nlp)
+- [Cambridge Deep Neural Networks (Part II, 2026-27)](https://www.cl.cam.ac.uk/teaching/2627/DNN/)
+
 ## Common ground across the curricula
 
 - **Year 1:** programming, discrete mathematics, linear algebra, data structures and algorithms, probability, computer architecture.
