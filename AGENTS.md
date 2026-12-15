@@ -38,6 +38,14 @@ The project id, and the Anki tag put on every flashcard that comes from this pro
 7. **Data language is English** (names, summaries, notes). Talk to the owner in the language he uses (usually Polish).
 8. No secrets, no personal data beyond what is already here.
 
+## Current focus (read this first in a new session)
+
+- The owner follows the track `ai-ml-llm` (`tracks/ai-ml-llm.json`): a path from first principles to machine learning, LLMs and building LLM applications. Goal: specialise in AI/ML and LLM integration (he is a full-stack developer, Java and React).
+- He studies **from zero, no `skip` or `survey`**: every topic on the track is `standard` depth, in track order. Do not suggest skipping topics he may know.
+- Where he is: `progress.json` (status, sessions) is the source of truth, not this file. Run `python3 scripts/status.py --track ai-ml-llm` to see stage progress and the next topics. Continue with the first topic that is not `done`; if one is `learning`, resume it.
+- Teaching style: small bursts, discuss first, short answers; knowledge graph in `graph/<topic-id>.json` as concepts are discussed; Anki cards only when he asks (see Anki rules). Full procedure: `.claude/skills/study-cs/SKILL.md`.
+- Open work: issue #23 (show tracks in the web app's Goal path tab).
+
 ## Adaptive depth
 
 Every topic has a study depth the owner sets and may change at any time: `skip`, `survey`, `standard` or `deep` (see `docs/SCHEMA.md`). A `skip`ped topic still unlocks the topics that depend on it, and does not count towards forecasts.
