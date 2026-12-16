@@ -100,7 +100,8 @@
         "note_ids": [
           1797367750533,
           1797368319190,
-          1797368319191
+          1797368319191,
+          1797455334540
         ]
       }
     },
@@ -259,8 +260,11 @@
       "type": "definition",
       "summary": "A propositional variable or its negation, e.g. P or not P.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797455334534,
+          1797455334548
+        ]
       }
     },
     {
@@ -269,8 +273,12 @@
       "type": "definition",
       "summary": "An 'or' of groups, each group an 'and' of literals.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797455334537,
+          1797455334539,
+          1797455334546
+        ]
       }
     },
     {
@@ -279,8 +287,12 @@
       "type": "definition",
       "summary": "An 'and' of groups, each group an 'or' of literals; the input format of SAT solvers.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797455334536,
+          1797455334538,
+          1797455334545
+        ]
       }
     },
     {
@@ -289,8 +301,26 @@
       "type": "technique",
       "summary": "Each true row becomes an 'and' group of literals matching that row; join the groups with 'or'. For CNF use the false rows, flip the literals and join 'or' groups with 'and'.",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1797455334541,
+          1797455334542,
+          1797455334543,
+          1797455334544
+        ]
+      }
+    },
+    {
+      "id": "clause",
+      "label": "Clause",
+      "type": "definition",
+      "summary": "A disjunction (OR) of literals, e.g. P or not Q; the building block of CNF.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797455334535,
+          1797455334547
+        ]
       }
     }
   ],
@@ -542,6 +572,24 @@
       "from": "truth-table-to-dnf",
       "relation": "used-for",
       "to": "conjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "clause",
+      "relation": "part-of",
+      "to": "conjunctive-normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "clause",
+      "relation": "requires",
+      "to": "literal",
       "anki": {
         "status": "none",
         "note_ids": []
