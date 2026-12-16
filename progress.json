@@ -14,6 +14,14 @@
         "math.logic-proofs.propositional-logic"
       ],
       "note": "Connectives, truth tables, implication, equivalences (contrapositive, converse, De Morgan), intro to DNF/CNF; 42 Anki cards. Time estimated from 21:00 start to 22:14. Resume: normal forms, in the middle of building the CNF of xor from the false rows: (not P or not Q) and (P or Q); then DNF/CNF cards."
+    },
+    {
+      "date": "2026-12-16",
+      "minutes": 30,
+      "topics": [
+        "math.logic-proofs.propositional-logic"
+      ],
+      "note": "Finished CNF and DNF of xor (clauses, literals, equivalence of both forms), purpose of normal forms, SAT and satisfiability (not the US SAT exam); 30 Anki cards. Time from Toggl. Resume: tautology, contradiction and iff (MIT 6.1200J lec 1 and 6.042J ch.1 cover iff, validity, satisfiability; ETH script not found); then consider marking the topic done."
     }
   ]
 }
