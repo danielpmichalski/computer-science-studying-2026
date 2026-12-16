@@ -277,7 +277,9 @@
         "note_ids": [
           1797455334537,
           1797455334539,
-          1797455334546
+          1797455334546,
+          1797455722558,
+          1797455722560
         ]
       }
     },
@@ -291,7 +293,8 @@
         "note_ids": [
           1797455334536,
           1797455334538,
-          1797455334545
+          1797455334545,
+          1797455722559
         ]
       }
     },
@@ -320,6 +323,48 @@
         "note_ids": [
           1797455334535,
           1797455334547
+        ]
+      }
+    },
+    {
+      "id": "normal-form",
+      "label": "Normal form",
+      "type": "concept",
+      "summary": "One standard shape every formula can be converted to; CNF and DNF are the two main ones.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797455722556,
+          1797455722557,
+          1797455722561
+        ]
+      }
+    },
+    {
+      "id": "satisfiable-formula",
+      "label": "Satisfiable formula",
+      "type": "definition",
+      "summary": "A formula that is true under at least one assignment of values to its variables.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797455722562
+        ]
+      }
+    },
+    {
+      "id": "sat-problem",
+      "label": "SAT (Boolean satisfiability problem)",
+      "type": "problem",
+      "summary": "Decide whether a formula has a satisfying assignment; truth tables take 2^n rows, and solvers take CNF as input.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797455722563,
+          1797455722564,
+          1797455722565,
+          1797455722566,
+          1797455722567
         ]
       }
     }
@@ -590,6 +635,42 @@
       "from": "clause",
       "relation": "requires",
       "to": "literal",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "conjunctive-normal-form",
+      "relation": "is-a",
+      "to": "normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "disjunctive-normal-form",
+      "relation": "is-a",
+      "to": "normal-form",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "sat-problem",
+      "relation": "requires",
+      "to": "satisfiable-formula",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "sat-problem",
+      "relation": "requires",
+      "to": "conjunctive-normal-form",
       "anki": {
         "status": "none",
         "note_ids": []
