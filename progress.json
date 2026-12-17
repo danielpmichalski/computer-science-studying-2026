@@ -22,6 +22,14 @@
         "math.logic-proofs.propositional-logic"
       ],
       "note": "Finished CNF and DNF of xor (clauses, literals, equivalence of both forms), purpose of normal forms, SAT and satisfiability (not the US SAT exam); 30 Anki cards. Time from Toggl. Resume: tautology, contradiction and iff (MIT 6.1200J lec 1 and 6.042J ch.1 cover iff, validity, satisfiability; ETH script not found); then consider marking the topic done."
+    },
+    {
+      "date": "2026-12-17",
+      "minutes": 45,
+      "topics": [
+        "math.logic-proofs.propositional-logic"
+      ],
+      "note": "Tautology (valid formula), contradiction, satisfiable vs tautology, iff (truth table, negation of xor, (P->Q) and (Q->P), CNF of iff), commutativity, vacuous truth; 21 Anki cards. Time from Toggl (44 min, rounded). Practised P->P (tautology); practice formulas 2-4 left (P and (not P or Q), (P and Q) -> P, P iff not P). Resume: finish practice, then consider marking the topic done."
     }
   ]
 }
