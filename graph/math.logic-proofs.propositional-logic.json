@@ -370,6 +370,33 @@
           1797455881754
         ]
       }
+    },
+    {
+      "id": "tautology",
+      "label": "Tautology (valid formula)",
+      "type": "definition",
+      "summary": "A formula that is true under every assignment of values to its variables; MIT 6.042J calls it a valid formula. Example: P or not P.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797539690377,
+          1797539690379,
+          1797539690385
+        ]
+      }
+    },
+    {
+      "id": "contradiction",
+      "label": "Contradiction",
+      "type": "definition",
+      "summary": "A formula that is false under every assignment of values to its variables. Example: P and not P. It is the negation of a tautology.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797539690378,
+          1797539690386
+        ]
+      }
     }
   ],
   "edges": [
@@ -677,6 +704,52 @@
       "anki": {
         "status": "none",
         "note_ids": []
+      }
+    },
+    {
+      "from": "tautology",
+      "relation": "contrasts-with",
+      "to": "contradiction",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797539690380,
+          1797539690387
+        ]
+      }
+    },
+    {
+      "from": "tautology",
+      "relation": "contrasts-with",
+      "to": "satisfiable-formula",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797539690381
+        ]
+      }
+    },
+    {
+      "from": "tautology",
+      "relation": "is-a",
+      "to": "satisfiable-formula",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797539690382,
+          1797539690383
+        ]
+      }
+    },
+    {
+      "from": "contradiction",
+      "relation": "contrasts-with",
+      "to": "satisfiable-formula",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797539690384
+        ]
       }
     }
   ]
