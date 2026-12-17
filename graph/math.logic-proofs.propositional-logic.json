@@ -185,7 +185,8 @@
           1797367717743,
           1797367717744,
           1797367717745,
-          1797367750538
+          1797367750538,
+          1797540070604
         ]
       }
     },
@@ -395,6 +396,18 @@
         "note_ids": [
           1797539690378,
           1797539690386
+        ]
+      }
+    },
+    {
+      "id": "iff",
+      "label": "If and only if (iff)",
+      "type": "concept",
+      "summary": "P iff Q is true exactly when P and Q have the same value; it is the negation of xor and equivalent to (if P then Q) and (if Q then P).",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797540070601
         ]
       }
     }
@@ -749,6 +762,38 @@
         "status": "published",
         "note_ids": [
           1797539690384
+        ]
+      }
+    },
+    {
+      "from": "iff",
+      "relation": "is-a",
+      "to": "logical-connective",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "iff",
+      "relation": "contrasts-with",
+      "to": "exclusive-or",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797540070602,
+          1797540070603
+        ]
+      }
+    },
+    {
+      "from": "iff",
+      "relation": "requires",
+      "to": "implication",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797540070605
         ]
       }
     }
