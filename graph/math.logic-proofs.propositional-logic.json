@@ -407,7 +407,24 @@
       "anki": {
         "status": "published",
         "note_ids": [
-          1797540070601
+          1797540070601,
+          1797540982880,
+          1797540982882,
+          1797540982883,
+          1797540982884
+        ]
+      }
+    },
+    {
+      "id": "commutativity",
+      "label": "Commutativity (przemienność)",
+      "type": "property",
+      "summary": "The order of the operands of or, and does not matter: P or Q is equivalent to Q or P.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797540982878,
+          1797540982879
         ]
       }
     }
@@ -782,7 +799,8 @@
         "status": "published",
         "note_ids": [
           1797540070602,
-          1797540070603
+          1797540070603,
+          1797540982881
         ]
       }
     },
@@ -795,6 +813,24 @@
         "note_ids": [
           1797540070605
         ]
+      }
+    },
+    {
+      "from": "disjunction",
+      "relation": "has-property",
+      "to": "commutativity",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "conjunction",
+      "relation": "has-property",
+      "to": "commutativity",
+      "anki": {
+        "status": "none",
+        "note_ids": []
       }
     }
   ]
