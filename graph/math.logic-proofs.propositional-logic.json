@@ -11,7 +11,8 @@
         "status": "published",
         "note_ids": [
           1797366326545,
-          1797367750528
+          1797367750528,
+          1797772183562
         ]
       }
     },
@@ -116,7 +117,8 @@
           1797366326550,
           1797366326553,
           1797366326554,
-          1797367750534
+          1797367750534,
+          1797772183557
         ]
       }
     },
@@ -131,7 +133,8 @@
           1797366326551,
           1797366326555,
           1797541455537,
-          1797541455539
+          1797541455539,
+          1797772183559
         ]
       }
     },
@@ -428,6 +431,31 @@
         "note_ids": [
           1797540982878,
           1797540982879
+        ]
+      }
+    },
+    {
+      "id": "programming-statement",
+      "label": "Statement in programming",
+      "type": "concept",
+      "summary": "An instruction that the computer executes; it makes something happen.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797772183561
+        ]
+      }
+    },
+    {
+      "id": "if-statement",
+      "label": "if statement (Java)",
+      "type": "tool",
+      "summary": "An instruction that runs a block of code when its condition is true; it is executed, not true or false, unlike the logical implication.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797772183556,
+          1797772183564
         ]
       }
     }
@@ -834,6 +862,28 @@
       "anki": {
         "status": "none",
         "note_ids": []
+      }
+    },
+    {
+      "from": "if-statement",
+      "relation": "is-a",
+      "to": "programming-statement",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "if-statement",
+      "relation": "contrasts-with",
+      "to": "implication",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797772183558,
+          1797772183560,
+          1797772183563
+        ]
       }
     }
   ]
