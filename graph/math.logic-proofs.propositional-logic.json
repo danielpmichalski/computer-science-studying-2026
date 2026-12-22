@@ -197,7 +197,10 @@
         "note_ids": [
           1797367717741,
           1797367717742,
-          1797367750537
+          1797367750537,
+          1797939981014,
+          1797939981015,
+          1797939981016
         ]
       }
     },
@@ -213,7 +216,25 @@
           1797367717744,
           1797367717745,
           1797367750538,
-          1797540070604
+          1797540070604,
+          1797930005364,
+          1797930005366
+        ]
+      }
+    },
+    {
+      "id": "inverse",
+      "label": "Inverse",
+      "type": "concept",
+      "summary": "The inverse of 'if P then Q' is 'if not P, then not Q'; it is equivalent to the converse, not to the original.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797930005357,
+          1797930005361,
+          1797930005362,
+          1797930005363,
+          1797930005365
         ]
       }
     },
@@ -940,6 +961,59 @@
       "anki": {
         "status": "none",
         "note_ids": []
+      }
+    },
+    {
+      "from": "inverse",
+      "relation": "is-a",
+      "to": "implication",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "inverse",
+      "relation": "contrasts-with",
+      "to": "implication",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797930005358
+        ]
+      }
+    },
+    {
+      "from": "inverse",
+      "relation": "has-property",
+      "to": "logical-equivalence",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797930005359
+        ]
+      }
+    },
+    {
+      "from": "inverse",
+      "relation": "contrasts-with",
+      "to": "negation",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797930005360
+        ]
+      }
+    },
+    {
+      "from": "disjunctive-normal-form",
+      "relation": "has-property",
+      "to": "satisfiable-formula",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1797939197355
+        ]
       }
     }
   ]
