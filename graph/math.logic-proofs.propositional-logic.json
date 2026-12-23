@@ -67,7 +67,9 @@
           1797781035803,
           1797781035804,
           1797781035805,
-          1797781035806
+          1797781035806,
+          1798027510182,
+          1798027510183
         ]
       }
     },
@@ -218,7 +220,8 @@
           1797367750538,
           1797540070604,
           1797930005364,
-          1797930005366
+          1797930005366,
+          1798027510179
         ]
       }
     },
@@ -453,7 +456,8 @@
           1797780632121,
           1797781035810,
           1797781035811,
-          1797781035812
+          1797781035812,
+          1798027510184
         ]
       }
     },
@@ -481,12 +485,14 @@
       "id": "commutativity",
       "label": "Commutativity (przemienność)",
       "type": "property",
-      "summary": "The order of the operands of or, and does not matter: P or Q is equivalent to Q or P.",
+      "summary": "The order of the operands does not matter: and, or, xor and iff are commutative; implication is not.",
       "anki": {
         "status": "published",
         "note_ids": [
           1797540982878,
-          1797540982879
+          1797540982879,
+          1798027510185,
+          1798027510186
         ]
       }
     },
@@ -651,8 +657,10 @@
       "relation": "is-a",
       "to": "implication",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1798027510178
+        ]
       }
     },
     {
@@ -928,8 +936,10 @@
       "relation": "has-property",
       "to": "commutativity",
       "anki": {
-        "status": "none",
-        "note_ids": []
+        "status": "published",
+        "note_ids": [
+          1798027510180
+        ]
       }
     },
     {
@@ -1013,6 +1023,17 @@
         "status": "published",
         "note_ids": [
           1797979815068
+        ]
+      }
+    },
+    {
+      "from": "iff",
+      "relation": "has-property",
+      "to": "commutativity",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1798027510181
         ]
       }
     }
