@@ -202,7 +202,8 @@
           1797367750537,
           1797939981014,
           1797939981015,
-          1797939981016
+          1797939981016,
+          1798028513173
         ]
       }
     },
@@ -221,7 +222,8 @@
           1797540070604,
           1797930005364,
           1797930005366,
-          1798027510179
+          1798027510179,
+          1798028513171
         ]
       }
     },
@@ -237,7 +239,8 @@
           1797930005361,
           1797930005362,
           1797930005363,
-          1797930005365
+          1797930005365,
+          1798028513172
         ]
       }
     },
@@ -530,6 +533,24 @@
         "status": "published",
         "note_ids": [
           1797780632124
+        ]
+      }
+    },
+    {
+      "id": "combining-implication-transformations",
+      "label": "Combining converse, inverse and contrapositive",
+      "type": "property",
+      "summary": "Each of converse, inverse and contrapositive applied twice gives the original; two different ones give the third, in either order.",
+      "anki": {
+        "status": "published",
+        "note_ids": [
+          1798028513174,
+          1798028513175,
+          1798028513176,
+          1798028513177,
+          1798028513178,
+          1798028513179,
+          1798028513180
         ]
       }
     }
@@ -1035,6 +1056,33 @@
         "note_ids": [
           1798027510181
         ]
+      }
+    },
+    {
+      "from": "converse",
+      "relation": "has-property",
+      "to": "combining-implication-transformations",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "inverse",
+      "relation": "has-property",
+      "to": "combining-implication-transformations",
+      "anki": {
+        "status": "none",
+        "note_ids": []
+      }
+    },
+    {
+      "from": "contrapositive",
+      "relation": "has-property",
+      "to": "combining-implication-transformations",
+      "anki": {
+        "status": "none",
+        "note_ids": []
       }
     }
   ]
