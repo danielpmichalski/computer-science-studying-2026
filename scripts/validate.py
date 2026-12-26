@@ -20,7 +20,6 @@ DEPTHS = {"skip", "survey", "standard", "deep"}
 SKIP_REASONS = {"known", "not_interested"}
 RELATIONS = {"is-a", "part-of", "requires", "contrasts-with", "implements",
              "has-property", "example-of", "used-for"}
-ANKI_STATUSES = {"none", "proposed", "published"}
 KINDS = {"module", "topic"}
 
 
@@ -89,6 +88,8 @@ def check_curriculum(cur, rep):
             rep.err(w, f"{tid}: kind must be one of {sorted(KINDS)}")
         if not t.get("name"):
             rep.err(w, f"{tid}: missing name")
+        if "anki_tag" in t:
+            rep.err(w, f"{tid}: 'anki_tag' was renamed to 'flashcard_tag'")
         if t.get("level") not in (1, 2, 3):
             rep.err(w, f"{tid}: level must be 1, 2 or 3")
         wt = t.get("weight")
@@ -242,20 +243,14 @@ def check_progress(prog, nodes, rep):
                 rep.err(where, f"unknown topic id {tid!r}")
 
 
-def check_anki(a, where, rep):
-    if not isinstance(a, dict):
-        rep.err(where, "anki must be an object")
-        return
-    st = a.get("status", "none")
-    if st not in ANKI_STATUSES:
-        rep.err(where, f"bad anki.status {st!r}")
-    ids = a.get("note_ids", [])
-    if not isinstance(ids, list) or not all(isinstance(i, int) for i in ids):
-        rep.err(where, "anki.note_ids must be a list of integers")
-    elif st == "published" and not ids:
-        rep.err(where, "published but note_ids is empty")
-    elif st != "published" and ids:
-        rep.warn(where, "note_ids set but status is not published")
+def check_cards(item, where, rep):
+    if "anki" in item:
+        rep.err(where, "'anki' was replaced by 'flashcard_ids'")
+    ids = item.get("flashcard_ids")
+    if not isinstance(ids, list) or not all(type(i) is int for i in ids):
+        rep.err(where, "flashcard_ids must be a list of integers")
+    elif len(ids) != len(set(ids)):
+        rep.err(where, "flashcard_ids has duplicates")
 
 
 def check_graph(path, nodes, rep):
@@ -279,7 +274,7 @@ def check_graph(path, nodes, rep):
         local.add(nid)
         if not n.get("label"):
             rep.err(w, f"node {nid}: missing label")
-        check_anki(n.get("anki", {}), f"{w} node {nid}", rep)
+        check_cards(n, f"{w} node {nid}", rep)
 
     def ref_ok(ref):
         if "#" in ref:
@@ -301,7 +296,7 @@ def check_graph(path, nodes, rep):
         for k in ("from", "to"):
             if not isinstance(e.get(k), str) or not ref_ok(e[k]):
                 rep.err(where, f"{k} {e.get(k)!r} does not resolve to a node")
-        check_anki(e.get("anki", {}), where, rep)
+        check_cards(e, where, rep)
 
 
 def check_track(path, nodes, rep):

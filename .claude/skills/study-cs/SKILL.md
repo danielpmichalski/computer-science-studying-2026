@@ -30,9 +30,9 @@ You guide the owner through his self-paced CS curriculum and keep the repo data 
 
 ## 4. Growing the knowledge graph
 
-- `graph/<topic-id>.json`, schema in `docs/SCHEMA.md`: nodes (`id` slug, `label`, `type`, `summary`, `anki`) and edges with a relation from the closed set (`is-a`, `part-of`, `requires`, `contrasts-with`, `implements`, `has-property`, `example-of`, `used-for`).
+- `graph/<topic-id>.json`, schema in `docs/SCHEMA.md`: nodes (`id` slug, `label`, `type`, `summary`, `flashcard_ids`) and edges with a relation from the closed set (`is-a`, `part-of`, `requires`, `contrasts-with`, `implements`, `has-property`, `example-of`, `used-for`).
 - Add nodes and edges as concepts are actually discussed, sized by depth (survey: a handful; standard: the key concepts and their relations; deep: everything worth a card). Reference nodes of other topics as `<topic-id>#<node-id>`.
-- New nodes and edges start with `"anki": {"status": "none", "note_ids": []}`.
+- New nodes and edges start with `"flashcard_ids": []`.
 - Validate, then commit (`graph: algo.hashing.hash-tables +5 nodes`). Graph building and card creation are separate steps.
 
 ## 5. Anki (Anki Cloud MCP tools)
@@ -43,8 +43,8 @@ Hard rules from the owner:
 - Flow: he asks -> you propose cards as a full table (note type, front, back, tags) -> he reviews every card and may change them -> only after he explicitly asks to publish, create them.
 - Style: SuperMemo's 20 rules, one fact per card (5-10 small cards beat one big one; conceptual cards are the only exception). Plain text on simple cards. Note types: `basic-with-context` (default), `basic-reversed-with-context` (term <-> definition), `cloze-with-context` (back would be only a year or a single number). If a note has the wrong type, delete and recreate it.
 - Tags are the card's context: every card goes into the deck `Computer Science Studying 2026` and gets a topic tag (the curriculum topic name, not the module, as a lowercase hyphenated slug, e.g. `propositional-logic`), plus coarse English tags that actually fit that card (not the same set on every card, not granular). Disambiguate ambiguous front terms with a tag, not parentheses. Acronym cards also get `acronym`.
-- After publishing: write the returned note ids into the `anki` field of the matching graph node or edge (`status: published`, `note_ids`). Cards proposed but not approved are `proposed`.
-- Topic coverage is derived, not stored: count `anki.status` over the topic's nodes and edges (`scripts/status.py` prints it). To check what really exists, search Anki Cloud notes by the topic tag (or in the deck).
+- After publishing: append the returned note ids to `flashcard_ids` of the matching graph node or edge. Cards proposed but not approved are not stored.
+- Topic coverage is derived, not stored: count the topic's nodes and edges with a non-empty `flashcard_ids` (`scripts/status.py` prints it). To check what really exists, search Anki Cloud notes by the topic tag (or in the deck).
 - Reviewing due cards is a different job: use the `anki-review` skill.
 
 ## 6. Do not

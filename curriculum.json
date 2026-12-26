@@ -161,7 +161,7 @@
         "cmu:15-151",
         "ox:Introduction to Proof Systems"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Propositional and predicate logic as used in proofs, and proof methods such as induction, contradiction and contraposition."
     },
     {
@@ -247,7 +247,7 @@
         "cmu:15-151",
         "cam:Discrete Mathematics"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Sets, relations, orders, equivalences, functions and cardinality."
     },
     {
@@ -334,7 +334,7 @@
         "eth:252-0025",
         "cam:Discrete Mathematics"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Modular arithmetic, primes, groups, rings and finite fields, as used in cryptography and coding."
     },
     {
@@ -415,7 +415,7 @@
         "cmu:15-151",
         "cam:Discrete Mathematics"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Counting principles, binomial coefficients, recurrences and generating functions."
     },
     {
@@ -500,7 +500,7 @@
         "eth:252-0030",
         "mit:6.1200"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Graphs, trees, connectivity, cycles, matchings and colourings as mathematical objects."
     },
     {
@@ -601,7 +601,7 @@
         "mit:Linear Algebra",
         "ox:Linear Algebra"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Vectors, matrix operations, Gaussian elimination, inverses and LU decomposition."
     },
     {
@@ -686,7 +686,7 @@
         "cmu:21-241",
         "mit:Linear Algebra"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Bases, dimension, linear maps, inner products, orthogonal projections and least squares."
     },
     {
@@ -769,7 +769,7 @@
         "cmu:21-241",
         "mit:Linear Algebra and Optimization"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Determinants, eigenvalues, diagonalization, positive definite matrices and the singular value decomposition."
     },
     {
@@ -871,7 +871,7 @@
         "cmu:21-122",
         "ox:Continuous Mathematics"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Sequences, series, limits, continuity, differentiation and integration of functions of one variable."
     },
     {
@@ -986,7 +986,7 @@
         "cmu:21-266",
         "ox:Continuous Mathematics"
       ],
-      "anki_tag": "mathematics",
+      "flashcard_tag": "mathematics",
       "summary": "Partial derivatives, gradients, Taylor expansion, multiple integrals and basic differential equations."
     },
     {
@@ -1073,7 +1073,7 @@
         "cam:Introduction to Probability",
         "stanford:CS109"
       ],
-      "anki_tag": "probability",
+      "flashcard_tag": "probability",
       "summary": "Events, probability axioms, conditional probability, independence and Bayes' rule."
     },
     {
@@ -1143,7 +1143,7 @@
         "cam:Introduction to Probability",
         "stanford:CS109"
       ],
-      "anki_tag": "probability",
+      "flashcard_tag": "probability",
       "summary": "Discrete and continuous random variables, common distributions, expectation, variance and covariance."
     },
     {
@@ -1231,7 +1231,7 @@
         "eth:252-0030",
         "stanford:CS109"
       ],
-      "anki_tag": "probability",
+      "flashcard_tag": "probability",
       "summary": "Markov, Chebyshev and Chernoff bounds, the law of large numbers and the central limit theorem."
     },
     {
@@ -1316,7 +1316,7 @@
         "stanford:CS109",
         "mit:Introduction to Inference"
       ],
-      "anki_tag": "statistics",
+      "flashcard_tag": "statistics",
       "summary": "Estimators, maximum likelihood, confidence intervals and hypothesis tests."
     },
     {
@@ -1398,7 +1398,7 @@
       "sources": [
         "eth:401-0663"
       ],
-      "anki_tag": "numerical-methods",
+      "flashcard_tag": "numerical-methods",
       "summary": "Floating-point error, conditioning and stability, direct solvers, least squares and the SVD in practice."
     },
     {
@@ -1459,7 +1459,7 @@
       "sources": [
         "eth:401-0663"
       ],
-      "anki_tag": "numerical-methods",
+      "flashcard_tag": "numerical-methods",
       "summary": "Polynomial and piecewise interpolation, numerical integration, the discrete Fourier transform and the FFT."
     },
     {
@@ -1520,7 +1520,7 @@
       "sources": [
         "eth:401-0663"
       ],
-      "anki_tag": "numerical-methods",
+      "flashcard_tag": "numerical-methods",
       "summary": "Iterative methods for nonlinear equations and single-step methods for ordinary differential equations."
     },
     {
@@ -1629,7 +1629,7 @@
         "ox:Imperative Programming",
         "cmu:15-122"
       ],
-      "anki_tag": "programming",
+      "flashcard_tag": "programming",
       "summary": "Variables, control flow, procedures, recursion, arrays and the structure of imperative programs."
     },
     {
@@ -1711,7 +1711,7 @@
         "cam:Object-Oriented Programming",
         "mit:6.1020"
       ],
-      "anki_tag": "programming",
+      "flashcard_tag": "programming",
       "summary": "Classes, objects, encapsulation, inheritance, interfaces and polymorphism."
     },
     {
@@ -1794,7 +1794,7 @@
         "cmu:15-122",
         "mit:6.1020"
       ],
-      "anki_tag": "programming",
+      "flashcard_tag": "programming",
       "summary": "Contracts, preconditions, postconditions and loop invariants for arguing that code is correct."
     },
     {
@@ -1864,7 +1864,7 @@
         "ox:Functional Programming",
         "cam:Foundations of Computer Science"
       ],
-      "anki_tag": "programming",
+      "flashcard_tag": "programming",
       "summary": "Pure functions, recursion, algebraic data types, pattern matching, higher-order functions and proofs by structural induction."
     },
     {
@@ -1951,7 +1951,7 @@
         "eth:252-0058",
         "cmu:15-150"
       ],
-      "anki_tag": "programming",
+      "flashcard_tag": "programming",
       "summary": "Polymorphism, type classes, lazy evaluation, monads and effects in a functional language."
     },
     {
@@ -2032,7 +2032,7 @@
         "mit:6.1210",
         "cmu:15-451"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Asymptotic notation, recurrences, amortized analysis and lower bounds."
     },
     {
@@ -2134,7 +2134,7 @@
         "mit:6.1210",
         "cmu:15-122"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Binary search and comparison and non-comparison sorting algorithms."
     },
     {
@@ -2273,7 +2273,7 @@
         "mit:6.1210",
         "cmu:15-122"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Arrays, linked lists, stacks, queues, heaps and priority queues."
     },
     {
@@ -2375,7 +2375,7 @@
         "mit:6.1210",
         "cmu:15-122"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Dictionary data structures: binary search trees, balanced trees and hash tables."
     },
     {
@@ -2462,7 +2462,7 @@
         "mit:6.1210",
         "cmu:15-451"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Divide and conquer, greedy algorithms and exhaustive search with backtracking."
     },
     {
@@ -2545,7 +2545,7 @@
         "mit:6.1210",
         "cmu:15-451"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Solving problems by combining solutions of overlapping subproblems."
     },
     {
@@ -2629,7 +2629,7 @@
         "mit:6.1210",
         "cam:Algorithms 2"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Graph representations, BFS, DFS, topological sorting and shortest-path algorithms."
     },
     {
@@ -2768,7 +2768,7 @@
         "mit:6.1220",
         "cmu:15-451"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Minimum spanning trees, maximum flow, minimum cut and bipartite matching."
     },
     {
@@ -2893,7 +2893,7 @@
         "cam:Randomised Algorithms",
         "cmu:15-451"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Algorithms that use randomness, with expected-time and high-probability analysis."
     },
     {
@@ -2974,7 +2974,7 @@
       "sources": [
         "eth:252-0030"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Basic computational geometry such as convex hulls and enclosing shapes."
     },
     {
@@ -3020,7 +3020,7 @@
       "sources": [
         "eth:252-0209"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Randomized search trees, point location and algebraic algorithms from a third-year algorithms course."
     },
     {
@@ -3085,7 +3085,7 @@
         "cmu:15-210",
         "eth:252-0029"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Designing and analysing algorithms by work and span for parallel execution."
     },
     {
@@ -3166,7 +3166,7 @@
         "mit:6.1220",
         "cmu:15-451"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Linear programming, duality and approximation algorithms for hard optimization problems."
     },
     {
@@ -3249,7 +3249,7 @@
       "sources": [
         "cmu:02-614"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Exact and approximate pattern matching in strings, e.g. KMP, Rabin-Karp and edit distance."
     },
     {
@@ -3310,7 +3310,7 @@
       "sources": [
         "cmu:02-614"
       ],
-      "anki_tag": "algorithms",
+      "flashcard_tag": "algorithms",
       "summary": "Tries, suffix trees, suffix arrays, the Burrows-Wheeler transform and compressed text indexes."
     },
     {
@@ -3388,7 +3388,7 @@
         "cam:Formal Models of Language",
         "stanford:CS103"
       ],
-      "anki_tag": "theory",
+      "flashcard_tag": "theory",
       "summary": "Deterministic and nondeterministic finite automata, regular expressions and their limits."
     },
     {
@@ -3497,7 +3497,7 @@
         "cam:Formal Models of Language",
         "mit:18.404"
       ],
-      "anki_tag": "theory",
+      "flashcard_tag": "theory",
       "summary": "Grammars, context-free languages, pushdown automata and their limits."
     },
     {
@@ -3591,7 +3591,7 @@
         "cam:Computation Theory",
         "stanford:CS103"
       ],
-      "anki_tag": "theory",
+      "flashcard_tag": "theory",
       "summary": "Turing machines, decidability, reductions and undecidable problems."
     },
     {
@@ -3700,7 +3700,7 @@
         "cam:Complexity Theory",
         "stanford:CS154"
       ],
-      "anki_tag": "theory",
+      "flashcard_tag": "theory",
       "summary": "Time and space complexity classes, P versus NP and NP-completeness."
     },
     {
@@ -3841,7 +3841,7 @@
         "cam:Information Theory",
         "ox:Information Theory"
       ],
-      "anki_tag": "theory",
+      "flashcard_tag": "theory",
       "summary": "Entropy, data compression, channel capacity and error-correcting codes."
     },
     {
@@ -3923,7 +3923,7 @@
         "epfl:CS-308",
         "ox:Quantum Information"
       ],
-      "anki_tag": "theory",
+      "flashcard_tag": "theory",
       "summary": "Qubits, quantum circuits and basic quantum algorithms."
     },
     {
@@ -3994,7 +3994,7 @@
         "cam:Logic and Proof",
         "cmu:15-317"
       ],
-      "anki_tag": "formal-methods",
+      "flashcard_tag": "formal-methods",
       "summary": "Proof systems such as natural deduction, soundness and completeness, and mechanised reasoning."
     },
     {
@@ -4097,7 +4097,7 @@
         "cam:Semantics of Programming Languages",
         "cmu:15-312"
       ],
-      "anki_tag": "formal-methods",
+      "flashcard_tag": "formal-methods",
       "summary": "Defining what programs mean with big-step and small-step operational semantics."
     },
     {
@@ -4180,7 +4180,7 @@
         "cam:Hoare Logic and Model Checking",
         "cmu:15-414"
       ],
-      "anki_tag": "formal-methods",
+      "flashcard_tag": "formal-methods",
       "summary": "Hoare logic, weakest preconditions and proving programs correct."
     },
     {
@@ -4263,7 +4263,7 @@
         "cam:Hoare Logic and Model Checking",
         "ox:Computer Aided Formal Verification"
       ],
-      "anki_tag": "formal-methods",
+      "flashcard_tag": "formal-methods",
       "summary": "Transition systems, temporal logic and automatic checking of system models."
     },
     {
@@ -4346,7 +4346,7 @@
       "sources": [
         "eth:252-0216"
       ],
-      "anki_tag": "formal-methods",
+      "flashcard_tag": "formal-methods",
       "summary": "Analysing program behaviour without running it, e.g. by abstract interpretation and symbolic execution."
     },
     {
@@ -4425,7 +4425,7 @@
         "cmu:15-312",
         "eth:252-0058"
       ],
-      "anki_tag": "programming-languages",
+      "flashcard_tag": "programming-languages",
       "summary": "The lambda calculus, typing rules, type safety, polymorphism and type inference."
     },
     {
@@ -4530,7 +4530,7 @@
         "ox:Principles of Programming Languages",
         "cam:Prolog"
       ],
-      "anki_tag": "programming-languages",
+      "flashcard_tag": "programming-languages",
       "summary": "Binding and scope, evaluation strategies, closures, and paradigms beyond the mainstream such as logic programming."
     },
     {
@@ -4630,7 +4630,7 @@
         "ox:Compilers",
         "cmu:15-411"
       ],
-      "anki_tag": "compilers",
+      "flashcard_tag": "compilers",
       "summary": "Turning source text into tokens and syntax trees with lexers and top-down or bottom-up parsers."
     },
     {
@@ -4725,7 +4725,7 @@
         "mit:6.1100",
         "cmu:15-411"
       ],
-      "anki_tag": "compilers",
+      "flashcard_tag": "compilers",
       "summary": "Name resolution, symbol tables and type checking inside a compiler."
     },
     {
@@ -4780,7 +4780,7 @@
         "mit:6.1100",
         "cmu:15-411"
       ],
-      "anki_tag": "compilers",
+      "flashcard_tag": "compilers",
       "summary": "Lowering programs to intermediate code and machine code, including instruction selection and register allocation."
     },
     {
@@ -4872,7 +4872,7 @@
         "cam:Optimising Compilers",
         "cmu:15-411"
       ],
-      "anki_tag": "compilers",
+      "flashcard_tag": "compilers",
       "summary": "Data-flow analysis, SSA form and program transformations that make code faster."
     },
     {
@@ -4938,7 +4938,7 @@
         "mit:6.1120",
         "cam:Compiler Construction"
       ],
-      "anki_tag": "compilers",
+      "flashcard_tag": "compilers",
       "summary": "Object layout, dynamic dispatch, garbage collection and just-in-time compilation."
     },
     {
@@ -5007,7 +5007,7 @@
         "cam:Digital Electronics",
         "ox:Digital Systems"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Boolean algebra, logic gates, minimisation and combinational building blocks."
     },
     {
@@ -5073,7 +5073,7 @@
         "cam:Digital Electronics",
         "ox:Digital Systems"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Latches, flip-flops, finite state machines, timing and describing hardware in an HDL."
     },
     {
@@ -5158,7 +5158,7 @@
         "cmu:15-213",
         "mit:6.1903"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Binary integers, two's complement, bit-level operations and IEEE floating point."
     },
     {
@@ -5225,7 +5225,7 @@
         "mit:6.1910",
         "cam:Introduction to Computer Architecture"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "The hardware/software interface: instructions, registers, addressing modes and assembly language."
     },
     {
@@ -5292,7 +5292,7 @@
         "eth:227-0003",
         "mit:6.1910"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Single-cycle and multi-cycle processors, pipelining and hazards."
     },
     {
@@ -5390,7 +5390,7 @@
         "cam:Advanced Computer Architecture",
         "mit:6.1920"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Out-of-order execution, branch prediction, superscalar and VLIW designs, SIMD and GPU execution."
     },
     {
@@ -5507,7 +5507,7 @@
         "cmu:15-213",
         "mit:6.1910"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Locality, caches, main memory and their effect on program performance."
     },
     {
@@ -5623,7 +5623,7 @@
         "eth:252-0061",
         "cam:Advanced Computer Architecture"
       ],
-      "anki_tag": "computer-architecture",
+      "flashcard_tag": "computer-architecture",
       "summary": "Cache coherence protocols and memory consistency models of multicore processors."
     },
     {
@@ -5691,7 +5691,7 @@
         "cmu:15-213",
         "cam:Programming in C and C++"
       ],
-      "anki_tag": "systems",
+      "flashcard_tag": "systems",
       "summary": "Pointers, manual memory management, the C toolchain and undefined behaviour."
     },
     {
@@ -5798,7 +5798,7 @@
         "cmu:15-213",
         "mit:6.1903"
       ],
-      "anki_tag": "systems",
+      "flashcard_tag": "systems",
       "summary": "How compiled code looks in assembly, calling conventions, stack frames, linking and loading."
     },
     {
@@ -5881,7 +5881,7 @@
         "eth:252-0061",
         "cmu:15-213"
       ],
-      "anki_tag": "systems",
+      "flashcard_tag": "systems",
       "summary": "Exceptions, interrupts, signals, devices and how the OS mediates I/O."
     },
     {
@@ -5958,7 +5958,7 @@
         "cmu:15-213",
         "eth:252-0217"
       ],
-      "anki_tag": "systems",
+      "flashcard_tag": "systems",
       "summary": "Address translation, paging, page tables, TLBs and dynamic memory allocators."
     },
     {
@@ -6045,7 +6045,7 @@
         "epfl:CS-202",
         "cam:Operating Systems"
       ],
-      "anki_tag": "operating-systems",
+      "flashcard_tag": "operating-systems",
       "summary": "Process and thread abstractions, context switching, system calls and CPU scheduling."
     },
     {
@@ -6139,7 +6139,7 @@
         "mit:6.1810",
         "stanford:CS111"
       ],
-      "anki_tag": "operating-systems",
+      "flashcard_tag": "operating-systems",
       "summary": "Storage devices, file system design, crash consistency and journaling."
     },
     {
@@ -6206,7 +6206,7 @@
         "mit:6.1800",
         "mit:6.1810"
       ],
-      "anki_tag": "operating-systems",
+      "flashcard_tag": "operating-systems",
       "summary": "Kernel structures, protection, virtual machines and containers."
     },
     {
@@ -6292,7 +6292,7 @@
         "cmu:15-213",
         "eth:252-0061"
       ],
-      "anki_tag": "systems",
+      "flashcard_tag": "systems",
       "summary": "Measuring and improving program performance with profiling and machine-aware optimisation."
     },
     {
@@ -6361,7 +6361,7 @@
         "cam:Concurrent and Distributed Systems",
         "ox:Concurrent Programming"
       ],
-      "anki_tag": "concurrency",
+      "flashcard_tag": "concurrency",
       "summary": "Threads, shared state, race conditions and the need for synchronisation."
     },
     {
@@ -6443,7 +6443,7 @@
         "ox:Concurrent Programming",
         "epfl:Parallelism and concurrency in software"
       ],
-      "anki_tag": "concurrency",
+      "flashcard_tag": "concurrency",
       "summary": "Mutual exclusion, locks, semaphores, monitors, condition variables and deadlock."
     },
     {
@@ -6549,7 +6549,7 @@
         "mit:6.5081",
         "stanford:CS149"
       ],
-      "anki_tag": "concurrency",
+      "flashcard_tag": "concurrency",
       "summary": "Task and data parallelism, fork/join, speedup laws, and GPU-style data-parallel programming."
     },
     {
@@ -6634,7 +6634,7 @@
       "sources": [
         "eth:252-0029"
       ],
-      "anki_tag": "concurrency",
+      "flashcard_tag": "concurrency",
       "summary": "Atomic operations, compare-and-swap, lock-free data structures and correctness conditions."
     },
     {
@@ -6739,7 +6739,7 @@
         "eth:252-0029",
         "ox:Concurrency"
       ],
-      "anki_tag": "concurrency",
+      "flashcard_tag": "concurrency",
       "summary": "Concurrency without shared memory: messages, channels, actors and CSP-style models."
     },
     {
@@ -6802,7 +6802,7 @@
         "cam:Concurrent and Distributed Systems",
         "cmu:15-440"
       ],
-      "anki_tag": "distributed-systems",
+      "flashcard_tag": "distributed-systems",
       "summary": "System and failure models, RPC, physical and logical clocks."
     },
     {
@@ -6905,7 +6905,7 @@
         "cam:Concurrent and Distributed Systems",
         "cmu:15-440"
       ],
-      "anki_tag": "distributed-systems",
+      "flashcard_tag": "distributed-systems",
       "summary": "Leader election, atomic commit and consensus protocols such as Paxos and Raft."
     },
     {
@@ -6991,7 +6991,7 @@
         "cam:Concurrent and Distributed Systems",
         "cmu:15-440"
       ],
-      "anki_tag": "distributed-systems",
+      "flashcard_tag": "distributed-systems",
       "summary": "Replicated state, consistency models and the trade-offs captured by CAP."
     },
     {
@@ -7076,7 +7076,7 @@
         "cmu:15-441",
         "stanford:CS144"
       ],
-      "anki_tag": "networking",
+      "flashcard_tag": "networking",
       "summary": "Packet switching, layering, protocol design principles and performance metrics."
     },
     {
@@ -7178,7 +7178,7 @@
         "cam:Computer Networking",
         "cmu:15-441"
       ],
-      "anki_tag": "networking",
+      "flashcard_tag": "networking",
       "summary": "HTTP, DNS, content delivery and other application protocols."
     },
     {
@@ -7246,7 +7246,7 @@
         "cmu:15-441",
         "stanford:CS144"
       ],
-      "anki_tag": "networking",
+      "flashcard_tag": "networking",
       "summary": "UDP, TCP, reliable delivery, flow control and congestion control."
     },
     {
@@ -7334,7 +7334,7 @@
         "cmu:15-441",
         "stanford:CS144"
       ],
-      "anki_tag": "networking",
+      "flashcard_tag": "networking",
       "summary": "IP addressing and forwarding, routing algorithms and inter-domain routing."
     },
     {
@@ -7454,7 +7454,7 @@
         "cam:Computer Networking",
         "cmu:15-441"
       ],
-      "anki_tag": "networking",
+      "flashcard_tag": "networking",
       "summary": "Framing, media access, Ethernet, switching and wireless links."
     },
     {
@@ -7539,7 +7539,7 @@
         "cmu:15-445",
         "mit:6.5831"
       ],
-      "anki_tag": "databases",
+      "flashcard_tag": "databases",
       "summary": "Relations, relational algebra and querying data with SQL."
     },
     {
@@ -7625,7 +7625,7 @@
         "eth:252-0063",
         "cam:Databases"
       ],
-      "anki_tag": "databases",
+      "flashcard_tag": "databases",
       "summary": "Entity-relationship modelling, functional dependencies and normal forms."
     },
     {
@@ -7688,7 +7688,7 @@
         "cmu:15-445",
         "mit:6.5831"
       ],
-      "anki_tag": "databases",
+      "flashcard_tag": "databases",
       "summary": "Pages, buffer management, B+ trees and hash indexes."
     },
     {
@@ -7773,7 +7773,7 @@
         "cmu:15-445",
         "mit:6.5831"
       ],
-      "anki_tag": "databases",
+      "flashcard_tag": "databases",
       "summary": "Executing relational operators, join algorithms and cost-based query optimization."
     },
     {
@@ -7844,7 +7844,7 @@
         "cmu:15-445",
         "mit:6.5831"
       ],
-      "anki_tag": "databases",
+      "flashcard_tag": "databases",
       "summary": "ACID transactions, serializability, locking and multiversion schemes, logging and recovery."
     },
     {
@@ -7932,7 +7932,7 @@
         "cam:Databases",
         "epfl:CS-300"
       ],
-      "anki_tag": "databases",
+      "flashcard_tag": "databases",
       "summary": "Document, key-value and graph data models and when to use them."
     },
     {
@@ -8000,7 +8000,7 @@
       "sources": [
         "eth:252-0341"
       ],
-      "anki_tag": "information-retrieval",
+      "flashcard_tag": "information-retrieval",
       "summary": "Tokenisation, inverted indexes, index compression and Boolean queries over document collections."
     },
     {
@@ -8108,7 +8108,7 @@
       "sources": [
         "eth:252-0341"
       ],
-      "anki_tag": "information-retrieval",
+      "flashcard_tag": "information-retrieval",
       "summary": "Vector-space and probabilistic ranking, link analysis and measuring search quality."
     },
     {
@@ -8203,7 +8203,7 @@
         "eth:263-3010",
         "cmu:15-440"
       ],
-      "anki_tag": "cloud",
+      "flashcard_tag": "cloud",
       "summary": "Data-center hardware, cloud service models, elasticity and the economics of renting compute."
     },
     {
@@ -8305,7 +8305,7 @@
         "epfl:CS-300",
         "cmu:15-440"
       ],
-      "anki_tag": "big-data",
+      "flashcard_tag": "big-data",
       "summary": "Object stores, distributed file systems and wide-column and key-value stores."
     },
     {
@@ -8394,7 +8394,7 @@
         "epfl:CS-300",
         "cmu:15-440"
       ],
-      "anki_tag": "big-data",
+      "flashcard_tag": "big-data",
       "summary": "Parallel processing of large datasets with MapReduce and dataflow engines such as Spark."
     },
     {
@@ -8514,7 +8514,7 @@
         "eth:263-3010",
         "epfl:CS-300"
       ],
-      "anki_tag": "big-data",
+      "flashcard_tag": "big-data",
       "summary": "Processing unbounded data streams, and data warehouses, lakehouses and OLAP at scale."
     },
     {
@@ -8597,7 +8597,7 @@
         "mit:6.3000",
         "epfl:Signal processing"
       ],
-      "anki_tag": "signal-processing",
+      "flashcard_tag": "signal-processing",
       "summary": "Continuous and discrete signals, linear time-invariant systems and convolution."
     },
     {
@@ -8670,7 +8670,7 @@
         "epfl:Signal processing",
         "eth:252-0206"
       ],
-      "anki_tag": "signal-processing",
+      "flashcard_tag": "signal-processing",
       "summary": "Frequency representations of signals, the sampling theorem and aliasing."
     },
     {
@@ -8744,7 +8744,7 @@
         "mit:6.3000",
         "epfl:Signal processing"
       ],
-      "anki_tag": "signal-processing",
+      "flashcard_tag": "signal-processing",
       "summary": "Designing and applying digital filters, including the z-transform view."
     },
     {
@@ -8813,7 +8813,7 @@
         "mit:6.8701",
         "cmu:02-250"
       ],
-      "anki_tag": "bioinformatics",
+      "flashcard_tag": "bioinformatics",
       "summary": "Comparing DNA and protein sequences with dynamic programming and fast heuristic search."
     },
     {
@@ -8895,7 +8895,7 @@
         "mit:6.8701",
         "cmu:02-614"
       ],
-      "anki_tag": "bioinformatics",
+      "flashcard_tag": "bioinformatics",
       "summary": "Reconstructing genomes from sequencing reads and mapping reads to a reference."
     },
     {
@@ -8962,7 +8962,7 @@
         "eth:636-0702",
         "mit:6.8701"
       ],
-      "anki_tag": "bioinformatics",
+      "flashcard_tag": "bioinformatics",
       "summary": "Inferring evolutionary trees and analysing gene and protein networks."
     },
     {
@@ -9029,7 +9029,7 @@
         "mit:6.1040",
         "cam:Software and Security Engineering"
       ],
-      "anki_tag": "software-engineering",
+      "flashcard_tag": "software-engineering",
       "summary": "Abstract data types, specifications, modularity and design patterns."
     },
     {
@@ -9112,7 +9112,7 @@
         "eth:252-0216",
         "cmu:15-414"
       ],
-      "anki_tag": "software-engineering",
+      "flashcard_tag": "software-engineering",
       "summary": "Test design, coverage, automated testing and systematic debugging."
     },
     {
@@ -9211,7 +9211,7 @@
         "cmu:17-313",
         "cam:Software and Security Engineering"
       ],
-      "anki_tag": "software-engineering",
+      "flashcard_tag": "software-engineering",
       "summary": "Eliciting requirements, modelling systems and choosing architectural styles."
     },
     {
@@ -9291,7 +9291,7 @@
         "cmu:17-313",
         "epfl:The software enterprise - from ideas to products"
       ],
-      "anki_tag": "software-engineering",
+      "flashcard_tag": "software-engineering",
       "summary": "Development processes, version control, code review, continuous integration and teamwork."
     },
     {
@@ -9372,7 +9372,7 @@
         "epfl:COM-301",
         "cam:Software and Security Engineering"
       ],
-      "anki_tag": "security",
+      "flashcard_tag": "security",
       "summary": "Security goals, threat models, policies and access control."
     },
     {
@@ -9474,7 +9474,7 @@
         "cam:Cryptography",
         "mit:6.1600"
       ],
-      "anki_tag": "cryptography",
+      "flashcard_tag": "cryptography",
       "summary": "Security definitions, block and stream ciphers, modes of operation, hash functions and MACs."
     },
     {
@@ -9563,7 +9563,7 @@
         "cam:Cryptography",
         "mit:6.1600"
       ],
-      "anki_tag": "cryptography",
+      "flashcard_tag": "cryptography",
       "summary": "Key exchange, public-key encryption, digital signatures and public-key infrastructure."
     },
     {
@@ -9650,7 +9650,7 @@
         "cam:Cybersecurity",
         "mit:6.1600"
       ],
-      "anki_tag": "security",
+      "flashcard_tag": "security",
       "summary": "Authentication and key-establishment protocols, TLS and attacks on networks."
     },
     {
@@ -9755,7 +9755,7 @@
         "cam:Cybersecurity",
         "cmu:15-316"
       ],
-      "anki_tag": "security",
+      "flashcard_tag": "security",
       "summary": "Memory-safety vulnerabilities, exploitation and defences, and common web application attacks."
     },
     {
@@ -9849,7 +9849,7 @@
         "epfl:COM-301",
         "cmu:15-316"
       ],
-      "anki_tag": "security",
+      "flashcard_tag": "security",
       "summary": "Privacy threats and privacy-enhancing techniques such as anonymisation."
     },
     {
@@ -9933,7 +9933,7 @@
         "epfl:CS-233",
         "cam:Machine Learning and Real-world Data"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Learning from labelled data: loss functions, generalization, bias and variance, validation and regularization."
     },
     {
@@ -10042,7 +10042,7 @@
         "mit:6.3900",
         "epfl:CS-233"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Linear and logistic regression, gradient-based training, support vector machines and kernels."
     },
     {
@@ -10146,7 +10146,7 @@
         "mit:6.3900",
         "epfl:CS-233"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Instance-based learning, decision trees, bagging and boosting."
     },
     {
@@ -10212,7 +10212,7 @@
         "mit:6.3900",
         "cmu:11-485"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Multilayer perceptrons, backpropagation and practical training of neural networks."
     },
     {
@@ -10280,7 +10280,7 @@
         "mit:6.3900",
         "eth:252-0220"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Convolutional, recurrent and attention-based (transformer) networks."
     },
     {
@@ -10363,7 +10363,7 @@
         "mit:6.3900",
         "epfl:CS-233"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Clustering, dimensionality reduction and density estimation."
     },
     {
@@ -10432,7 +10432,7 @@
         "cam:Machine Learning and Bayesian Inference",
         "cmu:15-281"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Generative models, Bayesian networks, hidden Markov models and Bayesian inference."
     },
     {
@@ -10536,7 +10536,7 @@
         "cam:Artificial Intelligence",
         "stanford:CS221"
       ],
-      "anki_tag": "ai",
+      "flashcard_tag": "ai",
       "summary": "Uninformed and heuristic search, A* and adversarial search in games."
     },
     {
@@ -10606,7 +10606,7 @@
         "mit:6.4110",
         "cam:Artificial Intelligence"
       ],
-      "anki_tag": "ai",
+      "flashcard_tag": "ai",
       "summary": "Constraint satisfaction problems, logical agents and planning."
     },
     {
@@ -10673,7 +10673,7 @@
         "cmu:15-281",
         "stanford:CS221"
       ],
-      "anki_tag": "ai",
+      "flashcard_tag": "ai",
       "summary": "Markov decision processes, value and policy iteration, and reinforcement learning."
     },
     {
@@ -10754,7 +10754,7 @@
         "mit:6.8611",
         "eth:252-0220"
       ],
-      "anki_tag": "ai",
+      "flashcard_tag": "ai",
       "summary": "Representing and processing human language, from n-grams to neural language models."
     },
     {
@@ -10835,7 +10835,7 @@
       "sources": [
         "eth:252-0206"
       ],
-      "anki_tag": "graphics",
+      "flashcard_tag": "graphics",
       "summary": "Digital images, filtering, convolution and frequency-domain processing."
     },
     {
@@ -10946,7 +10946,7 @@
         "mit:6.8301",
         "cmu:16-385"
       ],
-      "anki_tag": "graphics",
+      "flashcard_tag": "graphics",
       "summary": "Features, segmentation, motion and camera geometry."
     },
     {
@@ -11034,7 +11034,7 @@
         "mit:6.4400",
         "cmu:15-462"
       ],
-      "anki_tag": "graphics",
+      "flashcard_tag": "graphics",
       "summary": "Geometric transformations, projection, the rasterization pipeline and shading."
     },
     {
@@ -11137,7 +11137,7 @@
         "mit:6.4400",
         "cmu:15-462"
       ],
-      "anki_tag": "graphics",
+      "flashcard_tag": "graphics",
       "summary": "Ray tracing, light transport and physically based rendering."
     },
     {
@@ -11207,7 +11207,7 @@
         "cam:Further Graphics",
         "cmu:15-462"
       ],
-      "anki_tag": "graphics",
+      "flashcard_tag": "graphics",
       "summary": "Curves, surfaces and polygon meshes."
     },
     {
@@ -11274,7 +11274,7 @@
       "sources": [
         "mit:6.4400"
       ],
-      "anki_tag": "graphics",
+      "flashcard_tag": "graphics",
       "summary": "Animating objects by simulating physics, from particles to rigid bodies."
     },
     {
@@ -11336,7 +11336,7 @@
         "stanford:CS147",
         "cmu:05-391"
       ],
-      "anki_tag": "hci",
+      "flashcard_tag": "hci",
       "summary": "Understanding users, ideation, prototyping and iterative design."
     },
     {
@@ -11418,7 +11418,7 @@
         "cam:Interaction Design",
         "cam:Further Human-Computer Interaction"
       ],
-      "anki_tag": "hci",
+      "flashcard_tag": "hci",
       "summary": "Perception, cognition and predictive models of human performance such as Fitts' law."
     },
     {
@@ -11497,7 +11497,7 @@
         "cam:Further Human-Computer Interaction",
         "stanford:CS147"
       ],
-      "anki_tag": "hci",
+      "flashcard_tag": "hci",
       "summary": "Usability testing, controlled experiments and analysing their results."
     },
     {
@@ -11566,7 +11566,7 @@
         "mit:6.1850",
         "cmu:17-200"
       ],
-      "anki_tag": "ethics",
+      "flashcard_tag": "ethics",
       "summary": "Ethical frameworks and the professional responsibilities of people who build software."
     },
     {
@@ -11616,7 +11616,7 @@
         "cam:Economics, Law and Ethics",
         "mit:6.4590"
       ],
-      "anki_tag": "ethics",
+      "flashcard_tag": "ethics",
       "summary": "Data protection, intellectual property, software licensing and information policy."
     },
     {
@@ -11673,7 +11673,7 @@
       "sources": [
         "mit:6.3950"
       ],
-      "anki_tag": "ethics",
+      "flashcard_tag": "ethics",
       "summary": "Fairness, accountability and the societal effects of automated decision making."
     },
     {
@@ -11736,7 +11736,7 @@
         "cmu:11-766",
         "epfl:CS-552"
       ],
-      "anki_tag": "ai",
+      "flashcard_tag": "ai",
       "summary": "Using pretrained language models inside applications: prompting, retrieval, tools, agents, evaluation and deployment."
     },
     {
@@ -11906,7 +11906,7 @@
         "cmu:17-445",
         "cmu:11-695"
       ],
-      "anki_tag": "machine-learning",
+      "flashcard_tag": "machine-learning",
       "summary": "Engineering ML-enabled systems: requirements, testing, pipelines, deployment, monitoring and reproducibility."
     },
     {

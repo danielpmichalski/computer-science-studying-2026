@@ -83,7 +83,7 @@ def main():
         for i in nxt[: a.limit]:
             print(f"    {i}  [{st(i)}] ~{HOURS.get(byid[i].get('weight'), '?')}h  {byid[i]['name']}")
 
-    print("\nANKI COVERAGE (from graph/*.json)")
+    print("\nFLASHCARD COVERAGE (from graph/*.json)")
     gdir = os.path.join(a.root, "graph")
     found = False
     for fn in sorted(os.listdir(gdir)) if os.path.isdir(gdir) else []:
@@ -91,11 +91,10 @@ def main():
             continue
         g = load(os.path.join(gdir, fn))
         items = g.get("nodes", []) + g.get("edges", [])
-        c = {"none": 0, "proposed": 0, "published": 0}
-        for i in items:
-            c[i.get("anki", {}).get("status", "none")] += 1
+        covered = sum(1 for i in items if i.get("flashcard_ids"))
+        cards = {n for i in items for n in i.get("flashcard_ids", [])}
         found = True
-        print(f"  {g.get('topic')}: {len(g.get('nodes', []))} nodes, {len(g.get('edges', []))} edges | cards published {c['published']}, proposed {c['proposed']}, none {c['none']}")
+        print(f"  {g.get('topic')}: {len(g.get('nodes', []))} nodes, {len(g.get('edges', []))} edges | with cards {covered}, without {len(items) - covered}, unique notes {len(cards)}")
     if not found:
         print("  (no graphs yet)")
 

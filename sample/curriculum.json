@@ -38,7 +38,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "mathematics"
+      "flashcard_tag": "mathematics"
     },
     {
       "id": "math.linear-algebra",
@@ -50,7 +50,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "mathematics"
+      "flashcard_tag": "mathematics"
     },
     {
       "id": "math.probability",
@@ -64,7 +64,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "statistics"
+      "flashcard_tag": "statistics"
     },
     {
       "id": "prog.basics",
@@ -76,7 +76,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "programming"
+      "flashcard_tag": "programming"
     },
     {
       "id": "prog.functional",
@@ -90,7 +90,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "programming"
+      "flashcard_tag": "programming"
     },
     {
       "id": "algo.complexity",
@@ -104,7 +104,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "algorithms"
+      "flashcard_tag": "algorithms"
     },
     {
       "id": "algo.sorting",
@@ -118,7 +118,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "algorithms"
+      "flashcard_tag": "algorithms"
     },
     {
       "id": "algo.hashing",
@@ -132,7 +132,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "algorithms"
+      "flashcard_tag": "algorithms"
     },
     {
       "id": "algo.graphs",
@@ -146,7 +146,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "algorithms"
+      "flashcard_tag": "algorithms"
     },
     {
       "id": "sys.architecture",
@@ -158,7 +158,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "computer-architecture"
+      "flashcard_tag": "computer-architecture"
     },
     {
       "id": "sys.os",
@@ -172,7 +172,7 @@
       "sources": [
         "eth:sample"
       ],
-      "anki_tag": "operating-systems"
+      "flashcard_tag": "operating-systems"
     },
     {
       "id": "math.discrete.logic",
